@@ -58,7 +58,7 @@ function AdminDashboard() {
                         and manage flight status.
                     </p>
 
-                    <Link to="/admin/flights" className="admin-card-button">
+                    <Link to="/admin/flight-management" className="admin-card-button">
                         Manage Flights <span>→</span>
                     </Link>
                 </div>
