@@ -1,0 +1,729 @@
+
+
+
+/* GLOBAL RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    overflow-x: hidden;
+    font-family: Arial, sans-serif;
+}
+
+/* MY TRIPS PAGE */
+.mytrips-page {
+    min-height: 100vh;
+    width: 100%;
+    padding: 100px 6% 45px;
+    background: linear-gradient(120deg, #073763, #087eae, #168aad);
+    font-family: Arial, sans-serif;
+}
+
+/* PAGE HEADER */
+.mytrips-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    max-width: 1300px;
+    margin: 0 auto 40px;
+}
+
+.mytrips-header h1 {
+    color: white;
+    font-size: 36px;
+    font-weight: 800;
+    margin-bottom: 12px;
+}
+
+.mytrips-header p {
+    color: #dbeafe;
+    font-size: 16px;
+}
+
+/* BACK TO HOME BUTTON */
+.back-home-btn {
+    padding: 11px 20px;
+    background: #bfdbfe;
+    color: #17365d;
+    border: none;
+    border-radius: 7px;
+    font-size: 14px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    white-space: nowrap;
+}
+
+.back-home-btn:hover {
+    background: #172554;
+    color: white;
+    transform: translateY(-2px);
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.2);
+}
+
+/* TABS */
+.mytrips-tabs {
+    display: flex;
+    gap: 12px;
+    max-width: 1300px;
+    margin: 0 auto 30px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.3);
+    overflow-x: auto;
+}
+
+.mytrips-tabs button {
+    padding: 15px 22px;
+    border: none;
+    background: transparent;
+    color: #dbeafe;
+    font-size: 15px;
+    font-weight: 700;
+    cursor: pointer;
+    border-bottom: 3px solid transparent;
+    white-space: nowrap;
+    transition: 0.25s;
+}
+
+.mytrips-tabs button:hover {
+    color: white;
+}
+
+.mytrips-tabs button.selected {
+    color: white;
+    border-bottom-color: #bfdbfe;
+}
+
+.mytrips-tabs button span {
+    background: #bfdbfe;
+    color: #17365d;
+    padding: 4px 10px;
+    border-radius: 20px;
+    margin-left: 7px;
+    font-size: 12px;
+}
+
+/* TRIP LIST */
+.mytrips-list {
+    max-width: 1300px;
+    margin: 0 auto;
+}
+
+/* BOOKING CARD */
+.trip-card {
+    width: 100%;
+    background: #ffffff;
+    padding: 28px;
+    border-radius: 18px;
+    margin-bottom: 28px;
+    border: 1px solid #e2eaf4;
+    box-shadow: 0 8px 25px rgba(15, 45, 80, 0.09);
+    transition: all 0.3s ease;
+}
+
+.trip-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 16px 35px rgba(15, 45, 80, 0.15);
+    border-color: #93c5fd;
+}
+
+/* CARD HEADER */
+.trip-card-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    border-bottom: 1px solid #e8edf4;
+    padding-bottom: 18px;
+}
+
+.trip-card-top h3 {
+    color: #12345a;
+    font-size: 21px;
+    font-weight: 750;
+    margin-bottom: 7px;
+}
+
+.trip-card-top p {
+    color: #64748b;
+    font-size: 13px;
+}
+
+/* STATUS BADGES */
+.trip-status {
+    padding: 8px 16px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: 800;
+    text-transform: uppercase;
+    white-space: nowrap;
+}
+
+.trip-status.confirmed {
+    background: #dcfce7;
+    color: #15803d;
+}
+
+.trip-status.pending-payment,
+.trip-status.pending {
+    background: #fef3c7;
+    color: #a16207;
+}
+
+.trip-status.cancelled {
+    background: #fee2e2;
+    color: #b91c1c;
+}
+
+.trip-status.completed {
+    background: #dbeafe;
+    color: #1d4ed8;
+}
+
+/* FLIGHT ROUTE */
+.trip-route {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15px;
+    padding: 32px 10px;
+    border-bottom: 1px solid #e8edf4;
+    text-align: center;
+}
+
+.trip-location {
+    min-width: 110px;
+}
+
+.trip-location h2 {
+    color: #172554;
+    font-size: 30px;
+    font-weight: 800;
+    margin-bottom: 8px;
+}
+
+.trip-location p {
+    color: #087eae;
+    font-size: 14px;
+    font-weight: bold;
+    margin-bottom: 9px;
+}
+
+.trip-location strong {
+    display: block;
+    color: #12345a;
+    font-size: 15px;
+    margin-bottom: 6px;
+}
+
+.trip-location small {
+    display: block;
+    color: #64748b;
+    font-size: 12px;
+    line-height: 1.6;
+}
+
+/* FLIGHT LINE */
+.trip-line {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: #0284c7;
+    font-size: 27px;
+}
+
+.trip-line div {
+    height: 2px;
+    flex: 1;
+    background: repeating-linear-gradient(
+        to right,
+        #93c5fd 0px,
+        #93c5fd 7px,
+        transparent 7px,
+        transparent 13px
+    );
+}
+
+/* BOOKING DETAILS */
+.trip-details {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 18px;
+    padding: 25px 0;
+}
+
+.trip-details div {
+    background: #f1f7ff;
+    padding: 17px;
+    border-radius: 12px;
+    border: 1px solid #e2eaf4;
+}
+
+.trip-details small {
+    display: block;
+    color: #64748b;
+    font-size: 12px;
+    margin-bottom: 8px;
+}
+
+.trip-details strong {
+    color: #12345a;
+    font-size: 15px;
+    overflow-wrap: anywhere;
+}
+
+.payment-paid {
+    color: #15803d !important;
+}
+
+.payment-pending {
+    color: #b45309 !important;
+}
+
+/* PASSENGERS */
+.trip-passengers {
+    display: flex;
+    flex-direction: column;
+    gap: 9px;
+    padding: 20px 0;
+    border-top: 1px solid #e5eaf2;
+    color: #12345a;
+}
+
+.trip-passengers strong {
+    margin-bottom: 5px;
+}
+
+.trip-passengers span {
+    color: #64748b;
+    font-size: 14px;
+}
+
+/* CARD FOOTER */
+.trip-card-bottom {
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+    padding-top: 18px;
+    border-top: 1px solid #e8edf4;
+    color: #64748b;
+    font-size: 12px;
+}
+
+/* EMPTY STATE */
+.mytrips-empty {
+    max-width: 650px;
+    margin: 50px auto;
+    padding: 45px 30px;
+    background: white;
+    border-radius: 16px;
+    text-align: center;
+    color: #172554;
+    box-shadow: 0 8px 25px rgba(15, 45, 80, 0.10);
+}
+
+.empty-icon {
+    font-size: 55px;
+    margin-bottom: 15px;
+}
+
+.mytrips-empty h2 {
+    color: #12345a;
+    margin-bottom: 14px;
+}
+
+.mytrips-empty p {
+    color: #64748b;
+    line-height: 1.7;
+}
+
+/* LOADING / MESSAGE */
+.mytrips-message {
+    max-width: 650px;
+    margin: 50px auto;
+    padding: 45px 30px;
+    background: white;
+    border-radius: 16px;
+    text-align: center;
+    color: #64748b;
+}
+
+/* ERROR */
+.mytrips-error {
+    max-width: 1300px;
+    margin: 0 auto 25px;
+    padding: 15px 18px;
+    color: #b91c1c;
+    background: #fee2e2;
+    border-radius: 10px;
+}
+
+.mytrips-error button {
+    margin-left: 12px;
+    padding: 7px 12px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+/* TABLET */
+@media (max-width: 950px) {
+    .mytrips-page {
+        padding: 100px 4% 35px;
+    }
+
+    .trip-details {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+/* MOBILE */
+@media (max-width: 600px) {
+    .mytrips-page {
+        padding: 90px 15px 28px;
+    }
+
+    .mytrips-header {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .mytrips-header h1 {
+        font-size: 28px;
+    }
+
+    .mytrips-header p {
+        font-size: 14px;
+    }
+
+    .back-home-btn {
+        padding: 9px 15px;
+        font-size: 12px;
+    }
+
+    .trip-card {
+        padding: 20px 17px;
+    }
+
+    .trip-card-top {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .trip-route {
+        gap: 12px;
+        padding: 25px 0;
+    }
+
+    .trip-location {
+        min-width: 80px;
+    }
+
+    .trip-location h2 {
+        font-size: 23px;
+    }
+
+    .trip-location p {
+        font-size: 12px;
+    }
+
+    .trip-line {
+        font-size: 20px;
+    }
+
+    .trip-details {
+        gap: 12px;
+    }
+
+    .trip-card-bottom {
+        flex-direction: column;
+    }
+}
+
+/* SMALL MOBILE */
+@media (max-width: 380px) {
+    .trip-route {
+        flex-direction: column;
+    }
+
+    .trip-line {
+        width: 100%;
+        transform: rotate(90deg);
+    }
+
+    .trip-details {
+        grid-template-columns: 1fr;
+    }
+}
+
+
+/* Successful cancellation message */
+
+.mytrips-success {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    padding: 15px 18px;
+    margin-bottom: 20px;
+    background: #dcfce7;
+    border: 1px solid #86efac;
+    border-radius: 9px;
+    color: #166534;
+    font-size: 14px;
+}
+
+.mytrips-success button {
+    border: none;
+    background: transparent;
+    color: #166534;
+    font-size: 22px;
+    cursor: pointer;
+}
+
+/* Cancel booking button */
+
+.trip-cancel-action {
+    display: flex;
+    justify-content: flex-end;
+    margin-top: 20px;
+}
+
+.cancel-booking-btn {
+    padding: 11px 22px;
+    background: #dc2626;
+    color: white;
+    border: none;
+    border-radius: 7px;
+    font-size: 14px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.cancel-booking-btn:hover {
+    background: #991b1b;
+}
+
+/* Refund information */
+
+.trip-refund-details {
+    margin-top: 20px;
+    padding: 18px;
+    background: #eff6ff;
+    border: 1px solid #bfdbfe;
+    border-radius: 10px;
+}
+
+.trip-refund-details h4 {
+    margin: 0 0 15px;
+    color: #073763;
+    font-size: 17px;
+}
+
+.trip-refund-details div {
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+    margin: 10px 0;
+    color: #475569;
+    font-size: 14px;
+}
+
+.trip-refund-details div strong {
+    color: #075985;
+}
+
+.trip-refund-details p {
+    margin: 14px 0 0;
+    color: #475569;
+    font-size: 13px;
+    line-height: 1.5;
+}
+
+/* Cancellation modal */
+
+.cancel-modal-overlay {
+    position: fixed;
+    inset: 0;
+    z-index: 9999;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    background: rgba(7, 35, 63, 0.72);
+    overflow-y: auto;
+}
+
+.cancel-modal {
+    position: relative;
+    width: 100%;
+    max-width: 520px;
+    max-height: 90vh;
+    overflow-y: auto;
+    padding: 30px;
+    background: white;
+    border-radius: 14px;
+    box-shadow: 0 15px 45px rgba(0, 0, 0, 0.25);
+}
+
+.cancel-modal-close {
+    position: absolute;
+    top: 12px;
+    right: 17px;
+    border: none;
+    background: transparent;
+    color: #64748b;
+    font-size: 28px;
+    cursor: pointer;
+}
+
+.cancel-modal h2 {
+    margin: 0 30px 12px 0;
+    color: #073763;
+    font-size: 23px;
+}
+
+.cancel-modal > p {
+    color: #64748b;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+.cancel-calculation {
+    margin: 20px 0;
+    padding: 17px;
+    background: #eff6ff;
+    border-radius: 9px;
+}
+
+.cancel-calculation div {
+    display: flex;
+    justify-content: space-between;
+    gap: 12px;
+    margin: 12px 0;
+    color: #475569;
+    font-size: 14px;
+}
+
+.cancel-calculation strong {
+    color: #17365d;
+}
+
+.cancel-calculation .estimated-refund {
+    padding-top: 13px;
+    border-top: 1px solid #bfdbfe;
+    color: #087eae;
+    font-weight: 700;
+}
+
+.estimated-refund strong {
+    color: #087eae;
+    font-size: 17px;
+}
+
+.cancel-modal label {
+    display: block;
+    margin-bottom: 8px;
+    color: #17365d;
+    font-size: 14px;
+    font-weight: 700;
+}
+
+.cancel-modal textarea {
+    box-sizing: border-box;
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #cbd5e1;
+    border-radius: 8px;
+    resize: vertical;
+    font-family: inherit;
+    font-size: 14px;
+    outline: none;
+}
+
+.cancel-modal textarea:focus {
+    border-color: #087eae;
+    box-shadow: 0 0 0 3px rgba(8, 126, 174, 0.12);
+}
+
+.reason-counter {
+    display: block;
+    margin-top: 5px;
+    color: #64748b;
+    text-align: right;
+    font-size: 12px;
+}
+
+.cancel-modal-error {
+    margin-top: 12px;
+    padding: 11px;
+    background: #fee2e2;
+    border-radius: 7px;
+    color: #991b1b;
+    font-size: 13px;
+}
+
+.refund-warning {
+    margin: 15px 0 !important;
+    padding: 11px;
+    background: #fff7ed;
+    border-radius: 7px;
+    color: #9a3412 !important;
+    font-size: 12px !important;
+}
+
+.cancel-modal-actions {
+    display: flex;
+    gap: 12px;
+    margin-top: 20px;
+}
+
+.cancel-modal-actions button {
+    flex: 1;
+    padding: 12px 10px;
+    border: none;
+    border-radius: 7px;
+    font-size: 13px;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.keep-booking-btn {
+    background: #dbeafe;
+    color: #075985;
+}
+
+.confirm-cancel-btn {
+    background: #dc2626;
+    color: white;
+}
+
+.confirm-cancel-btn:hover:not(:disabled) {
+    background: #991b1b;
+}
+
+.cancel-modal-actions button:disabled,
+.cancel-modal-close:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+@media (max-width: 550px) {
+    .cancel-modal {
+        padding: 23px 18px;
+    }
+
+    .cancel-modal-actions {
+        flex-direction: column;
+    }
+
+    .trip-refund-details div,
+    .cancel-calculation div {
+        font-size: 12px;
+    }
+}

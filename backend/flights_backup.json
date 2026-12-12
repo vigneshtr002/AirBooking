@@ -1,0 +1,3802 @@
+[
+{
+  "model": "flights.flight",
+  "pk": 2,
+  "fields": {
+    "flight_number": "6E305",
+    "airline": "IndiGo",
+    "departure_airport": "COK",
+    "arrival_airport": "MAA",
+    "departure_city": "Kochi",
+    "arrival_city": "Chennai",
+    "departure_time": "2027-01-15T14:00:00Z",
+    "arrival_time": "2027-01-15T15:15:00Z",
+    "price": "3500.00",
+    "total_seats": 80,
+    "available_seats": 80,
+    "status": "On Time",
+    "created_at": "2026-12-10T07:42:28.999Z"
+  }
+},
+{
+  "model": "flights.flight",
+  "pk": 3,
+  "fields": {
+    "flight_number": "AI203",
+    "airline": "Air India",
+    "departure_airport": "COK",
+    "arrival_airport": "BLR",
+    "departure_city": "Kochi",
+    "arrival_city": "Bangalore",
+    "departure_time": "2026-12-15T04:00:00Z",
+    "arrival_time": "2026-12-15T05:30:00Z",
+    "price": "4500.00",
+    "total_seats": 120,
+    "available_seats": 120,
+    "status": "On Time",
+    "created_at": "2026-12-10T14:11:06.597Z"
+  }
+},
+{
+  "model": "flights.flight",
+  "pk": 5,
+  "fields": {
+    "flight_number": "AI201",
+    "airline": "Air India",
+    "departure_airport": "COK",
+    "arrival_airport": "BLR",
+    "departure_city": "Kochi",
+    "arrival_city": "Bangalore",
+    "departure_time": "2026-12-15T02:30:00Z",
+    "arrival_time": "2026-12-15T03:45:00Z",
+    "price": "4500.00",
+    "total_seats": 120,
+    "available_seats": 120,
+    "status": "On Time",
+    "created_at": "2026-12-11T16:22:37.346Z"
+  }
+},
+{
+  "model": "flights.flight",
+  "pk": 6,
+  "fields": {
+    "flight_number": "6E301",
+    "airline": "IndiGo",
+    "departure_airport": "COK",
+    "arrival_airport": "BLR",
+    "departure_city": "Kochi",
+    "arrival_city": "Bangalore",
+    "departure_time": "2026-12-15T08:00:00Z",
+    "arrival_time": "2026-12-15T09:15:00Z",
+    "price": "3800.00",
+    "total_seats": 150,
+    "available_seats": 150,
+    "status": "On Time",
+    "created_at": "2026-12-11T16:22:37.346Z"
+  }
+},
+{
+  "model": "flights.flight",
+  "pk": 7,
+  "fields": {
+    "flight_number": "UK501",
+    "airline": "Vistara",
+    "departure_airport": "COK",
+    "arrival_airport": "BLR",
+    "departure_city": "Kochi",
+    "arrival_city": "Bangalore",
+    "departure_time": "2026-12-16T04:30:00Z",
+    "arrival_time": "2026-12-16T05:50:00Z",
+    "price": "5200.00",
+    "total_seats": 100,
+    "available_seats": 100,
+    "status": "On Time",
+    "created_at": "2026-12-11T16:22:37.362Z"
+  }
+},
+{
+  "model": "flights.flight",
+  "pk": 8,
+  "fields": {
+    "flight_number": "AI202",
+    "airline": "Air India",
+    "departure_airport": "COK",
+    "arrival_airport": "DEL",
+    "departure_city": "Kochi",
+    "arrival_city": "Delhi",
+    "departure_time": "2026-12-15T03:30:00Z",
+    "arrival_time": "2026-12-15T06:45:00Z",
+    "price": "6500.00",
+    "total_seats": 140,
+    "available_seats": 140,
+    "status": "On Time",
+    "created_at": "2026-12-11T16:22:37.362Z"
+  }
+},
+{
+  "model": "flights.flight",
+  "pk": 9,
+  "fields": {
+    "flight_number": "6E401",
+    "airline": "IndiGo",
+    "departure_airport": "COK",
+    "arrival_airport": "MAA",
+    "departure_city": "Kochi",
+    "arrival_city": "Chennai",
+    "departure_time": "2026-12-15T09:30:00Z",
+    "arrival_time": "2026-12-15T10:40:00Z",
+    "price": "3200.00",
+    "total_seats": 120,
+    "available_seats": 120,
+    "status": "On Time",
+    "created_at": "2026-12-11T16:22:37.362Z"
+  }
+},
+{
+  "model": "flights.flight",
+  "pk": 10,
+  "fields": {
+    "flight_number": "AI305",
+    "airline": "Air India",
+    "departure_airport": "BLR",
+    "arrival_airport": "COK",
+    "departure_city": "Bangalore",
+    "arrival_city": "Kochi",
+    "departure_time": "2026-12-16T06:30:00Z",
+    "arrival_time": "2026-12-16T07:45:00Z",
+    "price": "4600.00",
+    "total_seats": 120,
+    "available_seats": 120,
+    "status": "On Time",
+    "created_at": "2026-12-11T16:22:37.362Z"
+  }
+},
+{
+  "model": "flights.flight",
+  "pk": 11,
+  "fields": {
+    "flight_number": "6E502",
+    "airline": "IndiGo",
+    "departure_airport": "CCJ",
+    "arrival_airport": "BLR",
+    "departure_city": "Calicut",
+    "arrival_city": "Bangalore",
+    "departure_time": "2026-12-15T05:30:00Z",
+    "arrival_time": "2026-12-15T06:40:00Z",
+    "price": "3500.00",
+    "total_seats": 100,
+    "available_seats": 100,
+    "status": "On Time",
+    "created_at": "2026-12-11T16:22:37.378Z"
+  }
+},
+{
+  "model": "flights.flight",
+  "pk": 12,
+  "fields": {
+    "flight_number": "AI601",
+    "airline": "Air India",
+    "departure_airport": "TRV",
+    "arrival_airport": "BLR",
+    "departure_city": "Trivandrum",
+    "arrival_city": "Bangalore",
+    "departure_time": "2026-12-17T02:00:00Z",
+    "arrival_time": "2026-12-17T03:15:00Z",
+    "price": "4800.00",
+    "total_seats": 130,
+    "available_seats": 130,
+    "status": "On Time",
+    "created_at": "2026-12-11T16:22:37.378Z"
+  }
+},
+{
+  "model": "flights.flight",
+  "pk": 13,
+  "fields": {
+    "flight_number": "6E701",
+    "airline": "IndiGo",
+    "departure_airport": "BOM",
+    "arrival_airport": "DEL",
+    "departure_city": "Mumbai",
+    "arrival_city": "Delhi",
+    "departure_time": "2026-12-18T05:00:00Z",
+    "arrival_time": "2026-12-18T07:10:00Z",
+    "price": "4200.00",
+    "total_seats": 150,
+    "available_seats": 150,
+    "status": "On Time",
+    "created_at": "2026-12-11T16:22:37.378Z"
+  }
+},
+{
+  "model": "flights.flight",
+  "pk": 14,
+  "fields": {
+    "flight_number": "AI801",
+    "airline": "Air India",
+    "departure_airport": "HYD",
+    "arrival_airport": "COK",
+    "departure_city": "Hyderabad",
+    "arrival_city": "Kochi",
+    "departure_time": "2026-12-19T08:30:00Z",
+    "arrival_time": "2026-12-19T10:10:00Z",
+    "price": "5000.00",
+    "total_seats": 120,
+    "available_seats": 120,
+    "status": "On Time",
+    "created_at": "2026-12-11T16:22:37.378Z"
+  }
+},
+{
+  "model": "flights.flight",
+  "pk": 15,
+  "fields": {
+    "flight_number": "6E901",
+    "airline": "IndiGo",
+    "departure_airport": "BLR",
+    "arrival_airport": "MAA",
+    "departure_city": "Bangalore",
+    "arrival_city": "Chennai",
+    "departure_time": "2026-12-20T02:30:00Z",
+    "arrival_time": "2026-12-20T03:30:00Z",
+    "price": "2900.00",
+    "total_seats": 100,
+    "available_seats": 100,
+    "status": "On Time",
+    "created_at": "2026-12-11T16:22:37.378Z"
+  }
+},
+{
+  "model": "flights.flight",
+  "pk": 16,
+  "fields": {
+    "flight_number": "AI902",
+    "airline": "Air India",
+    "departure_airport": "DEL",
+    "arrival_airport": "BOM",
+    "departure_city": "Delhi",
+    "arrival_city": "Mumbai",
+    "departure_time": "2026-12-20T10:30:00Z",
+    "arrival_time": "2026-12-20T12:40:00Z",
+    "price": "4700.00",
+    "total_seats": 140,
+    "available_seats": 140,
+    "status": "On Time",
+    "created_at": "2026-12-11T16:22:37.393Z"
+  }
+},
+{
+  "model": "flights.flight",
+  "pk": 202,
+  "fields": {
+    "flight_number": "AI1001",
+    "airline": "Air India",
+    "departure_airport": "COK",
+    "arrival_airport": "BLR",
+    "departure_city": "Kochi",
+    "arrival_city": "Bengaluru",
+    "departure_time": "2026-12-12T06:00:00Z",
+    "arrival_time": "2026-12-12T07:15:00Z",
+    "price": "2500.00",
+    "total_seats": 180,
+    "available_seats": 180,
+    "status": "On Time",
+    "created_at": "2026-12-12T06:22:10.738Z"
+  }
+},
+{
+  "model": "flights.flight",
+  "pk": 203,
+  "fields": {
+    "flight_number": "6E1002",
+    "airline": "IndiGo",
+    "departure_airport": "BLR",
+    "arrival_airport": "MAA",
+    "departure_city": "Bengaluru",
+    "arrival_city": "Chennai",
+    "departure_time": "2026-12-12T09:15:00Z",
+    "arrival_time": "2026-12-12T11:30:00Z",
+    "price": "2850.00",
+    "total_seats": 180,
+    "available_seats": 180,
+    "status": "On Time",
+    "created_at": "2026-12-12T06:22:10.738Z"
+  }
+},
+{
+  "model": "flights.flight",
+  "pk": 204,
+  "fields": {
+    "flight_number": "IX1003",
+    "airline": "Air India Express",
+    "departure_airport": "MAA",
+    "arrival_airport": "BOM",
+    "departure_city": "Chennai",
+    "arrival_city": "Mumbai",
+    "departure_time": "2026-12-12T12:30:00Z",
+    "arrival_time": "2026-12-12T15:45:00Z",
+    "price": "3200.00",
+    "total_seats": 180,
+    "available_seats": 180,
+    "status": "On Time",
+    "created_at": "2026-12-12T06:22:10.738Z"
+  }
+},
+{
+  "model": "flights.flight",
+  "pk": 205,
+  "fields": {
+    "flight_number": "QP1004",
+    "airline": "Akasa Air",
+    "departure_airport": "BOM",
+    "arrival_airport": "DEL",
+    "departure_city": "Mumbai",
+    "arrival_city": "Delhi",
+    "departure_time": "2026-12-12T15:45:00Z",
+    "arrival_time": "2026-12-12T17:00:00Z",
+    "price": "3550.00",
+    "total_seats": 180,
+    "available_seats": 180,
+    "status": "On Time",
+    "created_at": "2026-12-12T06:22:10.738Z"
+  }
+},
+{
+  "model": "flights.flight",
+  "pk": 206,
+  "fields": {
+    "flight_number": "SG1005",
+    "airline": "SpiceJet",
+    "departure_airport": "DEL",
+    "arrival_airport": "HYD",
+    "departure_city": "Delhi",
+    "arrival_city": "Hyderabad",
+    "departure_time": "2026-12-12T18:00:00Z",
+    "arrival_time": "2026-12-12T20:15:00Z",
+    "price": "3900.00",
+    "total_seats": 180,
+    "available_seats": 180,
+    "status": "On Time",
+    "created_at": "2026-12-12T06:22:10.738Z"
+  }
+},
+{
+  "model": "flights.flight",
+  "pk": 207,
+  "fields": {
+    "flight_number": "AI1006",
+    "airline": "Air India",
+    "departure_airport": "HYD",
+    "arrival_airport": "CCJ",
+    "departure_city": "Hyderabad",
+    "arrival_city": "Calicut",
+    "departure_time": "2026-12-12T21:15:00Z",
+    "arrival_time": "2026-12-13T00:30:00Z",
+    "price": "4250.00",
+    "total_seats": 180,
+    "available_seats": 180,
+    "status": "On Time",
+    "created_at": "2026-12-12T06:22:10.738Z"
+  }
+},
+{
+  "model": "flights.flight",
+  "pk": 208,
+  "fields": {
+    "flight_number": "6E1007",
+    "airline": "IndiGo",
+    "departure_airport": "CCJ",
+    "arrival_airport": "CNN",
+    "departure_city": "Calicut",
+    "arrival_city": "Kannur",
+    "departure_time": "2026-12-12T06:30:00Z",
+    "arrival_time": "2026-12-12T07:45:00Z",
+    "price": "4600.00",
+    "total_seats": 180,
+    "available_seats": 180,
+    "status": "On Time",
+    "created_at": "2026-12-12T06:22:10.738Z"
+  }
+},
+{
+  "model": "flights.flight",
+  "pk": 209,
+  "fields": {
+    "flight_number": "IX1008",
+    "airline": "Air India Express",
+    "departure_airport": "CNN",
+    "arrival_airport": "TRV",
+    "departure_city": "Kannur",
+    "arrival_city": "Trivandrum",
+    "departure_time": "2026-12-12T09:45:00Z",
+    "arrival_time": "2026-12-12T12:00:00Z",
+    "price": "4950.00",
+    "total_seats": 180,
+    "available_seats": 180,
+    "status": "On Time",
+    "created_at": "2026-12-12T06:22:10.738Z"
+  }
+},
+{
+  "model": "flights.flight",
+  "pk": 210,
+  "fields": {
+    "flight_number": "QP1009",
+    "airline": "Akasa Air",
+    "departure_airport": "TRV",
+    "arrival_airport": "GOX",
+    "departure_city": "Trivandrum",
+    "arrival_city": "Goa",
+    "departure_time": "2026-12-12T12:00:00Z",
+    "arrival_time": "2026-12-12T15:15:00Z",
+    "price": "5300.00",
+    "total_seats": 180,
+    "available_seats": 180,
+    "status": "On Time",
+    "created_at": "2026-12-12T06:22:10.738Z"
+  }
+},
+{
+  "model": "flights.flight",
+  "pk": 211,
+  "fields": {
+    "flight_number": "SG1010",
+    "airline": "SpiceJet",
+    "departure_airport": "GOX",
+    "arrival_airport": "PNQ",
+    "departure_city": "Goa",
+    "arrival_city": "Pune",
+    "departure_time": "2026-12-12T15:15:00Z",
+    "arrival_time": "2026-12-12T16:30:00Z",
+    "price": "5650.00",
+    "total_seats": 180,
+    "available_seats": 180,
+    "status": "On Time",
+    "created_at": "2026-12-12T06:22:10.738Z"
+  }
+},
+{
+  "model": "flights.flight",
+  "pk": 212,
+  "fields": {
+    "flight_number": "AI1011",
+    "airline": "Air India",
+    "departure_airport": "PNQ",
+    "arrival_airport": "CCU",
+    "departure_city": "Pune",
+    "arrival_city": "Kolkata",
+    "departure_time": "2026-12-12T18:30:00Z",
+    "arrival_time": "2026-12-12T20:45:00Z",
+    "price": "2500.00",
+    "total_seats": 180,
+    "available_seats": 180,
+    "status": "On Time",
+    "created_at": "2026-12-12T06:22:10.738Z"
+  }
+},
+{
+  "model": "flights.flight",
+  "pk": 213,
+  "fields": {
+    "flight_number": "6E1012",
+    "airline": "IndiGo",
+    "departure_airport": "CCU",
+    "arrival_airport": "AMD",
+    "departure_city": "Kolkata",
+    "arrival_city": "Ahmedabad",
+    "departure_time": "2026-12-12T21:45:00Z",
+    "arrival_time": "2026-12-13T01:00:00Z",
+    "price": "2850.00",
+    "total_seats": 180,
+    "available_seats": 180,
+    "status": "On Time",
+    "created_at": "2026-12-12T06:22:10.738Z"
+  }
+},
+{
+  "model": "flights.flight",
+  "pk": 214,
+  "fields": {
+    "flight_number": "IX1013",
+    "airline": "Air India Express",
+    "departure_airport": "AMD",
+    "arrival_airport": "COK",
+    "departure_city": "Ahmedabad",
+    "arrival_city": "Kochi",
+    "departure_time": "2026-12-12T06:00:00Z",
+    "arrival_time": "2026-12-12T07:15:00Z",
+    "price": "3200.00",
+    "total_seats": 180,
+    "available_seats": 180,
+    "status": "On Time",
+    "created_at": "2026-12-12T06:22:10.738Z"
+  }
+},
+{
+  "model": "flights.flight",
+  "pk": 215,
+  "fields": {
+    "flight_number": "QP1014",
+    "airline": "Akasa Air",
+    "departure_airport": "COK",
+    "arrival_airport": "BLR",
+    "departure_city": "Kochi",
+    "arrival_city": "Bengaluru",
+    "departure_time": "2026-12-12T09:15:00Z",
+    "arrival_time": "2026-12-12T11:30:00Z",
+    "price": "3550.00",
+    "total_seats": 180,
+    "available_seats": 180,
+    "status": "On Time",
+    "created_at": "2026-12-12T06:22:10.738Z"
+  }
+},
+{
+  "model": "flights.flight",
+  "pk": 216,
+  "fields": {
+    "flight_number": "SG1015",
+    "airline": "SpiceJet",
+    "departure_airport": "BLR",
+    "arrival_airport": "MAA",
+    "departure_city": "Bengaluru",
+    "arrival_city": "Chennai",
+    "departure_time": "2026-12-12T12:30:00Z",
+    "arrival_time": "2026-12-12T15:45:00Z",
+    "price": "3900.00",
+    "total_seats": 180,
+    "available_seats": 180,
+    "status": "On Time",
+    "created_at": "2026-12-12T06:22:10.738Z"
+  }
+},
+{
+  "model": "flights.flight",
+  "pk": 217,
+  "fields": {
+    "flight_number": "AI1016",
+    "airline": "Air India",
+    "departure_airport": "MAA",
+    "arrival_airport": "BOM",
+    "departure_city": "Chennai",
+    "arrival_city": "Mumbai",
+    "departure_time": "2026-12-12T15:45:00Z",
+    "arrival_time": "2026-12-12T17:00:00Z",
+    "price": "4250.00",
+    "total_seats": 180,
+    "available_seats": 180,
+    "status": "On Time",
+    "created_at": "2026-12-12T06:22:10.738Z"
+  }
+},
+{
+  "model": "flights.flight",
+  "pk": 218,
+  "fields": {
+    "flight_number": "6E1017",
+    "airline": "IndiGo",
+    "departure_airport": "BOM",
+    "arrival_airport": "DEL",
+    "departure_city": "Mumbai",
+    "arrival_city": "Delhi",
+    "departure_time": "2026-12-12T18:00:00Z",
+    "arrival_time": "2026-12-12T20:15:00Z",
+    "price": "4600.00",
+    "total_seats": 180,
+    "available_seats": 180,
+    "status": "On Time",
+    "created_at": "2026-12-12T06:22:10.738Z"
+  }
+},
+{
+  "model": "flights.flight",
+  "pk": 219,
+  "fields": {
+    "flight_number": "IX1018",
+    "airline": "Air India Express",
+    "departure_airport": "DEL",
+    "arrival_airport": "HYD",
+    "departure_city": "Delhi",
+    "arrival_city": "Hyderabad",
+    "departure_time": "2026-12-12T21:15:00Z",
+    "arrival_time": "2026-12-13T00:30:00Z",
+    "price": "4950.00",
+    "total_seats": 180,
+    "available_seats": 180,
+    "status": "On Time",
+    "created_at": "2026-12-12T06:22:10.738Z"
+  }
+},
+{
+  "model": "flights.flight",
+  "pk": 220,
+  "fields": {
+    "flight_number": "QP1019",
+    "airline": "Akasa Air",
+    "departure_airport": "HYD",
+    "arrival_airport": "CCJ",
+    "departure_city": "Hyderabad",
+    "arrival_city": "Calicut",
+    "departure_time": "2026-12-12T06:30:00Z",
+    "arrival_time": "2026-12-12T07:45:00Z",
+    "price": "5300.00",
+    "total_seats": 180,
+    "available_seats": 180,
+    "status": "On Time",
+    "created_at": "2026-12-12T06:22:10.738Z"
+  }
+},
+{
+  "model": "flights.flight",
+  "pk": 221,
+  "fields": {
+    "flight_number": "SG1020",
+    "airline": "SpiceJet",
+    "departure_airport": "CCJ",
+    "arrival_airport": "CNN",
+    "departure_city": "Calicut",
+    "arrival_city": "Kannur",
+    "departure_time": "2026-12-12T09:45:00Z",
+    "arrival_time": "2026-12-12T12:00:00Z",
+    "price": "5650.00",
+    "total_seats": 180,
+    "available_seats": 180,
+    "status": "On Time",
+    "created_at": "2026-12-12T06:22:10.738Z"
+  }
+},
+{
+  "model": "flights.flight",
+  "pk": 222,
+  "fields": {
+    "flight_number": "AI1021",
+    "airline": "Air India",
+    "departure_airport": "CNN",
+    "arrival_airport": "TRV",
+    "departure_city": "Kannur",
+    "arrival_city": "Trivandrum",
+    "departure_time": "2026-12-12T12:00:00Z",
+    "arrival_time": "2026-12-12T15:15:00Z",
+    "price": "2500.00",
+    "total_seats": 180,
+    "available_seats": 180,
+    "status": "On Time",
+    "created_at": "2026-12-12T06:22:10.738Z"
+  }
+},
+{
+  "model": "flights.flight",
+  "pk": 223,
+  "fields": {
+    "flight_number": "6E1022",
+    "airline": "IndiGo",
+    "departure_airport": "TRV",
+    "arrival_airport": "GOX",
+    "departure_city": "Trivandrum",
+    "arrival_city": "Goa",
+    "departure_time": "2026-12-12T15:15:00Z",
+    "arrival_time": "2026-12-12T16:30:00Z",
+    "price": "2850.00",
+    "total_seats": 180,
+    "available_seats": 180,
+    "status": "On Time",
+    "created_at": "2026-12-12T06:22:10.738Z"
+  }
+},
+{
+  "model": "flights.flight",
+  "pk": 224,
+  "fields": {
+    "flight_number": "IX1023",
+    "airline": "Air India Express",
+    "departure_airport": "GOX",
+    "arrival_airport": "PNQ",
+    "departure_city": "Goa",
+    "arrival_city": "Pune",
+    "departure_time": "2026-12-12T18:30:00Z",
+    "arrival_time": "2026-12-12T20:45:00Z",
+    "price": "3200.00",
+    "total_seats": 180,
+    "available_seats": 180,
+    "status": "On Time",
+    "created_at": "2026-12-12T06:22:10.738Z"
+  }
+},
+{
+  "model": "flights.flight",
+  "pk": 225,
+  "fields": {
+    "flight_number": "QP1024",
+    "airline": "Akasa Air",
+    "departure_airport": "PNQ",
+    "arrival_airport": "CCU",
+    "departure_city": "Pune",
+    "arrival_city": "Kolkata",
+    "departure_time": "2026-12-12T21:45:00Z",
+    "arrival_time": "2026-12-13T01:00:00Z",
+    "price": "3550.00",
+    "total_seats": 180,
+    "available_seats": 180,
+    "status": "On Time",
+    "created_at": "2026-12-12T06:22:10.738Z"
+  }
+},
+{
+  "model": "flights.flight",
+  "pk": 226,
+  "fields": {
+    "flight_number": "SG1025",
+    "airline": "SpiceJet",
+    "departure_airport": "CCU",
+    "arrival_airport": "AMD",
+    "departure_city": "Kolkata",
+    "arrival_city": "Ahmedabad",
+    "departure_time": "2026-12-13T06:00:00Z",
+    "arrival_time": "2026-12-13T07:15:00Z",
+    "price": "3900.00",
+    "total_seats": 180,
+    "available_seats": 180,
+    "status": "On Time",
+    "created_at": "2026-12-12T06:22:10.738Z"
+  }
+},
+{
+  "model": "flights.flight",
+  "pk": 227,
+  "fields": {
+    "flight_number": "AI1026",
+    "airline": "Air India",
+    "departure_airport": "AMD",
+    "arrival_airport": "COK",
+    "departure_city": "Ahmedabad",
+    "arrival_city": "Kochi",
+    "departure_time": "2026-12-13T09:15:00Z",
+    "arrival_time": "2026-12-13T11:30:00Z",
+    "price": "4250.00",
+    "total_seats": 180,
+    "available_seats": 180,
+    "status": "On Time",
+    "created_at": "2026-12-12T06:22:10.738Z"
+  }
+},
+{
+  "model": "flights.flight",
+  "pk": 228,
+  "fields": {
+    "flight_number": "6E1027",
+    "airline": "IndiGo",
+    "departure_airport": "COK",
+    "arrival_airport": "BLR",
+    "departure_city": "Kochi",
+    "arrival_city": "Bengaluru",
+    "departure_time": "2026-12-13T12:30:00Z",
+    "arrival_time": "2026-12-13T15:45:00Z",
+    "price": "4600.00",
+    "total_seats": 180,
+    "available_seats": 180,
+    "status": "On Time",
+    "created_at": "2026-12-12T06:22:10.738Z"
+  }
+},
+{
+  "model": "flights.flight",
+  "pk": 229,
+  "fields": {
+    "flight_number": "IX1028",
+    "airline": "Air India Express",
+    "departure_airport": "BLR",
+    "arrival_airport": "MAA",
+    "departure_city": "Bengaluru",
+    "arrival_city": "Chennai",
+    "departure_time": "2026-12-13T15:45:00Z",
+    "arrival_time": "2026-12-13T17:00:00Z",
+    "price": "4950.00",
+    "total_seats": 180,
+    "available_seats": 180,
+    "status": "On Time",
+    "created_at": "2026-12-12T06:22:10.738Z"
+  }
+},
+{
+  "model": "flights.flight",
+  "pk": 230,
+  "fields": {
+    "flight_number": "QP1029",
+    "airline": "Akasa Air",
+    "departure_airport": "MAA",
+    "arrival_airport": "BOM",
+    "departure_city": "Chennai",
+    "arrival_city": "Mumbai",
+    "departure_time": "2026-12-13T18:00:00Z",
+    "arrival_time": "2026-12-13T20:15:00Z",
+    "price": "5300.00",
+    "total_seats": 180,
+    "available_seats": 180,
+    "status": "On Time",
+    "created_at": "2026-12-12T06:22:10.738Z"
+  }
+},
+{
+  "model": "flights.flight",
+  "pk": 231,
+  "fields": {
+    "flight_number": "SG1030",
+    "airline": "SpiceJet",
+    "departure_airport": "BOM",
+    "arrival_airport": "DEL",
+    "departure_city": "Mumbai",
+    "arrival_city": "Delhi",
+    "departure_time": "2026-12-13T21:15:00Z",
+    "arrival_time": "2026-12-14T00:30:00Z",
+    "price": "5650.00",
+    "total_seats": 180,
+    "available_seats": 180,
+    "status": "On Time",
+    "created_at": "2026-12-12T06:22:10.738Z"
+  }
+},
+{
+  "model": "flights.flight",
+  "pk": 232,
+  "fields": {
+    "flight_number": "AI1031",
+    "airline": "Air India",
+    "departure_airport": "DEL",
+    "arrival_airport": "HYD",
+    "departure_city": "Delhi",
+    "arrival_city": "Hyderabad",
+    "departure_time": "2026-12-13T06:30:00Z",
+    "arrival_time": "2026-12-13T07:45:00Z",
+    "price": "2500.00",
+    "total_seats": 180,
+    "available_seats": 180,
+    "status": "On Time",
+    "created_at": "2026-12-12T06:22:10.738Z"
+  }
+},
+{
+  "model": "flights.flight",
+  "pk": 233,
+  "fields": {
+    "flight_number": "6E1032",
+    "airline": "IndiGo",
+    "departure_airport": "HYD",
+    "arrival_airport": "CCJ",
+    "departure_city": "Hyderabad",
+    "arrival_city": "Calicut",
+    "departure_time": "2026-12-13T09:45:00Z",
+    "arrival_time": "2026-12-13T12:00:00Z",
+    "price": "2850.00",
+    "total_seats": 180,
+    "available_seats": 180,
+    "status": "On Time",
+    "created_at": "2026-12-12T06:22:10.738Z"
+  }
+},
+{
+  "model": "flights.flight",
+  "pk": 234,
+  "fields": {
+    "flight_number": "IX1033",
+    "airline": "Air India Express",
+    "departure_airport": "CCJ",
+    "arrival_airport": "CNN",
+    "departure_city": "Calicut",
+    "arrival_city": "Kannur",
+    "departure_time": "2026-12-13T12:00:00Z",
+    "arrival_time": "2026-12-13T15:15:00Z",
+    "price": "3200.00",
+    "total_seats": 180,
+    "available_seats": 180,
+    "status": "On Time",
+    "created_at": "2026-12-12T06:22:10.738Z"
+  }
+},
+{
+  "model": "flights.flight",
+  "pk": 235,
+  "fields": {
+    "flight_number": "QP1034",
+    "airline": "Akasa Air",
+    "departure_airport": "CNN",
+    "arrival_airport": "TRV",
+    "departure_city": "Kannur",
+    "arrival_city": "Trivandrum",
+    "departure_time": "2026-12-13T15:15:00Z",
+    "arrival_time": "2026-12-13T16:30:00Z",
+    "price": "3550.00",
+    "total_seats": 180,
+    "available_seats": 180,
+    "status": "On Time",
+    "created_at": "2026-12-12T06:22:10.738Z"
+  }
+},
+{
+  "model": "flights.flight",
+  "pk": 236,
+  "fields": {
+    "flight_number": "SG1035",
+    "airline": "SpiceJet",
+    "departure_airport": "TRV",
+    "arrival_airport": "GOX",
+    "departure_city": "Trivandrum",
+    "arrival_city": "Goa",
+    "departure_time": "2026-12-13T18:30:00Z",
+    "arrival_time": "2026-12-13T20:45:00Z",
+    "price": "3900.00",
+    "total_seats": 180,
+    "available_seats": 180,
+    "status": "On Time",
+    "created_at": "2026-12-12T06:22:10.738Z"
+  }
+},
+{
+  "model": "flights.flight",
+  "pk": 237,
+  "fields": {
+    "flight_number": "AI1036",
+    "airline": "Air India",
+    "departure_airport": "GOX",
+    "arrival_airport": "PNQ",
+    "departure_city": "Goa",
+    "arrival_city": "Pune",
+    "departure_time": "2026-12-13T21:45:00Z",
+    "arrival_time": "2026-12-14T01:00:00Z",
+    "price": "4250.00",
+    "total_seats": 180,
+    "available_seats": 180,
+    "status": "On Time",
+    "created_at": "2026-12-12T06:22:10.738Z"
+  }
+},
+{
+  "model": "flights.flight",
+  "pk": 238,
+  "fields": {
+    "flight_number": "6E1037",
+    "airline": "IndiGo",
+    "departure_airport": "PNQ",
+    "arrival_airport": "CCU",
+    "departure_city": "Pune",
+    "arrival_city": "Kolkata",
+    "departure_time": "2026-12-13T06:00:00Z",
+    "arrival_time": "2026-12-13T07:15:00Z",
+    "price": "4600.00",
+    "total_seats": 180,
+    "available_seats": 180,
+    "status": "On Time",
+    "created_at": "2026-12-12T06:22:10.738Z"
+  }
+},
+{
+  "model": "flights.flight",
+  "pk": 239,
+  "fields": {
+    "flight_number": "IX1038",
+    "airline": "Air India Express",
+    "departure_airport": "CCU",
+    "arrival_airport": "AMD",
+    "departure_city": "Kolkata",
+    "arrival_city": "Ahmedabad",
+    "departure_time": "2026-12-13T09:15:00Z",
+    "arrival_time": "2026-12-13T11:30:00Z",
+    "price": "4950.00",
+    "total_seats": 180,
+    "available_seats": 180,
+    "status": "On Time",
+    "created_at": "2026-12-12T06:22:10.738Z"
+  }
+},
+{
+  "model": "flights.flight",
+  "pk": 240,
+  "fields": {
+    "flight_number": "QP1039",
+    "airline": "Akasa Air",
+    "departure_airport": "AMD",
+    "arrival_airport": "COK",
+    "departure_city": "Ahmedabad",
+    "arrival_city": "Kochi",
+    "departure_time": "2026-12-13T12:30:00Z",
+    "arrival_time": "2026-12-13T15:45:00Z",
+    "price": "5300.00",
+    "total_seats": 180,
+    "available_seats": 180,
+    "status": "On Time",
+    "created_at": "2026-12-12T06:22:10.738Z"
+  }
+},
+{
+  "model": "flights.flight",
+  "pk": 241,
+  "fields": {
+    "flight_number": "SG1040",
+    "airline": "SpiceJet",
+    "departure_airport": "COK",
+    "arrival_airport": "BLR",
+    "departure_city": "Kochi",
+    "arrival_city": "Bengaluru",
+    "departure_time": "2026-12-13T15:45:00Z",
+    "arrival_time": "2026-12-13T17:00:00Z",
+    "price": "5650.00",
+    "total_seats": 180,
+    "available_seats": 180,
+    "status": "On Time",
+    "created_at": "2026-12-12T06:22:10.738Z"
+  }
+},
+{
+  "model": "flights.flight",
+  "pk": 242,
+  "fields": {
+    "flight_number": "AI1041",
+    "airline": "Air India",
+    "departure_airport": "BLR",
+    "arrival_airport": "MAA",
+    "departure_city": "Bengaluru",
+    "arrival_city": "Chennai",
+    "departure_time": "2026-12-13T18:00:00Z",
+    "arrival_time": "2026-12-13T20:15:00Z",
+    "price": "2500.00",
+    "total_seats": 180,
+    "available_seats": 180,
+    "status": "On Time",
+    "created_at": "2026-12-12T06:22:10.738Z"
+  }
+},
+{
+  "model": "flights.flight",
+  "pk": 243,
+  "fields": {
+    "flight_number": "6E1042",
+    "airline": "IndiGo",
+    "departure_airport": "MAA",
+    "arrival_airport": "BOM",
+    "departure_city": "Chennai",
+    "arrival_city": "Mumbai",
+    "departure_time": "2026-12-13T21:15:00Z",
+    "arrival_time": "2026-12-14T00:30:00Z",
+    "price": "2850.00",
+    "total_seats": 180,
+    "available_seats": 180,
+    "status": "On Time",
+    "created_at": "2026-12-12T06:22:10.738Z"
+  }
+},
+{
+  "model": "flights.flight",
+  "pk": 244,
+  "fields": {
+    "flight_number": "IX1043",
+    "airline": "Air India Express",
+    "departure_airport": "BOM",
+    "arrival_airport": "DEL",
+    "departure_city": "Mumbai",
+    "arrival_city": "Delhi",
+    "departure_time": "2026-12-13T06:30:00Z",
+    "arrival_time": "2026-12-13T07:45:00Z",
+    "price": "3200.00",
+    "total_seats": 180,
+    "available_seats": 180,
+    "status": "On Time",
+    "created_at": "2026-12-12T06:22:10.738Z"
+  }
+},
+{
+  "model": "flights.flight",
+  "pk": 245,
+  "fields": {
+    "flight_number": "QP1044",
+    "airline": "Akasa Air",
+    "departure_airport": "DEL",
+    "arrival_airport": "HYD",
+    "departure_city": "Delhi",
+    "arrival_city": "Hyderabad",
+    "departure_time": "2026-12-13T09:45:00Z",
+    "arrival_time": "2026-12-13T12:00:00Z",
+    "price": "3550.00",
+    "total_seats": 180,
+    "available_seats": 180,
+    "status": "On Time",
+    "created_at": "2026-12-12T06:22:10.738Z"
+  }
+},
+{
+  "model": "flights.flight",
+  "pk": 246,
+  "fields": {
+    "flight_number": "SG1045",
+    "airline": "SpiceJet",
+    "departure_airport": "HYD",
+    "arrival_airport": "CCJ",
+    "departure_city": "Hyderabad",
+    "arrival_city": "Calicut",
+    "departure_time": "2026-12-13T12:00:00Z",
+    "arrival_time": "2026-12-13T15:15:00Z",
+    "price": "3900.00",
+    "total_seats": 180,
+    "available_seats": 180,
+    "status": "On Time",
+    "created_at": "2026-12-12T06:22:10.738Z"
+  }
+},
+{
+  "model": "flights.flight",
+  "pk": 247,
+  "fields": {
+    "flight_number": "AI1046",
+    "airline": "Air India",
+    "departure_airport": "CCJ",
+    "arrival_airport": "CNN",
+    "departure_city": "Calicut",
+    "arrival_city": "Kannur",
+    "departure_time": "2026-12-13T15:15:00Z",
+    "arrival_time": "2026-12-13T16:30:00Z",
+    "price": "4250.00",
+    "total_seats": 180,
+    "available_seats": 180,
+    "status": "On Time",
+    "created_at": "2026-12-12T06:22:10.738Z"
+  }
+},
+{
+  "model": "flights.flight",
+  "pk": 248,
+  "fields": {
+    "flight_number": "6E1047",
+    "airline": "IndiGo",
+    "departure_airport": "CNN",
+    "arrival_airport": "TRV",
+    "departure_city": "Kannur",
+    "arrival_city": "Trivandrum",
+    "departure_time": "2026-12-13T18:30:00Z",
+    "arrival_time": "2026-12-13T20:45:00Z",
+    "price": "4600.00",
+    "total_seats": 180,
+    "available_seats": 180,
+    "status": "On Time",
+    "created_at": "2026-12-12T06:22:10.738Z"
+  }
+},
+{
+  "model": "flights.flight",
+  "pk": 249,
+  "fields": {
+    "flight_number": "IX1048",
+    "airline": "Air India Express",
+    "departure_airport": "TRV",
+    "arrival_airport": "GOX",
+    "departure_city": "Trivandrum",
+    "arrival_city": "Goa",
+    "departure_time": "2026-12-13T21:45:00Z",
+    "arrival_time": "2026-12-14T01:00:00Z",
+    "price": "4950.00",
+    "total_seats": 180,
+    "available_seats": 180,
+    "status": "On Time",
+    "created_at": "2026-12-12T06:22:10.738Z"
+  }
+},
+{
+  "model": "flights.flight",
+  "pk": 250,
+  "fields": {
+    "flight_number": "QP1049",
+    "airline": "Akasa Air",
+    "departure_airport": "GOX",
+    "arrival_airport": "PNQ",
+    "departure_city": "Goa",
+    "arrival_city": "Pune",
+    "departure_time": "2026-12-14T06:00:00Z",
+    "arrival_time": "2026-12-14T07:15:00Z",
+    "price": "5300.00",
+    "total_seats": 180,
+    "available_seats": 180,
+    "status": "On Time",
+    "created_at": "2026-12-12T06:22:10.738Z"
+  }
+},
+{
+  "model": "flights.flight",
+  "pk": 251,
+  "fields": {
+    "flight_number": "SG1050",
+    "airline": "SpiceJet",
+    "departure_airport": "PNQ",
+    "arrival_airport": "CCU",
+    "departure_city": "Pune",
+    "arrival_city": "Kolkata",
+    "departure_time": "2026-12-14T09:15:00Z",
+    "arrival_time": "2026-12-14T11:30:00Z",
+    "price": "5650.00",
+    "total_seats": 180,
+    "available_seats": 180,
+    "status": "On Time",
+    "created_at": "2026-12-12T06:22:10.738Z"
+  }
+},
+{
+  "model": "flights.flight",
+  "pk": 252,
+  "fields": {
+    "flight_number": "AI1051",
+    "airline": "Air India",
+    "departure_airport": "CCU",
+    "arrival_airport": "AMD",
+    "departure_city": "Kolkata",
+    "arrival_city": "Ahmedabad",
+    "departure_time": "2026-12-14T12:30:00Z",
+    "arrival_time": "2026-12-14T15:45:00Z",
+    "price": "2500.00",
+    "total_seats": 180,
+    "available_seats": 180,
+    "status": "On Time",
+    "created_at": "2026-12-12T06:22:10.738Z"
+  }
+},
+{
+  "model": "flights.flight",
+  "pk": 253,
+  "fields": {
+    "flight_number": "6E1052",
+    "airline": "IndiGo",
+    "departure_airport": "AMD",
+    "arrival_airport": "COK",
+    "departure_city": "Ahmedabad",
+    "arrival_city": "Kochi",
+    "departure_time": "2026-12-14T15:45:00Z",
+    "arrival_time": "2026-12-14T17:00:00Z",
+    "price": "2850.00",
+    "total_seats": 180,
+    "available_seats": 180,
+    "status": "On Time",
+    "created_at": "2026-12-12T06:22:10.738Z"
+  }
+},
+{
+  "model": "flights.flight",
+  "pk": 254,
+  "fields": {
+    "flight_number": "IX1053",
+    "airline": "Air India Express",
+    "departure_airport": "COK",
+    "arrival_airport": "BLR",
+    "departure_city": "Kochi",
+    "arrival_city": "Bengaluru",
+    "departure_time": "2026-12-14T18:00:00Z",
+    "arrival_time": "2026-12-14T20:15:00Z",
+    "price": "3200.00",
+    "total_seats": 180,
+    "available_seats": 180,
+    "status": "On Time",
+    "created_at": "2026-12-12T06:22:10.738Z"
+  }
+},
+{
+  "model": "flights.flight",
+  "pk": 255,
+  "fields": {
+    "flight_number": "QP1054",
+    "airline": "Akasa Air",
+    "departure_airport": "BLR",
+    "arrival_airport": "MAA",
+    "departure_city": "Bengaluru",
+    "arrival_city": "Chennai",
+    "departure_time": "2026-12-14T21:15:00Z",
+    "arrival_time": "2026-12-15T00:30:00Z",
+    "price": "3550.00",
+    "total_seats": 180,
+    "available_seats": 180,
+    "status": "On Time",
+    "created_at": "2026-12-12T06:22:10.738Z"
+  }
+},
+{
+  "model": "flights.flight",
+  "pk": 256,
+  "fields": {
+    "flight_number": "SG1055",
+    "airline": "SpiceJet",
+    "departure_airport": "MAA",
+    "arrival_airport": "BOM",
+    "departure_city": "Chennai",
+    "arrival_city": "Mumbai",
+    "departure_time": "2026-12-14T06:30:00Z",
+    "arrival_time": "2026-12-14T07:45:00Z",
+    "price": "3900.00",
+    "total_seats": 180,
+    "available_seats": 180,
+    "status": "On Time",
+    "created_at": "2026-12-12T06:22:10.738Z"
+  }
+},
+{
+  "model": "flights.flight",
+  "pk": 257,
+  "fields": {
+    "flight_number": "AI1056",
+    "airline": "Air India",
+    "departure_airport": "BOM",
+    "arrival_airport": "DEL",
+    "departure_city": "Mumbai",
+    "arrival_city": "Delhi",
+    "departure_time": "2026-12-14T09:45:00Z",
+    "arrival_time": "2026-12-14T12:00:00Z",
+    "price": "4250.00",
+    "total_seats": 180,
+    "available_seats": 180,
+    "status": "On Time",
+    "created_at": "2026-12-12T06:22:10.738Z"
+  }
+},
+{
+  "model": "flights.flight",
+  "pk": 258,
+  "fields": {
+    "flight_number": "6E1057",
+    "airline": "IndiGo",
+    "departure_airport": "DEL",
+    "arrival_airport": "HYD",
+    "departure_city": "Delhi",
+    "arrival_city": "Hyderabad",
+    "departure_time": "2026-12-14T12:00:00Z",
+    "arrival_time": "2026-12-14T15:15:00Z",
+    "price": "4600.00",
+    "total_seats": 180,
+    "available_seats": 180,
+    "status": "On Time",
+    "created_at": "2026-12-12T06:22:10.738Z"
+  }
+},
+{
+  "model": "flights.flight",
+  "pk": 259,
+  "fields": {
+    "flight_number": "IX1058",
+    "airline": "Air India Express",
+    "departure_airport": "HYD",
+    "arrival_airport": "CCJ",
+    "departure_city": "Hyderabad",
+    "arrival_city": "Calicut",
+    "departure_time": "2026-12-14T15:15:00Z",
+    "arrival_time": "2026-12-14T16:30:00Z",
+    "price": "4950.00",
+    "total_seats": 180,
+    "available_seats": 180,
+    "status": "On Time",
+    "created_at": "2026-12-12T06:22:10.738Z"
+  }
+},
+{
+  "model": "flights.flight",
+  "pk": 260,
+  "fields": {
+    "flight_number": "QP1059",
+    "airline": "Akasa Air",
+    "departure_airport": "CCJ",
+    "arrival_airport": "CNN",
+    "departure_city": "Calicut",
+    "arrival_city": "Kannur",
+    "departure_time": "2026-12-14T18:30:00Z",
+    "arrival_time": "2026-12-14T20:45:00Z",
+    "price": "5300.00",
+    "total_seats": 180,
+    "available_seats": 180,
+    "status": "On Time",
+    "created_at": "2026-12-12T06:22:10.738Z"
+  }
+},
+{
+  "model": "flights.flight",
+  "pk": 261,
+  "fields": {
+    "flight_number": "SG1060",
+    "airline": "SpiceJet",
+    "departure_airport": "CNN",
+    "arrival_airport": "TRV",
+    "departure_city": "Kannur",
+    "arrival_city": "Trivandrum",
+    "departure_time": "2026-12-14T21:45:00Z",
+    "arrival_time": "2026-12-15T01:00:00Z",
+    "price": "5650.00",
+    "total_seats": 180,
+    "available_seats": 180,
+    "status": "On Time",
+    "created_at": "2026-12-12T06:22:10.738Z"
+  }
+},
+{
+  "model": "flights.flight",
+  "pk": 262,
+  "fields": {
+    "flight_number": "AI1061",
+    "airline": "Air India",
+    "departure_airport": "TRV",
+    "arrival_airport": "GOX",
+    "departure_city": "Trivandrum",
+    "arrival_city": "Goa",
+    "departure_time": "2026-12-14T06:00:00Z",
+    "arrival_time": "2026-12-14T07:15:00Z",
+    "price": "2500.00",
+    "total_seats": 180,
+    "available_seats": 180,
+    "status": "On Time",
+    "created_at": "2026-12-12T06:22:10.738Z"
+  }
+},
+{
+  "model": "flights.flight",
+  "pk": 263,
+  "fields": {
+    "flight_number": "6E1062",
+    "airline": "IndiGo",
+    "departure_airport": "GOX",
+    "arrival_airport": "PNQ",
+    "departure_city": "Goa",
+    "arrival_city": "Pune",
+    "departure_time": "2026-12-14T09:15:00Z",
+    "arrival_time": "2026-12-14T11:30:00Z",
+    "price": "2850.00",
+    "total_seats": 180,
+    "available_seats": 180,
+    "status": "On Time",
+    "created_at": "2026-12-12T06:22:10.738Z"
+  }
+},
+{
+  "model": "flights.flight",
+  "pk": 264,
+  "fields": {
+    "flight_number": "IX1063",
+    "airline": "Air India Express",
+    "departure_airport": "PNQ",
+    "arrival_airport": "CCU",
+    "departure_city": "Pune",
+    "arrival_city": "Kolkata",
+    "departure_time": "2026-12-14T12:30:00Z",
+    "arrival_time": "2026-12-14T15:45:00Z",
+    "price": "3200.00",
+    "total_seats": 180,
+    "available_seats": 180,
+    "status": "On Time",
+    "created_at": "2026-12-12T06:22:10.738Z"
+  }
+},
+{
+  "model": "flights.flight",
+  "pk": 265,
+  "fields": {
+    "flight_number": "QP1064",
+    "airline": "Akasa Air",
+    "departure_airport": "CCU",
+    "arrival_airport": "AMD",
+    "departure_city": "Kolkata",
+    "arrival_city": "Ahmedabad",
+    "departure_time": "2026-12-14T15:45:00Z",
+    "arrival_time": "2026-12-14T17:00:00Z",
+    "price": "3550.00",
+    "total_seats": 180,
+    "available_seats": 180,
+    "status": "On Time",
+    "created_at": "2026-12-12T06:22:10.738Z"
+  }
+},
+{
+  "model": "flights.flight",
+  "pk": 266,
+  "fields": {
+    "flight_number": "SG1065",
+    "airline": "SpiceJet",
+    "departure_airport": "AMD",
+    "arrival_airport": "COK",
+    "departure_city": "Ahmedabad",
+    "arrival_city": "Kochi",
+    "departure_time": "2026-12-14T18:00:00Z",
+    "arrival_time": "2026-12-14T20:15:00Z",
+    "price": "3900.00",
+    "total_seats": 180,
+    "available_seats": 180,
+    "status": "On Time",
+    "created_at": "2026-12-12T06:22:10.738Z"
+  }
+},
+{
+  "model": "flights.flight",
+  "pk": 267,
+  "fields": {
+    "flight_number": "AI1066",
+    "airline": "Air India",
+    "departure_airport": "COK",
+    "arrival_airport": "BLR",
+    "departure_city": "Kochi",
+    "arrival_city": "Bengaluru",
+    "departure_time": "2026-12-14T21:15:00Z",
+    "arrival_time": "2026-12-15T00:30:00Z",
+    "price": "4250.00",
+    "total_seats": 180,
+    "available_seats": 180,
+    "status": "On Time",
+    "created_at": "2026-12-12T06:22:10.738Z"
+  }
+},
+{
+  "model": "flights.flight",
+  "pk": 268,
+  "fields": {
+    "flight_number": "6E1067",
+    "airline": "IndiGo",
+    "departure_airport": "BLR",
+    "arrival_airport": "MAA",
+    "departure_city": "Bengaluru",
+    "arrival_city": "Chennai",
+    "departure_time": "2026-12-14T06:30:00Z",
+    "arrival_time": "2026-12-14T07:45:00Z",
+    "price": "4600.00",
+    "total_seats": 180,
+    "available_seats": 180,
+    "status": "On Time",
+    "created_at": "2026-12-12T06:22:10.738Z"
+  }
+},
+{
+  "model": "flights.flight",
+  "pk": 269,
+  "fields": {
+    "flight_number": "IX1068",
+    "airline": "Air India Express",
+    "departure_airport": "MAA",
+    "arrival_airport": "BOM",
+    "departure_city": "Chennai",
+    "arrival_city": "Mumbai",
+    "departure_time": "2026-12-14T09:45:00Z",
+    "arrival_time": "2026-12-14T12:00:00Z",
+    "price": "4950.00",
+    "total_seats": 180,
+    "available_seats": 180,
+    "status": "On Time",
+    "created_at": "2026-12-12T06:22:10.738Z"
+  }
+},
+{
+  "model": "flights.flight",
+  "pk": 270,
+  "fields": {
+    "flight_number": "QP1069",
+    "airline": "Akasa Air",
+    "departure_airport": "BOM",
+    "arrival_airport": "DEL",
+    "departure_city": "Mumbai",
+    "arrival_city": "Delhi",
+    "departure_time": "2026-12-14T12:00:00Z",
+    "arrival_time": "2026-12-14T15:15:00Z",
+    "price": "5300.00",
+    "total_seats": 180,
+    "available_seats": 180,
+    "status": "On Time",
+    "created_at": "2026-12-12T06:22:10.738Z"
+  }
+},
+{
+  "model": "flights.flight",
+  "pk": 271,
+  "fields": {
+    "flight_number": "SG1070",
+    "airline": "SpiceJet",
+    "departure_airport": "DEL",
+    "arrival_airport": "HYD",
+    "departure_city": "Delhi",
+    "arrival_city": "Hyderabad",
+    "departure_time": "2026-12-14T15:15:00Z",
+    "arrival_time": "2026-12-14T16:30:00Z",
+    "price": "5650.00",
+    "total_seats": 180,
+    "available_seats": 180,
+    "status": "On Time",
+    "created_at": "2026-12-12T06:22:10.738Z"
+  }
+},
+{
+  "model": "flights.flight",
+  "pk": 272,
+  "fields": {
+    "flight_number": "AI1071",
+    "airline": "Air India",
+    "departure_airport": "HYD",
+    "arrival_airport": "CCJ",
+    "departure_city": "Hyderabad",
+    "arrival_city": "Calicut",
+    "departure_time": "2026-12-14T18:30:00Z",
+    "arrival_time": "2026-12-14T20:45:00Z",
+    "price": "2500.00",
+    "total_seats": 180,
+    "available_seats": 180,
+    "status": "On Time",
+    "created_at": "2026-12-12T06:22:10.738Z"
+  }
+},
+{
+  "model": "flights.flight",
+  "pk": 273,
+  "fields": {
+    "flight_number": "6E1072",
+    "airline": "IndiGo",
+    "departure_airport": "CCJ",
+    "arrival_airport": "CNN",
+    "departure_city": "Calicut",
+    "arrival_city": "Kannur",
+    "departure_time": "2026-12-14T21:45:00Z",
+    "arrival_time": "2026-12-15T01:00:00Z",
+    "price": "2850.00",
+    "total_seats": 180,
+    "available_seats": 180,
+    "status": "On Time",
+    "created_at": "2026-12-12T06:22:10.738Z"
+  }
+},
+{
+  "model": "flights.flight",
+  "pk": 274,
+  "fields": {
+    "flight_number": "IX1073",
+    "airline": "Air India Express",
+    "departure_airport": "CNN",
+    "arrival_airport": "TRV",
+    "departure_city": "Kannur",
+    "arrival_city": "Trivandrum",
+    "departure_time": "2026-12-15T06:00:00Z",
+    "arrival_time": "2026-12-15T07:15:00Z",
+    "price": "3200.00",
+    "total_seats": 180,
+    "available_seats": 180,
+    "status": "On Time",
+    "created_at": "2026-12-12T06:22:10.738Z"
+  }
+},
+{
+  "model": "flights.flight",
+  "pk": 275,
+  "fields": {
+    "flight_number": "QP1074",
+    "airline": "Akasa Air",
+    "departure_airport": "TRV",
+    "arrival_airport": "GOX",
+    "departure_city": "Trivandrum",
+    "arrival_city": "Goa",
+    "departure_time": "2026-12-15T09:15:00Z",
+    "arrival_time": "2026-12-15T11:30:00Z",
+    "price": "3550.00",
+    "total_seats": 180,
+    "available_seats": 180,
+    "status": "On Time",
+    "created_at": "2026-12-12T06:22:10.738Z"
+  }
+},
+{
+  "model": "flights.flight",
+  "pk": 276,
+  "fields": {
+    "flight_number": "SG1075",
+    "airline": "SpiceJet",
+    "departure_airport": "GOX",
+    "arrival_airport": "PNQ",
+    "departure_city": "Goa",
+    "arrival_city": "Pune",
+    "departure_time": "2026-12-15T12:30:00Z",
+    "arrival_time": "2026-12-15T15:45:00Z",
+    "price": "3900.00",
+    "total_seats": 180,
+    "available_seats": 180,
+    "status": "On Time",
+    "created_at": "2026-12-12T06:22:10.738Z"
+  }
+},
+{
+  "model": "flights.flight",
+  "pk": 277,
+  "fields": {
+    "flight_number": "AI1076",
+    "airline": "Air India",
+    "departure_airport": "PNQ",
+    "arrival_airport": "CCU",
+    "departure_city": "Pune",
+    "arrival_city": "Kolkata",
+    "departure_time": "2026-12-15T15:45:00Z",
+    "arrival_time": "2026-12-15T17:00:00Z",
+    "price": "4250.00",
+    "total_seats": 180,
+    "available_seats": 180,
+    "status": "On Time",
+    "created_at": "2026-12-12T06:22:10.738Z"
+  }
+},
+{
+  "model": "flights.flight",
+  "pk": 278,
+  "fields": {
+    "flight_number": "6E1077",
+    "airline": "IndiGo",
+    "departure_airport": "CCU",
+    "arrival_airport": "AMD",
+    "departure_city": "Kolkata",
+    "arrival_city": "Ahmedabad",
+    "departure_time": "2026-12-15T18:00:00Z",
+    "arrival_time": "2026-12-15T20:15:00Z",
+    "price": "4600.00",
+    "total_seats": 180,
+    "available_seats": 180,
+    "status": "On Time",
+    "created_at": "2026-12-12T06:22:10.770Z"
+  }
+},
+{
+  "model": "flights.flight",
+  "pk": 279,
+  "fields": {
+    "flight_number": "IX1078",
+    "airline": "Air India Express",
+    "departure_airport": "AMD",
+    "arrival_airport": "COK",
+    "departure_city": "Ahmedabad",
+    "arrival_city": "Kochi",
+    "departure_time": "2026-12-15T21:15:00Z",
+    "arrival_time": "2026-12-16T00:30:00Z",
+    "price": "4950.00",
+    "total_seats": 180,
+    "available_seats": 180,
+    "status": "On Time",
+    "created_at": "2026-12-12T06:22:10.770Z"
+  }
+},
+{
+  "model": "flights.flight",
+  "pk": 280,
+  "fields": {
+    "flight_number": "QP1079",
+    "airline": "Akasa Air",
+    "departure_airport": "COK",
+    "arrival_airport": "BLR",
+    "departure_city": "Kochi",
+    "arrival_city": "Bengaluru",
+    "departure_time": "2026-12-15T06:30:00Z",
+    "arrival_time": "2026-12-15T07:45:00Z",
+    "price": "5300.00",
+    "total_seats": 180,
+    "available_seats": 180,
+    "status": "On Time",
+    "created_at": "2026-12-12T06:22:10.770Z"
+  }
+},
+{
+  "model": "flights.flight",
+  "pk": 281,
+  "fields": {
+    "flight_number": "SG1080",
+    "airline": "SpiceJet",
+    "departure_airport": "BLR",
+    "arrival_airport": "MAA",
+    "departure_city": "Bengaluru",
+    "arrival_city": "Chennai",
+    "departure_time": "2026-12-15T09:45:00Z",
+    "arrival_time": "2026-12-15T12:00:00Z",
+    "price": "5650.00",
+    "total_seats": 180,
+    "available_seats": 180,
+    "status": "On Time",
+    "created_at": "2026-12-12T06:22:10.770Z"
+  }
+},
+{
+  "model": "flights.flight",
+  "pk": 282,
+  "fields": {
+    "flight_number": "AI1081",
+    "airline": "Air India",
+    "departure_airport": "MAA",
+    "arrival_airport": "BOM",
+    "departure_city": "Chennai",
+    "arrival_city": "Mumbai",
+    "departure_time": "2026-12-15T12:00:00Z",
+    "arrival_time": "2026-12-15T15:15:00Z",
+    "price": "2500.00",
+    "total_seats": 180,
+    "available_seats": 180,
+    "status": "On Time",
+    "created_at": "2026-12-12T06:22:10.770Z"
+  }
+},
+{
+  "model": "flights.flight",
+  "pk": 283,
+  "fields": {
+    "flight_number": "6E1082",
+    "airline": "IndiGo",
+    "departure_airport": "BOM",
+    "arrival_airport": "DEL",
+    "departure_city": "Mumbai",
+    "arrival_city": "Delhi",
+    "departure_time": "2026-12-15T15:15:00Z",
+    "arrival_time": "2026-12-15T16:30:00Z",
+    "price": "2850.00",
+    "total_seats": 180,
+    "available_seats": 180,
+    "status": "On Time",
+    "created_at": "2026-12-12T06:22:10.770Z"
+  }
+},
+{
+  "model": "flights.flight",
+  "pk": 284,
+  "fields": {
+    "flight_number": "IX1083",
+    "airline": "Air India Express",
+    "departure_airport": "DEL",
+    "arrival_airport": "HYD",
+    "departure_city": "Delhi",
+    "arrival_city": "Hyderabad",
+    "departure_time": "2026-12-15T18:30:00Z",
+    "arrival_time": "2026-12-15T20:45:00Z",
+    "price": "3200.00",
+    "total_seats": 180,
+    "available_seats": 180,
+    "status": "On Time",
+    "created_at": "2026-12-12T06:22:10.770Z"
+  }
+},
+{
+  "model": "flights.flight",
+  "pk": 285,
+  "fields": {
+    "flight_number": "QP1084",
+    "airline": "Akasa Air",
+    "departure_airport": "HYD",
+    "arrival_airport": "CCJ",
+    "departure_city": "Hyderabad",
+    "arrival_city": "Calicut",
+    "departure_time": "2026-12-15T21:45:00Z",
+    "arrival_time": "2026-12-16T01:00:00Z",
+    "price": "3550.00",
+    "total_seats": 180,
+    "available_seats": 180,
+    "status": "On Time",
+    "created_at": "2026-12-12T06:22:10.770Z"
+  }
+},
+{
+  "model": "flights.flight",
+  "pk": 286,
+  "fields": {
+    "flight_number": "SG1085",
+    "airline": "SpiceJet",
+    "departure_airport": "CCJ",
+    "arrival_airport": "CNN",
+    "departure_city": "Calicut",
+    "arrival_city": "Kannur",
+    "departure_time": "2026-12-15T06:00:00Z",
+    "arrival_time": "2026-12-15T07:15:00Z",
+    "price": "3900.00",
+    "total_seats": 180,
+    "available_seats": 180,
+    "status": "On Time",
+    "created_at": "2026-12-12T06:22:10.770Z"
+  }
+},
+{
+  "model": "flights.flight",
+  "pk": 287,
+  "fields": {
+    "flight_number": "AI1086",
+    "airline": "Air India",
+    "departure_airport": "CNN",
+    "arrival_airport": "TRV",
+    "departure_city": "Kannur",
+    "arrival_city": "Trivandrum",
+    "departure_time": "2026-12-15T09:15:00Z",
+    "arrival_time": "2026-12-15T11:30:00Z",
+    "price": "4250.00",
+    "total_seats": 180,
+    "available_seats": 180,
+    "status": "On Time",
+    "created_at": "2026-12-12T06:22:10.770Z"
+  }
+},
+{
+  "model": "flights.flight",
+  "pk": 288,
+  "fields": {
+    "flight_number": "6E1087",
+    "airline": "IndiGo",
+    "departure_airport": "TRV",
+    "arrival_airport": "GOX",
+    "departure_city": "Trivandrum",
+    "arrival_city": "Goa",
+    "departure_time": "2026-12-15T12:30:00Z",
+    "arrival_time": "2026-12-15T15:45:00Z",
+    "price": "4600.00",
+    "total_seats": 180,
+    "available_seats": 180,
+    "status": "On Time",
+    "created_at": "2026-12-12T06:22:10.770Z"
+  }
+},
+{
+  "model": "flights.flight",
+  "pk": 289,
+  "fields": {
+    "flight_number": "IX1088",
+    "airline": "Air India Express",
+    "departure_airport": "GOX",
+    "arrival_airport": "PNQ",
+    "departure_city": "Goa",
+    "arrival_city": "Pune",
+    "departure_time": "2026-12-15T15:45:00Z",
+    "arrival_time": "2026-12-15T17:00:00Z",
+    "price": "4950.00",
+    "total_seats": 180,
+    "available_seats": 180,
+    "status": "On Time",
+    "created_at": "2026-12-12T06:22:10.770Z"
+  }
+},
+{
+  "model": "flights.flight",
+  "pk": 290,
+  "fields": {
+    "flight_number": "QP1089",
+    "airline": "Akasa Air",
+    "departure_airport": "PNQ",
+    "arrival_airport": "CCU",
+    "departure_city": "Pune",
+    "arrival_city": "Kolkata",
+    "departure_time": "2026-12-15T18:00:00Z",
+    "arrival_time": "2026-12-15T20:15:00Z",
+    "price": "5300.00",
+    "total_seats": 180,
+    "available_seats": 180,
+    "status": "On Time",
+    "created_at": "2026-12-12T06:22:10.770Z"
+  }
+},
+{
+  "model": "flights.flight",
+  "pk": 291,
+  "fields": {
+    "flight_number": "SG1090",
+    "airline": "SpiceJet",
+    "departure_airport": "CCU",
+    "arrival_airport": "AMD",
+    "departure_city": "Kolkata",
+    "arrival_city": "Ahmedabad",
+    "departure_time": "2026-12-15T21:15:00Z",
+    "arrival_time": "2026-12-16T00:30:00Z",
+    "price": "5650.00",
+    "total_seats": 180,
+    "available_seats": 180,
+    "status": "On Time",
+    "created_at": "2026-12-12T06:22:10.770Z"
+  }
+},
+{
+  "model": "flights.flight",
+  "pk": 292,
+  "fields": {
+    "flight_number": "AI1091",
+    "airline": "Air India",
+    "departure_airport": "AMD",
+    "arrival_airport": "COK",
+    "departure_city": "Ahmedabad",
+    "arrival_city": "Kochi",
+    "departure_time": "2026-12-15T06:30:00Z",
+    "arrival_time": "2026-12-15T07:45:00Z",
+    "price": "2500.00",
+    "total_seats": 180,
+    "available_seats": 180,
+    "status": "On Time",
+    "created_at": "2026-12-12T06:22:10.770Z"
+  }
+},
+{
+  "model": "flights.flight",
+  "pk": 293,
+  "fields": {
+    "flight_number": "6E1092",
+    "airline": "IndiGo",
+    "departure_airport": "COK",
+    "arrival_airport": "BLR",
+    "departure_city": "Kochi",
+    "arrival_city": "Bengaluru",
+    "departure_time": "2026-12-15T09:45:00Z",
+    "arrival_time": "2026-12-15T12:00:00Z",
+    "price": "2850.00",
+    "total_seats": 180,
+    "available_seats": 180,
+    "status": "On Time",
+    "created_at": "2026-12-12T06:22:10.770Z"
+  }
+},
+{
+  "model": "flights.flight",
+  "pk": 294,
+  "fields": {
+    "flight_number": "IX1093",
+    "airline": "Air India Express",
+    "departure_airport": "BLR",
+    "arrival_airport": "MAA",
+    "departure_city": "Bengaluru",
+    "arrival_city": "Chennai",
+    "departure_time": "2026-12-15T12:00:00Z",
+    "arrival_time": "2026-12-15T15:15:00Z",
+    "price": "3200.00",
+    "total_seats": 180,
+    "available_seats": 180,
+    "status": "On Time",
+    "created_at": "2026-12-12T06:22:10.770Z"
+  }
+},
+{
+  "model": "flights.flight",
+  "pk": 295,
+  "fields": {
+    "flight_number": "QP1094",
+    "airline": "Akasa Air",
+    "departure_airport": "MAA",
+    "arrival_airport": "BOM",
+    "departure_city": "Chennai",
+    "arrival_city": "Mumbai",
+    "departure_time": "2026-12-15T15:15:00Z",
+    "arrival_time": "2026-12-15T16:30:00Z",
+    "price": "3550.00",
+    "total_seats": 180,
+    "available_seats": 180,
+    "status": "On Time",
+    "created_at": "2026-12-12T06:22:10.770Z"
+  }
+},
+{
+  "model": "flights.flight",
+  "pk": 296,
+  "fields": {
+    "flight_number": "SG1095",
+    "airline": "SpiceJet",
+    "departure_airport": "BOM",
+    "arrival_airport": "DEL",
+    "departure_city": "Mumbai",
+    "arrival_city": "Delhi",
+    "departure_time": "2026-12-15T18:30:00Z",
+    "arrival_time": "2026-12-15T20:45:00Z",
+    "price": "3900.00",
+    "total_seats": 180,
+    "available_seats": 180,
+    "status": "On Time",
+    "created_at": "2026-12-12T06:22:10.770Z"
+  }
+},
+{
+  "model": "flights.flight",
+  "pk": 297,
+  "fields": {
+    "flight_number": "AI1096",
+    "airline": "Air India",
+    "departure_airport": "DEL",
+    "arrival_airport": "HYD",
+    "departure_city": "Delhi",
+    "arrival_city": "Hyderabad",
+    "departure_time": "2026-12-15T21:45:00Z",
+    "arrival_time": "2026-12-16T01:00:00Z",
+    "price": "4250.00",
+    "total_seats": 180,
+    "available_seats": 180,
+    "status": "On Time",
+    "created_at": "2026-12-12T06:22:10.770Z"
+  }
+},
+{
+  "model": "flights.flight",
+  "pk": 298,
+  "fields": {
+    "flight_number": "6E1097",
+    "airline": "IndiGo",
+    "departure_airport": "HYD",
+    "arrival_airport": "CCJ",
+    "departure_city": "Hyderabad",
+    "arrival_city": "Calicut",
+    "departure_time": "2026-12-16T06:00:00Z",
+    "arrival_time": "2026-12-16T07:15:00Z",
+    "price": "4600.00",
+    "total_seats": 180,
+    "available_seats": 180,
+    "status": "On Time",
+    "created_at": "2026-12-12T06:22:10.770Z"
+  }
+},
+{
+  "model": "flights.flight",
+  "pk": 299,
+  "fields": {
+    "flight_number": "IX1098",
+    "airline": "Air India Express",
+    "departure_airport": "CCJ",
+    "arrival_airport": "CNN",
+    "departure_city": "Calicut",
+    "arrival_city": "Kannur",
+    "departure_time": "2026-12-16T09:15:00Z",
+    "arrival_time": "2026-12-16T11:30:00Z",
+    "price": "4950.00",
+    "total_seats": 180,
+    "available_seats": 180,
+    "status": "On Time",
+    "created_at": "2026-12-12T06:22:10.770Z"
+  }
+},
+{
+  "model": "flights.flight",
+  "pk": 300,
+  "fields": {
+    "flight_number": "QP1099",
+    "airline": "Akasa Air",
+    "departure_airport": "CNN",
+    "arrival_airport": "TRV",
+    "departure_city": "Kannur",
+    "arrival_city": "Trivandrum",
+    "departure_time": "2026-12-16T12:30:00Z",
+    "arrival_time": "2026-12-16T15:45:00Z",
+    "price": "5300.00",
+    "total_seats": 180,
+    "available_seats": 180,
+    "status": "On Time",
+    "created_at": "2026-12-12T06:22:10.770Z"
+  }
+},
+{
+  "model": "flights.flight",
+  "pk": 301,
+  "fields": {
+    "flight_number": "SG1100",
+    "airline": "SpiceJet",
+    "departure_airport": "TRV",
+    "arrival_airport": "GOX",
+    "departure_city": "Trivandrum",
+    "arrival_city": "Goa",
+    "departure_time": "2026-12-16T15:45:00Z",
+    "arrival_time": "2026-12-16T17:00:00Z",
+    "price": "5650.00",
+    "total_seats": 180,
+    "available_seats": 180,
+    "status": "On Time",
+    "created_at": "2026-12-12T06:22:10.770Z"
+  }
+},
+{
+  "model": "flights.flight",
+  "pk": 302,
+  "fields": {
+    "flight_number": "AI1101",
+    "airline": "Air India",
+    "departure_airport": "GOX",
+    "arrival_airport": "PNQ",
+    "departure_city": "Goa",
+    "arrival_city": "Pune",
+    "departure_time": "2026-12-16T18:00:00Z",
+    "arrival_time": "2026-12-16T20:15:00Z",
+    "price": "2500.00",
+    "total_seats": 180,
+    "available_seats": 180,
+    "status": "On Time",
+    "created_at": "2026-12-12T06:22:10.770Z"
+  }
+},
+{
+  "model": "flights.flight",
+  "pk": 303,
+  "fields": {
+    "flight_number": "6E1102",
+    "airline": "IndiGo",
+    "departure_airport": "PNQ",
+    "arrival_airport": "CCU",
+    "departure_city": "Pune",
+    "arrival_city": "Kolkata",
+    "departure_time": "2026-12-16T21:15:00Z",
+    "arrival_time": "2026-12-17T00:30:00Z",
+    "price": "2850.00",
+    "total_seats": 180,
+    "available_seats": 180,
+    "status": "On Time",
+    "created_at": "2026-12-12T06:22:10.770Z"
+  }
+},
+{
+  "model": "flights.flight",
+  "pk": 304,
+  "fields": {
+    "flight_number": "IX1103",
+    "airline": "Air India Express",
+    "departure_airport": "CCU",
+    "arrival_airport": "AMD",
+    "departure_city": "Kolkata",
+    "arrival_city": "Ahmedabad",
+    "departure_time": "2026-12-16T06:30:00Z",
+    "arrival_time": "2026-12-16T07:45:00Z",
+    "price": "3200.00",
+    "total_seats": 180,
+    "available_seats": 180,
+    "status": "On Time",
+    "created_at": "2026-12-12T06:22:10.770Z"
+  }
+},
+{
+  "model": "flights.flight",
+  "pk": 305,
+  "fields": {
+    "flight_number": "QP1104",
+    "airline": "Akasa Air",
+    "departure_airport": "AMD",
+    "arrival_airport": "COK",
+    "departure_city": "Ahmedabad",
+    "arrival_city": "Kochi",
+    "departure_time": "2026-12-16T09:45:00Z",
+    "arrival_time": "2026-12-16T12:00:00Z",
+    "price": "3550.00",
+    "total_seats": 180,
+    "available_seats": 180,
+    "status": "On Time",
+    "created_at": "2026-12-12T06:22:10.770Z"
+  }
+},
+{
+  "model": "flights.flight",
+  "pk": 306,
+  "fields": {
+    "flight_number": "SG1105",
+    "airline": "SpiceJet",
+    "departure_airport": "COK",
+    "arrival_airport": "BLR",
+    "departure_city": "Kochi",
+    "arrival_city": "Bengaluru",
+    "departure_time": "2026-12-16T12:00:00Z",
+    "arrival_time": "2026-12-16T15:15:00Z",
+    "price": "3900.00",
+    "total_seats": 180,
+    "available_seats": 180,
+    "status": "On Time",
+    "created_at": "2026-12-12T06:22:10.770Z"
+  }
+},
+{
+  "model": "flights.flight",
+  "pk": 307,
+  "fields": {
+    "flight_number": "AI1106",
+    "airline": "Air India",
+    "departure_airport": "BLR",
+    "arrival_airport": "MAA",
+    "departure_city": "Bengaluru",
+    "arrival_city": "Chennai",
+    "departure_time": "2026-12-16T15:15:00Z",
+    "arrival_time": "2026-12-16T16:30:00Z",
+    "price": "4250.00",
+    "total_seats": 180,
+    "available_seats": 180,
+    "status": "On Time",
+    "created_at": "2026-12-12T06:22:10.770Z"
+  }
+},
+{
+  "model": "flights.flight",
+  "pk": 308,
+  "fields": {
+    "flight_number": "6E1107",
+    "airline": "IndiGo",
+    "departure_airport": "MAA",
+    "arrival_airport": "BOM",
+    "departure_city": "Chennai",
+    "arrival_city": "Mumbai",
+    "departure_time": "2026-12-16T18:30:00Z",
+    "arrival_time": "2026-12-16T20:45:00Z",
+    "price": "4600.00",
+    "total_seats": 180,
+    "available_seats": 180,
+    "status": "On Time",
+    "created_at": "2026-12-12T06:22:10.770Z"
+  }
+},
+{
+  "model": "flights.flight",
+  "pk": 309,
+  "fields": {
+    "flight_number": "IX1108",
+    "airline": "Air India Express",
+    "departure_airport": "BOM",
+    "arrival_airport": "DEL",
+    "departure_city": "Mumbai",
+    "arrival_city": "Delhi",
+    "departure_time": "2026-12-16T21:45:00Z",
+    "arrival_time": "2026-12-17T01:00:00Z",
+    "price": "4950.00",
+    "total_seats": 180,
+    "available_seats": 180,
+    "status": "On Time",
+    "created_at": "2026-12-12T06:22:10.770Z"
+  }
+},
+{
+  "model": "flights.flight",
+  "pk": 310,
+  "fields": {
+    "flight_number": "QP1109",
+    "airline": "Akasa Air",
+    "departure_airport": "DEL",
+    "arrival_airport": "HYD",
+    "departure_city": "Delhi",
+    "arrival_city": "Hyderabad",
+    "departure_time": "2026-12-16T06:00:00Z",
+    "arrival_time": "2026-12-16T07:15:00Z",
+    "price": "5300.00",
+    "total_seats": 180,
+    "available_seats": 180,
+    "status": "On Time",
+    "created_at": "2026-12-12T06:22:10.770Z"
+  }
+},
+{
+  "model": "flights.flight",
+  "pk": 311,
+  "fields": {
+    "flight_number": "SG1110",
+    "airline": "SpiceJet",
+    "departure_airport": "HYD",
+    "arrival_airport": "CCJ",
+    "departure_city": "Hyderabad",
+    "arrival_city": "Calicut",
+    "departure_time": "2026-12-16T09:15:00Z",
+    "arrival_time": "2026-12-16T11:30:00Z",
+    "price": "5650.00",
+    "total_seats": 180,
+    "available_seats": 180,
+    "status": "On Time",
+    "created_at": "2026-12-12T06:22:10.770Z"
+  }
+},
+{
+  "model": "flights.flight",
+  "pk": 312,
+  "fields": {
+    "flight_number": "AI1111",
+    "airline": "Air India",
+    "departure_airport": "CCJ",
+    "arrival_airport": "CNN",
+    "departure_city": "Calicut",
+    "arrival_city": "Kannur",
+    "departure_time": "2026-12-16T12:30:00Z",
+    "arrival_time": "2026-12-16T15:45:00Z",
+    "price": "2500.00",
+    "total_seats": 180,
+    "available_seats": 180,
+    "status": "On Time",
+    "created_at": "2026-12-12T06:22:10.770Z"
+  }
+},
+{
+  "model": "flights.flight",
+  "pk": 313,
+  "fields": {
+    "flight_number": "6E1112",
+    "airline": "IndiGo",
+    "departure_airport": "CNN",
+    "arrival_airport": "TRV",
+    "departure_city": "Kannur",
+    "arrival_city": "Trivandrum",
+    "departure_time": "2026-12-16T15:45:00Z",
+    "arrival_time": "2026-12-16T17:00:00Z",
+    "price": "2850.00",
+    "total_seats": 180,
+    "available_seats": 180,
+    "status": "On Time",
+    "created_at": "2026-12-12T06:22:10.770Z"
+  }
+},
+{
+  "model": "flights.flight",
+  "pk": 314,
+  "fields": {
+    "flight_number": "IX1113",
+    "airline": "Air India Express",
+    "departure_airport": "TRV",
+    "arrival_airport": "GOX",
+    "departure_city": "Trivandrum",
+    "arrival_city": "Goa",
+    "departure_time": "2026-12-16T18:00:00Z",
+    "arrival_time": "2026-12-16T20:15:00Z",
+    "price": "3200.00",
+    "total_seats": 180,
+    "available_seats": 180,
+    "status": "On Time",
+    "created_at": "2026-12-12T06:22:10.770Z"
+  }
+},
+{
+  "model": "flights.flight",
+  "pk": 315,
+  "fields": {
+    "flight_number": "QP1114",
+    "airline": "Akasa Air",
+    "departure_airport": "GOX",
+    "arrival_airport": "PNQ",
+    "departure_city": "Goa",
+    "arrival_city": "Pune",
+    "departure_time": "2026-12-16T21:15:00Z",
+    "arrival_time": "2026-12-17T00:30:00Z",
+    "price": "3550.00",
+    "total_seats": 180,
+    "available_seats": 180,
+    "status": "On Time",
+    "created_at": "2026-12-12T06:22:10.770Z"
+  }
+},
+{
+  "model": "flights.flight",
+  "pk": 316,
+  "fields": {
+    "flight_number": "SG1115",
+    "airline": "SpiceJet",
+    "departure_airport": "PNQ",
+    "arrival_airport": "CCU",
+    "departure_city": "Pune",
+    "arrival_city": "Kolkata",
+    "departure_time": "2026-12-16T06:30:00Z",
+    "arrival_time": "2026-12-16T07:45:00Z",
+    "price": "3900.00",
+    "total_seats": 180,
+    "available_seats": 180,
+    "status": "On Time",
+    "created_at": "2026-12-12T06:22:10.770Z"
+  }
+},
+{
+  "model": "flights.flight",
+  "pk": 317,
+  "fields": {
+    "flight_number": "AI1116",
+    "airline": "Air India",
+    "departure_airport": "CCU",
+    "arrival_airport": "AMD",
+    "departure_city": "Kolkata",
+    "arrival_city": "Ahmedabad",
+    "departure_time": "2026-12-16T09:45:00Z",
+    "arrival_time": "2026-12-16T12:00:00Z",
+    "price": "4250.00",
+    "total_seats": 180,
+    "available_seats": 180,
+    "status": "On Time",
+    "created_at": "2026-12-12T06:22:10.770Z"
+  }
+},
+{
+  "model": "flights.flight",
+  "pk": 318,
+  "fields": {
+    "flight_number": "6E1117",
+    "airline": "IndiGo",
+    "departure_airport": "AMD",
+    "arrival_airport": "COK",
+    "departure_city": "Ahmedabad",
+    "arrival_city": "Kochi",
+    "departure_time": "2026-12-16T12:00:00Z",
+    "arrival_time": "2026-12-16T15:15:00Z",
+    "price": "4600.00",
+    "total_seats": 180,
+    "available_seats": 180,
+    "status": "On Time",
+    "created_at": "2026-12-12T06:22:10.770Z"
+  }
+},
+{
+  "model": "flights.flight",
+  "pk": 319,
+  "fields": {
+    "flight_number": "IX1118",
+    "airline": "Air India Express",
+    "departure_airport": "COK",
+    "arrival_airport": "BLR",
+    "departure_city": "Kochi",
+    "arrival_city": "Bengaluru",
+    "departure_time": "2026-12-16T15:15:00Z",
+    "arrival_time": "2026-12-16T16:30:00Z",
+    "price": "4950.00",
+    "total_seats": 180,
+    "available_seats": 180,
+    "status": "On Time",
+    "created_at": "2026-12-12T06:22:10.770Z"
+  }
+},
+{
+  "model": "flights.flight",
+  "pk": 320,
+  "fields": {
+    "flight_number": "QP1119",
+    "airline": "Akasa Air",
+    "departure_airport": "BLR",
+    "arrival_airport": "MAA",
+    "departure_city": "Bengaluru",
+    "arrival_city": "Chennai",
+    "departure_time": "2026-12-16T18:30:00Z",
+    "arrival_time": "2026-12-16T20:45:00Z",
+    "price": "5300.00",
+    "total_seats": 180,
+    "available_seats": 180,
+    "status": "On Time",
+    "created_at": "2026-12-12T06:22:10.770Z"
+  }
+},
+{
+  "model": "flights.flight",
+  "pk": 321,
+  "fields": {
+    "flight_number": "SG1120",
+    "airline": "SpiceJet",
+    "departure_airport": "MAA",
+    "arrival_airport": "BOM",
+    "departure_city": "Chennai",
+    "arrival_city": "Mumbai",
+    "departure_time": "2026-12-16T21:45:00Z",
+    "arrival_time": "2026-12-17T01:00:00Z",
+    "price": "5650.00",
+    "total_seats": 180,
+    "available_seats": 180,
+    "status": "On Time",
+    "created_at": "2026-12-12T06:22:10.770Z"
+  }
+},
+{
+  "model": "flights.flight",
+  "pk": 322,
+  "fields": {
+    "flight_number": "AI1121",
+    "airline": "Air India",
+    "departure_airport": "BOM",
+    "arrival_airport": "DEL",
+    "departure_city": "Mumbai",
+    "arrival_city": "Delhi",
+    "departure_time": "2026-12-17T06:00:00Z",
+    "arrival_time": "2026-12-17T07:15:00Z",
+    "price": "2500.00",
+    "total_seats": 180,
+    "available_seats": 180,
+    "status": "On Time",
+    "created_at": "2026-12-12T06:22:10.770Z"
+  }
+},
+{
+  "model": "flights.flight",
+  "pk": 323,
+  "fields": {
+    "flight_number": "6E1122",
+    "airline": "IndiGo",
+    "departure_airport": "DEL",
+    "arrival_airport": "HYD",
+    "departure_city": "Delhi",
+    "arrival_city": "Hyderabad",
+    "departure_time": "2026-12-17T09:15:00Z",
+    "arrival_time": "2026-12-17T11:30:00Z",
+    "price": "2850.00",
+    "total_seats": 180,
+    "available_seats": 180,
+    "status": "On Time",
+    "created_at": "2026-12-12T06:22:10.770Z"
+  }
+},
+{
+  "model": "flights.flight",
+  "pk": 324,
+  "fields": {
+    "flight_number": "IX1123",
+    "airline": "Air India Express",
+    "departure_airport": "HYD",
+    "arrival_airport": "CCJ",
+    "departure_city": "Hyderabad",
+    "arrival_city": "Calicut",
+    "departure_time": "2026-12-17T12:30:00Z",
+    "arrival_time": "2026-12-17T15:45:00Z",
+    "price": "3200.00",
+    "total_seats": 180,
+    "available_seats": 180,
+    "status": "On Time",
+    "created_at": "2026-12-12T06:22:10.770Z"
+  }
+},
+{
+  "model": "flights.flight",
+  "pk": 325,
+  "fields": {
+    "flight_number": "QP1124",
+    "airline": "Akasa Air",
+    "departure_airport": "CCJ",
+    "arrival_airport": "CNN",
+    "departure_city": "Calicut",
+    "arrival_city": "Kannur",
+    "departure_time": "2026-12-17T15:45:00Z",
+    "arrival_time": "2026-12-17T17:00:00Z",
+    "price": "3550.00",
+    "total_seats": 180,
+    "available_seats": 180,
+    "status": "On Time",
+    "created_at": "2026-12-12T06:22:10.770Z"
+  }
+},
+{
+  "model": "flights.flight",
+  "pk": 326,
+  "fields": {
+    "flight_number": "SG1125",
+    "airline": "SpiceJet",
+    "departure_airport": "CNN",
+    "arrival_airport": "TRV",
+    "departure_city": "Kannur",
+    "arrival_city": "Trivandrum",
+    "departure_time": "2026-12-17T18:00:00Z",
+    "arrival_time": "2026-12-17T20:15:00Z",
+    "price": "3900.00",
+    "total_seats": 180,
+    "available_seats": 180,
+    "status": "On Time",
+    "created_at": "2026-12-12T06:22:10.770Z"
+  }
+},
+{
+  "model": "flights.flight",
+  "pk": 327,
+  "fields": {
+    "flight_number": "AI1126",
+    "airline": "Air India",
+    "departure_airport": "TRV",
+    "arrival_airport": "GOX",
+    "departure_city": "Trivandrum",
+    "arrival_city": "Goa",
+    "departure_time": "2026-12-17T21:15:00Z",
+    "arrival_time": "2026-12-18T00:30:00Z",
+    "price": "4250.00",
+    "total_seats": 180,
+    "available_seats": 180,
+    "status": "On Time",
+    "created_at": "2026-12-12T06:22:10.770Z"
+  }
+},
+{
+  "model": "flights.flight",
+  "pk": 328,
+  "fields": {
+    "flight_number": "6E1127",
+    "airline": "IndiGo",
+    "departure_airport": "GOX",
+    "arrival_airport": "PNQ",
+    "departure_city": "Goa",
+    "arrival_city": "Pune",
+    "departure_time": "2026-12-17T06:30:00Z",
+    "arrival_time": "2026-12-17T07:45:00Z",
+    "price": "4600.00",
+    "total_seats": 180,
+    "available_seats": 180,
+    "status": "On Time",
+    "created_at": "2026-12-12T06:22:10.770Z"
+  }
+},
+{
+  "model": "flights.flight",
+  "pk": 329,
+  "fields": {
+    "flight_number": "IX1128",
+    "airline": "Air India Express",
+    "departure_airport": "PNQ",
+    "arrival_airport": "CCU",
+    "departure_city": "Pune",
+    "arrival_city": "Kolkata",
+    "departure_time": "2026-12-17T09:45:00Z",
+    "arrival_time": "2026-12-17T12:00:00Z",
+    "price": "4950.00",
+    "total_seats": 180,
+    "available_seats": 180,
+    "status": "On Time",
+    "created_at": "2026-12-12T06:22:10.770Z"
+  }
+},
+{
+  "model": "flights.flight",
+  "pk": 330,
+  "fields": {
+    "flight_number": "QP1129",
+    "airline": "Akasa Air",
+    "departure_airport": "CCU",
+    "arrival_airport": "AMD",
+    "departure_city": "Kolkata",
+    "arrival_city": "Ahmedabad",
+    "departure_time": "2026-12-17T12:00:00Z",
+    "arrival_time": "2026-12-17T15:15:00Z",
+    "price": "5300.00",
+    "total_seats": 180,
+    "available_seats": 180,
+    "status": "On Time",
+    "created_at": "2026-12-12T06:22:10.770Z"
+  }
+},
+{
+  "model": "flights.flight",
+  "pk": 331,
+  "fields": {
+    "flight_number": "SG1130",
+    "airline": "SpiceJet",
+    "departure_airport": "AMD",
+    "arrival_airport": "COK",
+    "departure_city": "Ahmedabad",
+    "arrival_city": "Kochi",
+    "departure_time": "2026-12-17T15:15:00Z",
+    "arrival_time": "2026-12-17T16:30:00Z",
+    "price": "5650.00",
+    "total_seats": 180,
+    "available_seats": 180,
+    "status": "On Time",
+    "created_at": "2026-12-12T06:22:10.770Z"
+  }
+},
+{
+  "model": "flights.flight",
+  "pk": 332,
+  "fields": {
+    "flight_number": "AI1131",
+    "airline": "Air India",
+    "departure_airport": "COK",
+    "arrival_airport": "BLR",
+    "departure_city": "Kochi",
+    "arrival_city": "Bengaluru",
+    "departure_time": "2026-12-17T18:30:00Z",
+    "arrival_time": "2026-12-17T20:45:00Z",
+    "price": "2500.00",
+    "total_seats": 180,
+    "available_seats": 180,
+    "status": "On Time",
+    "created_at": "2026-12-12T06:22:10.770Z"
+  }
+},
+{
+  "model": "flights.flight",
+  "pk": 333,
+  "fields": {
+    "flight_number": "6E1132",
+    "airline": "IndiGo",
+    "departure_airport": "BLR",
+    "arrival_airport": "MAA",
+    "departure_city": "Bengaluru",
+    "arrival_city": "Chennai",
+    "departure_time": "2026-12-17T21:45:00Z",
+    "arrival_time": "2026-12-18T01:00:00Z",
+    "price": "2850.00",
+    "total_seats": 180,
+    "available_seats": 180,
+    "status": "On Time",
+    "created_at": "2026-12-12T06:22:10.770Z"
+  }
+},
+{
+  "model": "flights.flight",
+  "pk": 334,
+  "fields": {
+    "flight_number": "IX1133",
+    "airline": "Air India Express",
+    "departure_airport": "MAA",
+    "arrival_airport": "BOM",
+    "departure_city": "Chennai",
+    "arrival_city": "Mumbai",
+    "departure_time": "2026-12-17T06:00:00Z",
+    "arrival_time": "2026-12-17T07:15:00Z",
+    "price": "3200.00",
+    "total_seats": 180,
+    "available_seats": 180,
+    "status": "On Time",
+    "created_at": "2026-12-12T06:22:10.770Z"
+  }
+},
+{
+  "model": "flights.flight",
+  "pk": 335,
+  "fields": {
+    "flight_number": "QP1134",
+    "airline": "Akasa Air",
+    "departure_airport": "BOM",
+    "arrival_airport": "DEL",
+    "departure_city": "Mumbai",
+    "arrival_city": "Delhi",
+    "departure_time": "2026-12-17T09:15:00Z",
+    "arrival_time": "2026-12-17T11:30:00Z",
+    "price": "3550.00",
+    "total_seats": 180,
+    "available_seats": 180,
+    "status": "On Time",
+    "created_at": "2026-12-12T06:22:10.770Z"
+  }
+},
+{
+  "model": "flights.flight",
+  "pk": 336,
+  "fields": {
+    "flight_number": "SG1135",
+    "airline": "SpiceJet",
+    "departure_airport": "DEL",
+    "arrival_airport": "HYD",
+    "departure_city": "Delhi",
+    "arrival_city": "Hyderabad",
+    "departure_time": "2026-12-17T12:30:00Z",
+    "arrival_time": "2026-12-17T15:45:00Z",
+    "price": "3900.00",
+    "total_seats": 180,
+    "available_seats": 180,
+    "status": "On Time",
+    "created_at": "2026-12-12T06:22:10.770Z"
+  }
+},
+{
+  "model": "flights.flight",
+  "pk": 337,
+  "fields": {
+    "flight_number": "AI1136",
+    "airline": "Air India",
+    "departure_airport": "HYD",
+    "arrival_airport": "CCJ",
+    "departure_city": "Hyderabad",
+    "arrival_city": "Calicut",
+    "departure_time": "2026-12-17T15:45:00Z",
+    "arrival_time": "2026-12-17T17:00:00Z",
+    "price": "4250.00",
+    "total_seats": 180,
+    "available_seats": 180,
+    "status": "On Time",
+    "created_at": "2026-12-12T06:22:10.770Z"
+  }
+},
+{
+  "model": "flights.flight",
+  "pk": 338,
+  "fields": {
+    "flight_number": "6E1137",
+    "airline": "IndiGo",
+    "departure_airport": "CCJ",
+    "arrival_airport": "CNN",
+    "departure_city": "Calicut",
+    "arrival_city": "Kannur",
+    "departure_time": "2026-12-17T18:00:00Z",
+    "arrival_time": "2026-12-17T20:15:00Z",
+    "price": "4600.00",
+    "total_seats": 180,
+    "available_seats": 180,
+    "status": "On Time",
+    "created_at": "2026-12-12T06:22:10.770Z"
+  }
+},
+{
+  "model": "flights.flight",
+  "pk": 339,
+  "fields": {
+    "flight_number": "IX1138",
+    "airline": "Air India Express",
+    "departure_airport": "CNN",
+    "arrival_airport": "TRV",
+    "departure_city": "Kannur",
+    "arrival_city": "Trivandrum",
+    "departure_time": "2026-12-17T21:15:00Z",
+    "arrival_time": "2026-12-18T00:30:00Z",
+    "price": "4950.00",
+    "total_seats": 180,
+    "available_seats": 180,
+    "status": "On Time",
+    "created_at": "2026-12-12T06:22:10.770Z"
+  }
+},
+{
+  "model": "flights.flight",
+  "pk": 340,
+  "fields": {
+    "flight_number": "QP1139",
+    "airline": "Akasa Air",
+    "departure_airport": "TRV",
+    "arrival_airport": "GOX",
+    "departure_city": "Trivandrum",
+    "arrival_city": "Goa",
+    "departure_time": "2026-12-17T06:30:00Z",
+    "arrival_time": "2026-12-17T07:45:00Z",
+    "price": "5300.00",
+    "total_seats": 180,
+    "available_seats": 180,
+    "status": "On Time",
+    "created_at": "2026-12-12T06:22:10.770Z"
+  }
+},
+{
+  "model": "flights.flight",
+  "pk": 341,
+  "fields": {
+    "flight_number": "SG1140",
+    "airline": "SpiceJet",
+    "departure_airport": "GOX",
+    "arrival_airport": "PNQ",
+    "departure_city": "Goa",
+    "arrival_city": "Pune",
+    "departure_time": "2026-12-17T09:45:00Z",
+    "arrival_time": "2026-12-17T12:00:00Z",
+    "price": "5650.00",
+    "total_seats": 180,
+    "available_seats": 180,
+    "status": "On Time",
+    "created_at": "2026-12-12T06:22:10.770Z"
+  }
+},
+{
+  "model": "flights.flight",
+  "pk": 342,
+  "fields": {
+    "flight_number": "AI1141",
+    "airline": "Air India",
+    "departure_airport": "PNQ",
+    "arrival_airport": "CCU",
+    "departure_city": "Pune",
+    "arrival_city": "Kolkata",
+    "departure_time": "2026-12-17T12:00:00Z",
+    "arrival_time": "2026-12-17T15:15:00Z",
+    "price": "2500.00",
+    "total_seats": 180,
+    "available_seats": 180,
+    "status": "On Time",
+    "created_at": "2026-12-12T06:22:10.770Z"
+  }
+},
+{
+  "model": "flights.flight",
+  "pk": 343,
+  "fields": {
+    "flight_number": "6E1142",
+    "airline": "IndiGo",
+    "departure_airport": "CCU",
+    "arrival_airport": "AMD",
+    "departure_city": "Kolkata",
+    "arrival_city": "Ahmedabad",
+    "departure_time": "2026-12-17T15:15:00Z",
+    "arrival_time": "2026-12-17T16:30:00Z",
+    "price": "2850.00",
+    "total_seats": 180,
+    "available_seats": 180,
+    "status": "On Time",
+    "created_at": "2026-12-12T06:22:10.770Z"
+  }
+},
+{
+  "model": "flights.flight",
+  "pk": 344,
+  "fields": {
+    "flight_number": "IX1143",
+    "airline": "Air India Express",
+    "departure_airport": "AMD",
+    "arrival_airport": "COK",
+    "departure_city": "Ahmedabad",
+    "arrival_city": "Kochi",
+    "departure_time": "2026-12-17T18:30:00Z",
+    "arrival_time": "2026-12-17T20:45:00Z",
+    "price": "3200.00",
+    "total_seats": 180,
+    "available_seats": 180,
+    "status": "On Time",
+    "created_at": "2026-12-12T06:22:10.770Z"
+  }
+},
+{
+  "model": "flights.flight",
+  "pk": 345,
+  "fields": {
+    "flight_number": "QP1144",
+    "airline": "Akasa Air",
+    "departure_airport": "COK",
+    "arrival_airport": "BLR",
+    "departure_city": "Kochi",
+    "arrival_city": "Bengaluru",
+    "departure_time": "2026-12-17T21:45:00Z",
+    "arrival_time": "2026-12-18T01:00:00Z",
+    "price": "3550.00",
+    "total_seats": 180,
+    "available_seats": 180,
+    "status": "On Time",
+    "created_at": "2026-12-12T06:22:10.770Z"
+  }
+},
+{
+  "model": "flights.flight",
+  "pk": 346,
+  "fields": {
+    "flight_number": "SG1145",
+    "airline": "SpiceJet",
+    "departure_airport": "BLR",
+    "arrival_airport": "MAA",
+    "departure_city": "Bengaluru",
+    "arrival_city": "Chennai",
+    "departure_time": "2026-12-18T06:00:00Z",
+    "arrival_time": "2026-12-18T07:15:00Z",
+    "price": "3900.00",
+    "total_seats": 180,
+    "available_seats": 180,
+    "status": "On Time",
+    "created_at": "2026-12-12T06:22:10.770Z"
+  }
+},
+{
+  "model": "flights.flight",
+  "pk": 347,
+  "fields": {
+    "flight_number": "AI1146",
+    "airline": "Air India",
+    "departure_airport": "MAA",
+    "arrival_airport": "BOM",
+    "departure_city": "Chennai",
+    "arrival_city": "Mumbai",
+    "departure_time": "2026-12-18T09:15:00Z",
+    "arrival_time": "2026-12-18T11:30:00Z",
+    "price": "4250.00",
+    "total_seats": 180,
+    "available_seats": 180,
+    "status": "On Time",
+    "created_at": "2026-12-12T06:22:10.770Z"
+  }
+},
+{
+  "model": "flights.flight",
+  "pk": 348,
+  "fields": {
+    "flight_number": "6E1147",
+    "airline": "IndiGo",
+    "departure_airport": "BOM",
+    "arrival_airport": "DEL",
+    "departure_city": "Mumbai",
+    "arrival_city": "Delhi",
+    "departure_time": "2026-12-18T12:30:00Z",
+    "arrival_time": "2026-12-18T15:45:00Z",
+    "price": "4600.00",
+    "total_seats": 180,
+    "available_seats": 180,
+    "status": "On Time",
+    "created_at": "2026-12-12T06:22:10.770Z"
+  }
+},
+{
+  "model": "flights.flight",
+  "pk": 349,
+  "fields": {
+    "flight_number": "IX1148",
+    "airline": "Air India Express",
+    "departure_airport": "DEL",
+    "arrival_airport": "HYD",
+    "departure_city": "Delhi",
+    "arrival_city": "Hyderabad",
+    "departure_time": "2026-12-18T15:45:00Z",
+    "arrival_time": "2026-12-18T17:00:00Z",
+    "price": "4950.00",
+    "total_seats": 180,
+    "available_seats": 180,
+    "status": "On Time",
+    "created_at": "2026-12-12T06:22:10.770Z"
+  }
+},
+{
+  "model": "flights.flight",
+  "pk": 350,
+  "fields": {
+    "flight_number": "QP1149",
+    "airline": "Akasa Air",
+    "departure_airport": "HYD",
+    "arrival_airport": "CCJ",
+    "departure_city": "Hyderabad",
+    "arrival_city": "Calicut",
+    "departure_time": "2026-12-18T18:00:00Z",
+    "arrival_time": "2026-12-18T20:15:00Z",
+    "price": "5300.00",
+    "total_seats": 180,
+    "available_seats": 180,
+    "status": "On Time",
+    "created_at": "2026-12-12T06:22:10.770Z"
+  }
+},
+{
+  "model": "flights.flight",
+  "pk": 351,
+  "fields": {
+    "flight_number": "SG1150",
+    "airline": "SpiceJet",
+    "departure_airport": "CCJ",
+    "arrival_airport": "CNN",
+    "departure_city": "Calicut",
+    "arrival_city": "Kannur",
+    "departure_time": "2026-12-18T21:15:00Z",
+    "arrival_time": "2026-12-19T00:30:00Z",
+    "price": "5650.00",
+    "total_seats": 180,
+    "available_seats": 180,
+    "status": "On Time",
+    "created_at": "2026-12-12T06:22:10.770Z"
+  }
+},
+{
+  "model": "flights.flight",
+  "pk": 352,
+  "fields": {
+    "flight_number": "AI1151",
+    "airline": "Air India",
+    "departure_airport": "CNN",
+    "arrival_airport": "TRV",
+    "departure_city": "Kannur",
+    "arrival_city": "Trivandrum",
+    "departure_time": "2026-12-18T06:30:00Z",
+    "arrival_time": "2026-12-18T07:45:00Z",
+    "price": "2500.00",
+    "total_seats": 180,
+    "available_seats": 180,
+    "status": "On Time",
+    "created_at": "2026-12-12T06:22:10.770Z"
+  }
+},
+{
+  "model": "flights.flight",
+  "pk": 353,
+  "fields": {
+    "flight_number": "6E1152",
+    "airline": "IndiGo",
+    "departure_airport": "TRV",
+    "arrival_airport": "GOX",
+    "departure_city": "Trivandrum",
+    "arrival_city": "Goa",
+    "departure_time": "2026-12-18T09:45:00Z",
+    "arrival_time": "2026-12-18T12:00:00Z",
+    "price": "2850.00",
+    "total_seats": 180,
+    "available_seats": 180,
+    "status": "On Time",
+    "created_at": "2026-12-12T06:22:10.770Z"
+  }
+},
+{
+  "model": "flights.flight",
+  "pk": 354,
+  "fields": {
+    "flight_number": "IX1153",
+    "airline": "Air India Express",
+    "departure_airport": "GOX",
+    "arrival_airport": "PNQ",
+    "departure_city": "Goa",
+    "arrival_city": "Pune",
+    "departure_time": "2026-12-18T12:00:00Z",
+    "arrival_time": "2026-12-18T15:15:00Z",
+    "price": "3200.00",
+    "total_seats": 180,
+    "available_seats": 180,
+    "status": "On Time",
+    "created_at": "2026-12-12T06:22:10.770Z"
+  }
+},
+{
+  "model": "flights.flight",
+  "pk": 355,
+  "fields": {
+    "flight_number": "QP1154",
+    "airline": "Akasa Air",
+    "departure_airport": "PNQ",
+    "arrival_airport": "CCU",
+    "departure_city": "Pune",
+    "arrival_city": "Kolkata",
+    "departure_time": "2026-12-18T15:15:00Z",
+    "arrival_time": "2026-12-18T16:30:00Z",
+    "price": "3550.00",
+    "total_seats": 180,
+    "available_seats": 180,
+    "status": "On Time",
+    "created_at": "2026-12-12T06:22:10.770Z"
+  }
+},
+{
+  "model": "flights.flight",
+  "pk": 356,
+  "fields": {
+    "flight_number": "SG1155",
+    "airline": "SpiceJet",
+    "departure_airport": "CCU",
+    "arrival_airport": "AMD",
+    "departure_city": "Kolkata",
+    "arrival_city": "Ahmedabad",
+    "departure_time": "2026-12-18T18:30:00Z",
+    "arrival_time": "2026-12-18T20:45:00Z",
+    "price": "3900.00",
+    "total_seats": 180,
+    "available_seats": 180,
+    "status": "On Time",
+    "created_at": "2026-12-12T06:22:10.770Z"
+  }
+},
+{
+  "model": "flights.flight",
+  "pk": 357,
+  "fields": {
+    "flight_number": "AI1156",
+    "airline": "Air India",
+    "departure_airport": "AMD",
+    "arrival_airport": "COK",
+    "departure_city": "Ahmedabad",
+    "arrival_city": "Kochi",
+    "departure_time": "2026-12-18T21:45:00Z",
+    "arrival_time": "2026-12-19T01:00:00Z",
+    "price": "4250.00",
+    "total_seats": 180,
+    "available_seats": 180,
+    "status": "On Time",
+    "created_at": "2026-12-12T06:22:10.770Z"
+  }
+},
+{
+  "model": "flights.flight",
+  "pk": 358,
+  "fields": {
+    "flight_number": "6E1157",
+    "airline": "IndiGo",
+    "departure_airport": "COK",
+    "arrival_airport": "BLR",
+    "departure_city": "Kochi",
+    "arrival_city": "Bengaluru",
+    "departure_time": "2026-12-18T06:00:00Z",
+    "arrival_time": "2026-12-18T07:15:00Z",
+    "price": "4600.00",
+    "total_seats": 180,
+    "available_seats": 180,
+    "status": "On Time",
+    "created_at": "2026-12-12T06:22:10.770Z"
+  }
+},
+{
+  "model": "flights.flight",
+  "pk": 359,
+  "fields": {
+    "flight_number": "IX1158",
+    "airline": "Air India Express",
+    "departure_airport": "BLR",
+    "arrival_airport": "MAA",
+    "departure_city": "Bengaluru",
+    "arrival_city": "Chennai",
+    "departure_time": "2026-12-18T09:15:00Z",
+    "arrival_time": "2026-12-18T11:30:00Z",
+    "price": "4950.00",
+    "total_seats": 180,
+    "available_seats": 180,
+    "status": "On Time",
+    "created_at": "2026-12-12T06:22:10.770Z"
+  }
+},
+{
+  "model": "flights.flight",
+  "pk": 360,
+  "fields": {
+    "flight_number": "QP1159",
+    "airline": "Akasa Air",
+    "departure_airport": "MAA",
+    "arrival_airport": "BOM",
+    "departure_city": "Chennai",
+    "arrival_city": "Mumbai",
+    "departure_time": "2026-12-18T12:30:00Z",
+    "arrival_time": "2026-12-18T15:45:00Z",
+    "price": "5300.00",
+    "total_seats": 180,
+    "available_seats": 180,
+    "status": "On Time",
+    "created_at": "2026-12-12T06:22:10.770Z"
+  }
+},
+{
+  "model": "flights.flight",
+  "pk": 361,
+  "fields": {
+    "flight_number": "SG1160",
+    "airline": "SpiceJet",
+    "departure_airport": "BOM",
+    "arrival_airport": "DEL",
+    "departure_city": "Mumbai",
+    "arrival_city": "Delhi",
+    "departure_time": "2026-12-18T15:45:00Z",
+    "arrival_time": "2026-12-18T17:00:00Z",
+    "price": "5650.00",
+    "total_seats": 180,
+    "available_seats": 180,
+    "status": "On Time",
+    "created_at": "2026-12-12T06:22:10.770Z"
+  }
+},
+{
+  "model": "flights.flight",
+  "pk": 362,
+  "fields": {
+    "flight_number": "AI1161",
+    "airline": "Air India",
+    "departure_airport": "DEL",
+    "arrival_airport": "HYD",
+    "departure_city": "Delhi",
+    "arrival_city": "Hyderabad",
+    "departure_time": "2026-12-18T18:00:00Z",
+    "arrival_time": "2026-12-18T20:15:00Z",
+    "price": "2500.00",
+    "total_seats": 180,
+    "available_seats": 180,
+    "status": "On Time",
+    "created_at": "2026-12-12T06:22:10.770Z"
+  }
+},
+{
+  "model": "flights.flight",
+  "pk": 363,
+  "fields": {
+    "flight_number": "6E1162",
+    "airline": "IndiGo",
+    "departure_airport": "HYD",
+    "arrival_airport": "CCJ",
+    "departure_city": "Hyderabad",
+    "arrival_city": "Calicut",
+    "departure_time": "2026-12-18T21:15:00Z",
+    "arrival_time": "2026-12-19T00:30:00Z",
+    "price": "2850.00",
+    "total_seats": 180,
+    "available_seats": 180,
+    "status": "On Time",
+    "created_at": "2026-12-12T06:22:10.770Z"
+  }
+},
+{
+  "model": "flights.flight",
+  "pk": 364,
+  "fields": {
+    "flight_number": "IX1163",
+    "airline": "Air India Express",
+    "departure_airport": "CCJ",
+    "arrival_airport": "CNN",
+    "departure_city": "Calicut",
+    "arrival_city": "Kannur",
+    "departure_time": "2026-12-18T06:30:00Z",
+    "arrival_time": "2026-12-18T07:45:00Z",
+    "price": "3200.00",
+    "total_seats": 180,
+    "available_seats": 180,
+    "status": "On Time",
+    "created_at": "2026-12-12T06:22:10.770Z"
+  }
+},
+{
+  "model": "flights.flight",
+  "pk": 365,
+  "fields": {
+    "flight_number": "QP1164",
+    "airline": "Akasa Air",
+    "departure_airport": "CNN",
+    "arrival_airport": "TRV",
+    "departure_city": "Kannur",
+    "arrival_city": "Trivandrum",
+    "departure_time": "2026-12-18T09:45:00Z",
+    "arrival_time": "2026-12-18T12:00:00Z",
+    "price": "3550.00",
+    "total_seats": 180,
+    "available_seats": 180,
+    "status": "On Time",
+    "created_at": "2026-12-12T06:22:10.770Z"
+  }
+},
+{
+  "model": "flights.flight",
+  "pk": 366,
+  "fields": {
+    "flight_number": "SG1165",
+    "airline": "SpiceJet",
+    "departure_airport": "TRV",
+    "arrival_airport": "GOX",
+    "departure_city": "Trivandrum",
+    "arrival_city": "Goa",
+    "departure_time": "2026-12-18T12:00:00Z",
+    "arrival_time": "2026-12-18T15:15:00Z",
+    "price": "3900.00",
+    "total_seats": 180,
+    "available_seats": 180,
+    "status": "On Time",
+    "created_at": "2026-12-12T06:22:10.770Z"
+  }
+},
+{
+  "model": "flights.flight",
+  "pk": 367,
+  "fields": {
+    "flight_number": "AI1166",
+    "airline": "Air India",
+    "departure_airport": "GOX",
+    "arrival_airport": "PNQ",
+    "departure_city": "Goa",
+    "arrival_city": "Pune",
+    "departure_time": "2026-12-18T15:15:00Z",
+    "arrival_time": "2026-12-18T16:30:00Z",
+    "price": "4250.00",
+    "total_seats": 180,
+    "available_seats": 180,
+    "status": "On Time",
+    "created_at": "2026-12-12T06:22:10.770Z"
+  }
+},
+{
+  "model": "flights.flight",
+  "pk": 368,
+  "fields": {
+    "flight_number": "6E1167",
+    "airline": "IndiGo",
+    "departure_airport": "PNQ",
+    "arrival_airport": "CCU",
+    "departure_city": "Pune",
+    "arrival_city": "Kolkata",
+    "departure_time": "2026-12-18T18:30:00Z",
+    "arrival_time": "2026-12-18T20:45:00Z",
+    "price": "4600.00",
+    "total_seats": 180,
+    "available_seats": 180,
+    "status": "On Time",
+    "created_at": "2026-12-12T06:22:10.770Z"
+  }
+},
+{
+  "model": "flights.flight",
+  "pk": 369,
+  "fields": {
+    "flight_number": "IX1168",
+    "airline": "Air India Express",
+    "departure_airport": "CCU",
+    "arrival_airport": "AMD",
+    "departure_city": "Kolkata",
+    "arrival_city": "Ahmedabad",
+    "departure_time": "2026-12-18T21:45:00Z",
+    "arrival_time": "2026-12-19T01:00:00Z",
+    "price": "4950.00",
+    "total_seats": 180,
+    "available_seats": 180,
+    "status": "On Time",
+    "created_at": "2026-12-12T06:22:10.770Z"
+  }
+},
+{
+  "model": "flights.flight",
+  "pk": 370,
+  "fields": {
+    "flight_number": "QP1169",
+    "airline": "Akasa Air",
+    "departure_airport": "AMD",
+    "arrival_airport": "COK",
+    "departure_city": "Ahmedabad",
+    "arrival_city": "Kochi",
+    "departure_time": "2026-12-19T06:00:00Z",
+    "arrival_time": "2026-12-19T07:15:00Z",
+    "price": "5300.00",
+    "total_seats": 180,
+    "available_seats": 180,
+    "status": "On Time",
+    "created_at": "2026-12-12T06:22:10.770Z"
+  }
+},
+{
+  "model": "flights.flight",
+  "pk": 371,
+  "fields": {
+    "flight_number": "SG1170",
+    "airline": "SpiceJet",
+    "departure_airport": "COK",
+    "arrival_airport": "BLR",
+    "departure_city": "Kochi",
+    "arrival_city": "Bengaluru",
+    "departure_time": "2026-12-19T09:15:00Z",
+    "arrival_time": "2026-12-19T11:30:00Z",
+    "price": "5650.00",
+    "total_seats": 180,
+    "available_seats": 180,
+    "status": "On Time",
+    "created_at": "2026-12-12T06:22:10.770Z"
+  }
+},
+{
+  "model": "flights.flight",
+  "pk": 372,
+  "fields": {
+    "flight_number": "AI1171",
+    "airline": "Air India",
+    "departure_airport": "BLR",
+    "arrival_airport": "MAA",
+    "departure_city": "Bengaluru",
+    "arrival_city": "Chennai",
+    "departure_time": "2026-12-19T12:30:00Z",
+    "arrival_time": "2026-12-19T15:45:00Z",
+    "price": "2500.00",
+    "total_seats": 180,
+    "available_seats": 180,
+    "status": "On Time",
+    "created_at": "2026-12-12T06:22:10.770Z"
+  }
+},
+{
+  "model": "flights.flight",
+  "pk": 373,
+  "fields": {
+    "flight_number": "6E1172",
+    "airline": "IndiGo",
+    "departure_airport": "MAA",
+    "arrival_airport": "BOM",
+    "departure_city": "Chennai",
+    "arrival_city": "Mumbai",
+    "departure_time": "2026-12-19T15:45:00Z",
+    "arrival_time": "2026-12-19T17:00:00Z",
+    "price": "2850.00",
+    "total_seats": 180,
+    "available_seats": 180,
+    "status": "On Time",
+    "created_at": "2026-12-12T06:22:10.770Z"
+  }
+},
+{
+  "model": "flights.flight",
+  "pk": 374,
+  "fields": {
+    "flight_number": "IX1173",
+    "airline": "Air India Express",
+    "departure_airport": "BOM",
+    "arrival_airport": "DEL",
+    "departure_city": "Mumbai",
+    "arrival_city": "Delhi",
+    "departure_time": "2026-12-19T18:00:00Z",
+    "arrival_time": "2026-12-19T20:15:00Z",
+    "price": "3200.00",
+    "total_seats": 180,
+    "available_seats": 180,
+    "status": "On Time",
+    "created_at": "2026-12-12T06:22:10.770Z"
+  }
+},
+{
+  "model": "flights.flight",
+  "pk": 375,
+  "fields": {
+    "flight_number": "QP1174",
+    "airline": "Akasa Air",
+    "departure_airport": "DEL",
+    "arrival_airport": "HYD",
+    "departure_city": "Delhi",
+    "arrival_city": "Hyderabad",
+    "departure_time": "2026-12-19T21:15:00Z",
+    "arrival_time": "2026-12-20T00:30:00Z",
+    "price": "3550.00",
+    "total_seats": 180,
+    "available_seats": 180,
+    "status": "On Time",
+    "created_at": "2026-12-12T06:22:10.770Z"
+  }
+},
+{
+  "model": "flights.flight",
+  "pk": 376,
+  "fields": {
+    "flight_number": "SG1175",
+    "airline": "SpiceJet",
+    "departure_airport": "HYD",
+    "arrival_airport": "CCJ",
+    "departure_city": "Hyderabad",
+    "arrival_city": "Calicut",
+    "departure_time": "2026-12-19T06:30:00Z",
+    "arrival_time": "2026-12-19T07:45:00Z",
+    "price": "3900.00",
+    "total_seats": 180,
+    "available_seats": 180,
+    "status": "On Time",
+    "created_at": "2026-12-12T06:22:10.770Z"
+  }
+},
+{
+  "model": "flights.flight",
+  "pk": 377,
+  "fields": {
+    "flight_number": "AI1176",
+    "airline": "Air India",
+    "departure_airport": "CCJ",
+    "arrival_airport": "CNN",
+    "departure_city": "Calicut",
+    "arrival_city": "Kannur",
+    "departure_time": "2026-12-19T09:45:00Z",
+    "arrival_time": "2026-12-19T12:00:00Z",
+    "price": "4250.00",
+    "total_seats": 180,
+    "available_seats": 180,
+    "status": "On Time",
+    "created_at": "2026-12-12T06:22:10.770Z"
+  }
+},
+{
+  "model": "flights.flight",
+  "pk": 378,
+  "fields": {
+    "flight_number": "6E1177",
+    "airline": "IndiGo",
+    "departure_airport": "CNN",
+    "arrival_airport": "TRV",
+    "departure_city": "Kannur",
+    "arrival_city": "Trivandrum",
+    "departure_time": "2026-12-19T12:00:00Z",
+    "arrival_time": "2026-12-19T15:15:00Z",
+    "price": "4600.00",
+    "total_seats": 180,
+    "available_seats": 180,
+    "status": "On Time",
+    "created_at": "2026-12-12T06:22:10.770Z"
+  }
+},
+{
+  "model": "flights.flight",
+  "pk": 379,
+  "fields": {
+    "flight_number": "IX1178",
+    "airline": "Air India Express",
+    "departure_airport": "TRV",
+    "arrival_airport": "GOX",
+    "departure_city": "Trivandrum",
+    "arrival_city": "Goa",
+    "departure_time": "2026-12-19T15:15:00Z",
+    "arrival_time": "2026-12-19T16:30:00Z",
+    "price": "4950.00",
+    "total_seats": 180,
+    "available_seats": 180,
+    "status": "On Time",
+    "created_at": "2026-12-12T06:22:10.770Z"
+  }
+},
+{
+  "model": "flights.flight",
+  "pk": 380,
+  "fields": {
+    "flight_number": "QP1179",
+    "airline": "Akasa Air",
+    "departure_airport": "GOX",
+    "arrival_airport": "PNQ",
+    "departure_city": "Goa",
+    "arrival_city": "Pune",
+    "departure_time": "2026-12-19T18:30:00Z",
+    "arrival_time": "2026-12-19T20:45:00Z",
+    "price": "5300.00",
+    "total_seats": 180,
+    "available_seats": 180,
+    "status": "On Time",
+    "created_at": "2026-12-12T06:22:10.770Z"
+  }
+},
+{
+  "model": "flights.flight",
+  "pk": 381,
+  "fields": {
+    "flight_number": "SG1180",
+    "airline": "SpiceJet",
+    "departure_airport": "PNQ",
+    "arrival_airport": "CCU",
+    "departure_city": "Pune",
+    "arrival_city": "Kolkata",
+    "departure_time": "2026-12-19T21:45:00Z",
+    "arrival_time": "2026-12-20T01:00:00Z",
+    "price": "5650.00",
+    "total_seats": 180,
+    "available_seats": 180,
+    "status": "On Time",
+    "created_at": "2026-12-12T06:22:10.770Z"
+  }
+},
+{
+  "model": "flights.flight",
+  "pk": 382,
+  "fields": {
+    "flight_number": "AI1181",
+    "airline": "Air India",
+    "departure_airport": "CCU",
+    "arrival_airport": "AMD",
+    "departure_city": "Kolkata",
+    "arrival_city": "Ahmedabad",
+    "departure_time": "2026-12-19T06:00:00Z",
+    "arrival_time": "2026-12-19T07:15:00Z",
+    "price": "2500.00",
+    "total_seats": 180,
+    "available_seats": 180,
+    "status": "On Time",
+    "created_at": "2026-12-12T06:22:10.770Z"
+  }
+},
+{
+  "model": "flights.flight",
+  "pk": 383,
+  "fields": {
+    "flight_number": "6E1182",
+    "airline": "IndiGo",
+    "departure_airport": "AMD",
+    "arrival_airport": "COK",
+    "departure_city": "Ahmedabad",
+    "arrival_city": "Kochi",
+    "departure_time": "2026-12-19T09:15:00Z",
+    "arrival_time": "2026-12-19T11:30:00Z",
+    "price": "2850.00",
+    "total_seats": 180,
+    "available_seats": 180,
+    "status": "On Time",
+    "created_at": "2026-12-12T06:22:10.770Z"
+  }
+},
+{
+  "model": "flights.flight",
+  "pk": 384,
+  "fields": {
+    "flight_number": "IX1183",
+    "airline": "Air India Express",
+    "departure_airport": "COK",
+    "arrival_airport": "BLR",
+    "departure_city": "Kochi",
+    "arrival_city": "Bengaluru",
+    "departure_time": "2026-12-19T12:30:00Z",
+    "arrival_time": "2026-12-19T15:45:00Z",
+    "price": "3200.00",
+    "total_seats": 180,
+    "available_seats": 180,
+    "status": "On Time",
+    "created_at": "2026-12-12T06:22:10.770Z"
+  }
+},
+{
+  "model": "flights.flight",
+  "pk": 385,
+  "fields": {
+    "flight_number": "QP1184",
+    "airline": "Akasa Air",
+    "departure_airport": "BLR",
+    "arrival_airport": "MAA",
+    "departure_city": "Bengaluru",
+    "arrival_city": "Chennai",
+    "departure_time": "2026-12-19T15:45:00Z",
+    "arrival_time": "2026-12-19T17:00:00Z",
+    "price": "3550.00",
+    "total_seats": 180,
+    "available_seats": 180,
+    "status": "On Time",
+    "created_at": "2026-12-12T06:22:10.770Z"
+  }
+},
+{
+  "model": "flights.flight",
+  "pk": 386,
+  "fields": {
+    "flight_number": "SG1185",
+    "airline": "SpiceJet",
+    "departure_airport": "MAA",
+    "arrival_airport": "BOM",
+    "departure_city": "Chennai",
+    "arrival_city": "Mumbai",
+    "departure_time": "2026-12-19T18:00:00Z",
+    "arrival_time": "2026-12-19T20:15:00Z",
+    "price": "3900.00",
+    "total_seats": 180,
+    "available_seats": 180,
+    "status": "On Time",
+    "created_at": "2026-12-12T06:22:10.770Z"
+  }
+},
+{
+  "model": "flights.flight",
+  "pk": 387,
+  "fields": {
+    "flight_number": "AI1186",
+    "airline": "Air India",
+    "departure_airport": "BOM",
+    "arrival_airport": "DEL",
+    "departure_city": "Mumbai",
+    "arrival_city": "Delhi",
+    "departure_time": "2026-12-19T21:15:00Z",
+    "arrival_time": "2026-12-20T00:30:00Z",
+    "price": "4250.00",
+    "total_seats": 180,
+    "available_seats": 180,
+    "status": "On Time",
+    "created_at": "2026-12-12T06:22:10.770Z"
+  }
+}
+]

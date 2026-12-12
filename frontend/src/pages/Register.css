@@ -1,0 +1,318 @@
+
+/* ==============================
+   GLOBAL SETTINGS
+================================ */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+    width: 100%;
+    min-height: 100%;
+}
+
+body {
+    margin: 0;
+    overflow-x: hidden;
+    font-family: Arial, sans-serif;
+}
+
+/* ==============================
+   REGISTER PAGE
+================================ */
+
+.register-container {
+    position: relative;
+
+    width: 100%;
+    min-height: 100vh;
+    min-height: 100svh;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    padding: 80px 20px 40px;
+
+    background: linear-gradient(
+        120deg,
+        #073763,
+        #087eae,
+        #168aad
+    );
+
+    font-family: Arial, sans-serif;
+}
+
+/* ==============================
+   REGISTER CARD
+================================ */
+
+.register-card {
+    width: 100%;
+    max-width: 500px;
+
+    background: white;
+    padding: 38px;
+
+    border-radius: 16px;
+
+    box-shadow: 0 10px 35px rgba(0, 0, 0, 0.2);
+
+    animation: registerFade 0.6s ease;
+}
+
+.register-card h1 {
+    text-align: center;
+    color: #073763;
+    font-size: 30px;
+    margin-bottom: 12px;
+}
+
+.register-subtitle {
+    text-align: center;
+    color: #777;
+    font-size: 14px;
+    line-height: 1.5;
+    margin-bottom: 28px;
+}
+
+/* ==============================
+   INPUT FIELDS
+================================ */
+
+.register-group {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    margin-bottom: 18px;
+    flex: 1;
+    min-width: 0;
+}
+
+.register-group label {
+    font-weight: bold;
+    color: #333;
+    font-size: 14px;
+}
+
+.register-group input,
+.register-group textarea {
+    width: 100%;
+    padding: 13px;
+
+    border: 1px solid #ccd6e0;
+    border-radius: 7px;
+
+    font-size: 14px;
+    font-family: inherit;
+
+    transition: 0.3s ease;
+}
+
+.register-group input:focus,
+.register-group textarea:focus {
+    outline: none;
+    border-color: #087eae;
+    box-shadow: 0 0 0 3px rgba(8, 126, 174, 0.12);
+}
+
+.register-group textarea {
+    resize: vertical;
+    min-height: 85px;
+}
+
+/* ==============================
+   FORM ROW
+================================ */
+
+.register-row {
+    display: flex;
+    gap: 15px;
+    width: 100%;
+}
+
+/* ==============================
+   REGISTER BUTTON
+================================ */
+
+.register-card button:not(.back-button) {
+    width: 100%;
+    padding: 14px;
+
+    background: #087eae;
+    color: white;
+
+    border: none;
+    border-radius: 7px;
+
+    font-size: 16px;
+    font-weight: bold;
+
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.register-card button:not(.back-button):hover {
+    background: #073763;
+    transform: translateY(-2px);
+}
+
+.register-card button:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+    transform: none;
+}
+
+/* ==============================
+   ERROR AND SUCCESS MESSAGES
+================================ */
+
+.register-error {
+    color: #d93025;
+    font-size: 14px;
+    margin-bottom: 15px;
+    text-align: center;
+}
+
+.register-success {
+    color: #176b2c;
+    background: #e3f7e8;
+
+    padding: 12px;
+    border-radius: 7px;
+
+    font-size: 14px;
+    margin-bottom: 15px;
+    text-align: center;
+}
+
+/* ==============================
+   PASSWORD HINT
+================================ */
+
+.password-hint {
+    font-size: 12px;
+    color: #667788;
+    margin-top: 5px;
+    line-height: 1.5;
+}
+
+/* ==============================
+   LOGIN LINK
+================================ */
+
+.login-link {
+    text-align: center;
+    margin-top: 24px;
+    color: #555;
+    font-size: 14px;
+}
+
+.login-link a {
+    color: #087eae;
+    font-weight: bold;
+    text-decoration: none;
+    transition: 0.3s ease;
+}
+
+.login-link a:hover {
+    color: #073763;
+    text-decoration: underline;
+}
+
+/* ==============================
+   BACK BUTTON
+================================ */
+
+.back-button {
+    position: fixed;
+    top: 20px;
+    right: 25px;
+    z-index: 1000;
+
+    width: auto !important;
+    padding: 11px 20px !important;
+
+    background: #bfdbfe !important;
+    color: #17365d !important;
+
+    border: none;
+    border-radius: 6px;
+
+    font-size: 14px;
+    font-weight: bold;
+
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.back-button:hover {
+    background: #172554 !important;
+    color: white !important;
+    transform: translateY(-2px);
+}
+
+/* ==============================
+   CARD ANIMATION
+================================ */
+
+@keyframes registerFade {
+    from {
+        opacity: 0;
+        transform: translateY(15px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* ==============================
+   TABLET RESPONSIVE
+================================ */
+
+@media (max-width: 650px) {
+
+    .register-container {
+        padding: 75px 18px 35px;
+    }
+
+    .register-card {
+        padding: 30px 25px;
+    }
+}
+
+/* ==============================
+   MOBILE RESPONSIVE
+================================ */
+
+@media (max-width: 500px) {
+
+    .register-row {
+        flex-direction: column;
+        gap: 0;
+    }
+
+    .register-card {
+        padding: 25px 20px;
+        border-radius: 12px;
+    }
+
+    .register-card h1 {
+        font-size: 26px;
+    }
+
+    .back-button {
+        top: 15px;
+        right: 15px;
+        padding: 9px 14px !important;
+        font-size: 12px;
+    }
+}

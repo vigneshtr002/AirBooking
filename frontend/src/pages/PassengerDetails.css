@@ -1,0 +1,417 @@
+
+/* GLOBAL RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    overflow-x: hidden;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/* MAIN PASSENGER PAGE */
+.passenger-page {
+    position: relative;
+    width: 100%;
+    min-height: 100vh;
+    padding: 100px 6% 45px;
+    background: linear-gradient(120deg, #073763, #087eae, #168aad);
+    font-family: Arial, sans-serif;
+}
+
+.passenger-container {
+    max-width: 1300px;
+    margin: 0 auto;
+}
+
+/* HEADER */
+/* CENTERED PASSENGER PAGE HEADING */
+.passenger-header {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    width: 100%;
+    margin-bottom: 35px;
+    color: white;
+}
+
+.passenger-header h1 {
+    font-size: 36px;
+    font-weight: 800;
+    margin-bottom: 10px;
+    text-align: center;
+}
+
+.passenger-header p {
+    color: #dbeafe;
+    font-size: 16px;
+    text-align: center;
+}
+
+/* BACK TO HOME BUTTON */
+.back-home-button {
+    position: absolute;
+    top: 25px;
+    right: 6%;
+    padding: 11px 20px;
+    background: #bfdbfe;
+    color: #17365d;
+    border: none;
+    border-radius: 7px;
+    font-size: 14px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.back-home-button:hover {
+    background: #172554;
+    color: white;
+    transform: translateY(-2px);
+}
+
+/* FLIGHT INFORMATION CARD */
+.passenger-flight-card {
+    width: 100%;
+    background: #ffffff;
+    padding: 28px;
+    border-radius: 18px;
+    border: 1px solid #e2eaf4;
+    box-shadow: 0 8px 25px rgba(15, 45, 80, 0.09);
+    margin-bottom: 28px;
+}
+
+.passenger-flight-card h2 {
+    color: #12345a;
+    font-size: 22px;
+    font-weight: 750;
+    margin-bottom: 25px;
+}
+
+.flight-info-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 25px;
+}
+
+.flight-info-grid div {
+    display: flex;
+    flex-direction: column;
+    gap: 9px;
+    overflow-wrap: anywhere;
+}
+
+.flight-info-grid span {
+    color: #64748b;
+    font-size: 13px;
+}
+
+.flight-info-grid strong {
+    color: #12345a;
+    font-size: 15px;
+}
+
+.total-price {
+    margin-top: 25px;
+    padding-top: 20px;
+    border-top: 1px solid #e8edf4;
+    color: #087eae;
+    font-size: 23px;
+    font-weight: 800;
+    text-align: right;
+}
+
+/* PASSENGER FORM */
+.passenger-form {
+    width: 100%;
+    background: #ffffff;
+    padding: 30px;
+    border-radius: 18px;
+    border: 1px solid #e2eaf4;
+    box-shadow: 0 8px 25px rgba(15, 45, 80, 0.09);
+}
+
+/* SECTION HEADINGS */
+.section-heading {
+    margin-bottom: 23px;
+}
+
+.section-heading h2 {
+    color: #12345a;
+    font-size: 23px;
+    font-weight: 750;
+    margin-bottom: 9px;
+}
+
+.section-heading p {
+    color: #64748b;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+.contact-heading {
+    margin-top: 35px;
+}
+
+/* PASSENGER CARDS */
+.passenger-card {
+    background: #f8fbff;
+    border: 1px solid #dbeafe;
+    border-radius: 12px;
+    padding: 25px;
+    margin-bottom: 20px;
+    transition: all 0.3s ease;
+}
+
+.passenger-card:hover {
+    border-color: #93c5fd;
+    box-shadow: 0 5px 15px rgba(15, 45, 80, 0.06);
+}
+
+.passenger-card h3 {
+    color: #087eae;
+    font-size: 19px;
+    font-weight: 750;
+    margin-bottom: 22px;
+}
+
+/* FORM GRID */
+.form-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 22px;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 9px;
+}
+
+.form-group label {
+    color: #17365d;
+    font-size: 14px;
+    font-weight: 700;
+}
+
+.form-group input,
+.form-group select {
+    width: 100%;
+    min-height: 47px;
+    padding: 12px 14px;
+    border: 1px solid #cbd5e1;
+    border-radius: 8px;
+    background: #ffffff;
+    color: #1e293b;
+    font-size: 14px;
+    outline: none;
+    transition: all 0.25s ease;
+}
+
+.form-group input:focus,
+.form-group select:focus {
+    border-color: #087eae;
+    box-shadow: 0 0 0 3px rgba(8, 126, 174, 0.13);
+}
+
+.form-group input::placeholder {
+    color: #94a3b8;
+}
+
+.form-group input:invalid:not(:placeholder-shown) {
+    border-color: #dc2626;
+}
+
+/* CANCELLATION POLICY */
+.cancellation-policy {
+    margin-top: 30px;
+    padding: 25px;
+    background: #eaf5ff;
+    border: 1px solid #bfdbfe;
+    border-radius: 12px;
+}
+
+.cancellation-policy h3 {
+    color: #12345a;
+    font-size: 19px;
+    margin-bottom: 20px;
+}
+
+.policy-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    margin: 13px 0;
+    color: #334155;
+    font-size: 14px;
+}
+
+.policy-row strong {
+    color: #17365d;
+}
+
+.refund-row {
+    padding-top: 16px;
+    border-top: 1px solid #bfdbfe;
+    color: #087eae;
+    font-weight: 700;
+}
+
+.refund-row strong {
+    color: #087eae;
+    font-size: 17px;
+}
+
+.cancellation-policy p {
+    margin-top: 16px;
+    color: #64748b;
+    font-size: 12px;
+    line-height: 1.7;
+}
+
+/* ERROR MESSAGE */
+.passenger-error {
+    margin: 22px 0;
+    padding: 15px 18px;
+    background: #fee2e2;
+    border: 1px solid #fecaca;
+    border-radius: 9px;
+    color: #991b1b;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+/* PAYMENT BUTTON */
+.payment-button {
+    display: block;
+    width: 100%;
+    margin-top: 28px;
+    padding: 16px;
+    background: #bfdbfe;
+    color: #17365d;
+    border: none;
+    border-radius: 9px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.payment-button:hover:not(:disabled) {
+    background: #172554;
+    color: white;
+    transform: translateY(-2px);
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.2);
+}
+
+.payment-button:disabled {
+    background: #94a3b8;
+    color: white;
+    cursor: not-allowed;
+    transform: none;
+    box-shadow: none;
+}
+
+.secure-payment-note {
+    margin-top: 16px;
+    text-align: center;
+    color: #64748b;
+    font-size: 13px;
+}
+
+/* TABLET RESPONSIVE */
+@media (max-width: 950px) {
+    .passenger-page {
+        padding: 100px 4% 35px;
+    }
+
+    .flight-info-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+/* MOBILE RESPONSIVE */
+@media (max-width: 600px) {
+    .passenger-page {
+        padding: 90px 15px 28px;
+    }
+
+    .passenger-header {
+        align-items: flex-start;
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .passenger-header h1 {
+        font-size: 28px;
+    }
+
+    .passenger-header p {
+        font-size: 14px;
+    }
+
+    .back-home-button {
+        top: 18px;
+        right: 15px;
+        padding: 9px 15px;
+        font-size: 12px;
+    }
+
+    .passenger-flight-card {
+        padding: 20px 17px;
+    }
+
+    .passenger-form {
+        padding: 20px 17px;
+    }
+
+    .flight-info-grid {
+        gap: 20px 12px;
+    }
+
+    .flight-info-grid strong {
+        font-size: 13px;
+    }
+
+    .form-grid {
+        grid-template-columns: 1fr;
+        gap: 18px;
+    }
+
+    .passenger-card {
+        padding: 19px 15px;
+    }
+
+    .cancellation-policy {
+        padding: 18px 15px;
+    }
+
+    .policy-row {
+        font-size: 13px;
+    }
+
+    .payment-button {
+        padding: 14px;
+        font-size: 14px;
+    }
+}
+
+/* SMALL MOBILE */
+@media (max-width: 380px) {
+    .passenger-header h1 {
+        font-size: 24px;
+    }
+
+    .flight-info-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .passenger-card h3 {
+        font-size: 17px;
+    }
+}

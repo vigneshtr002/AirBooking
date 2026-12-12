@@ -1,0 +1,4429 @@
+[
+{
+  "model": "admin.logentry",
+  "pk": 1,
+  "fields": {
+    "action_time": "2026-12-09T16:29:54.837Z",
+    "user": 1,
+    "content_type": 6,
+    "object_id": "2",
+    "object_repr": "vignesh",
+    "action_flag": 2,
+    "change_message": "[{\"changed\": {\"fields\": [\"Approval status\"]}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 2,
+  "fields": {
+    "action_time": "2026-12-09T16:39:58.803Z",
+    "user": 1,
+    "content_type": 6,
+    "object_id": "2",
+    "object_repr": "vignesh",
+    "action_flag": 2,
+    "change_message": "[{\"changed\": {\"fields\": [\"password\"]}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 3,
+  "fields": {
+    "action_time": "2026-12-09T16:40:51.440Z",
+    "user": 1,
+    "content_type": 6,
+    "object_id": "2",
+    "object_repr": "vignesh",
+    "action_flag": 2,
+    "change_message": "[{\"changed\": {\"fields\": [\"password\"]}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 4,
+  "fields": {
+    "action_time": "2026-12-09T18:32:55.321Z",
+    "user": 1,
+    "content_type": 6,
+    "object_id": "1",
+    "object_repr": "admin",
+    "action_flag": 2,
+    "change_message": "[{\"changed\": {\"fields\": [\"password\"]}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 5,
+  "fields": {
+    "action_time": "2026-12-10T07:40:36.990Z",
+    "user": 1,
+    "content_type": 7,
+    "object_id": "1",
+    "object_repr": "AI202",
+    "action_flag": 1,
+    "change_message": "[{\"added\": {}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 6,
+  "fields": {
+    "action_time": "2026-12-10T07:42:28.999Z",
+    "user": 1,
+    "content_type": 7,
+    "object_id": "2",
+    "object_repr": "6E305",
+    "action_flag": 1,
+    "change_message": "[{\"added\": {}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 7,
+  "fields": {
+    "action_time": "2026-12-10T12:03:19.020Z",
+    "user": 1,
+    "content_type": 6,
+    "object_id": "2",
+    "object_repr": "vignesh",
+    "action_flag": 2,
+    "change_message": "[{\"changed\": {\"fields\": [\"Approval status\"]}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 8,
+  "fields": {
+    "action_time": "2026-12-10T13:32:38.956Z",
+    "user": 1,
+    "content_type": 6,
+    "object_id": "4",
+    "object_repr": "vysh",
+    "action_flag": 2,
+    "change_message": "[{\"changed\": {\"fields\": [\"password\"]}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 9,
+  "fields": {
+    "action_time": "2026-12-10T13:33:58.282Z",
+    "user": 1,
+    "content_type": 6,
+    "object_id": "3",
+    "object_repr": "rajas",
+    "action_flag": 2,
+    "change_message": "[{\"changed\": {\"fields\": [\"password\"]}}]"
+  }
+},
+{
+  "model": "auth.permission",
+  "pk": 1,
+  "fields": {
+    "name": "Can add log entry",
+    "content_type": 1,
+    "codename": "add_logentry"
+  }
+},
+{
+  "model": "auth.permission",
+  "pk": 2,
+  "fields": {
+    "name": "Can change log entry",
+    "content_type": 1,
+    "codename": "change_logentry"
+  }
+},
+{
+  "model": "auth.permission",
+  "pk": 3,
+  "fields": {
+    "name": "Can delete log entry",
+    "content_type": 1,
+    "codename": "delete_logentry"
+  }
+},
+{
+  "model": "auth.permission",
+  "pk": 4,
+  "fields": {
+    "name": "Can view log entry",
+    "content_type": 1,
+    "codename": "view_logentry"
+  }
+},
+{
+  "model": "auth.permission",
+  "pk": 5,
+  "fields": {
+    "name": "Can add permission",
+    "content_type": 2,
+    "codename": "add_permission"
+  }
+},
+{
+  "model": "auth.permission",
+  "pk": 6,
+  "fields": {
+    "name": "Can change permission",
+    "content_type": 2,
+    "codename": "change_permission"
+  }
+},
+{
+  "model": "auth.permission",
+  "pk": 7,
+  "fields": {
+    "name": "Can delete permission",
+    "content_type": 2,
+    "codename": "delete_permission"
+  }
+},
+{
+  "model": "auth.permission",
+  "pk": 8,
+  "fields": {
+    "name": "Can view permission",
+    "content_type": 2,
+    "codename": "view_permission"
+  }
+},
+{
+  "model": "auth.permission",
+  "pk": 9,
+  "fields": {
+    "name": "Can add group",
+    "content_type": 3,
+    "codename": "add_group"
+  }
+},
+{
+  "model": "auth.permission",
+  "pk": 10,
+  "fields": {
+    "name": "Can change group",
+    "content_type": 3,
+    "codename": "change_group"
+  }
+},
+{
+  "model": "auth.permission",
+  "pk": 11,
+  "fields": {
+    "name": "Can delete group",
+    "content_type": 3,
+    "codename": "delete_group"
+  }
+},
+{
+  "model": "auth.permission",
+  "pk": 12,
+  "fields": {
+    "name": "Can view group",
+    "content_type": 3,
+    "codename": "view_group"
+  }
+},
+{
+  "model": "auth.permission",
+  "pk": 13,
+  "fields": {
+    "name": "Can add content type",
+    "content_type": 4,
+    "codename": "add_contenttype"
+  }
+},
+{
+  "model": "auth.permission",
+  "pk": 14,
+  "fields": {
+    "name": "Can change content type",
+    "content_type": 4,
+    "codename": "change_contenttype"
+  }
+},
+{
+  "model": "auth.permission",
+  "pk": 15,
+  "fields": {
+    "name": "Can delete content type",
+    "content_type": 4,
+    "codename": "delete_contenttype"
+  }
+},
+{
+  "model": "auth.permission",
+  "pk": 16,
+  "fields": {
+    "name": "Can view content type",
+    "content_type": 4,
+    "codename": "view_contenttype"
+  }
+},
+{
+  "model": "auth.permission",
+  "pk": 17,
+  "fields": {
+    "name": "Can add session",
+    "content_type": 5,
+    "codename": "add_session"
+  }
+},
+{
+  "model": "auth.permission",
+  "pk": 18,
+  "fields": {
+    "name": "Can change session",
+    "content_type": 5,
+    "codename": "change_session"
+  }
+},
+{
+  "model": "auth.permission",
+  "pk": 19,
+  "fields": {
+    "name": "Can delete session",
+    "content_type": 5,
+    "codename": "delete_session"
+  }
+},
+{
+  "model": "auth.permission",
+  "pk": 20,
+  "fields": {
+    "name": "Can view session",
+    "content_type": 5,
+    "codename": "view_session"
+  }
+},
+{
+  "model": "auth.permission",
+  "pk": 21,
+  "fields": {
+    "name": "Can add user",
+    "content_type": 6,
+    "codename": "add_user"
+  }
+},
+{
+  "model": "auth.permission",
+  "pk": 22,
+  "fields": {
+    "name": "Can change user",
+    "content_type": 6,
+    "codename": "change_user"
+  }
+},
+{
+  "model": "auth.permission",
+  "pk": 23,
+  "fields": {
+    "name": "Can delete user",
+    "content_type": 6,
+    "codename": "delete_user"
+  }
+},
+{
+  "model": "auth.permission",
+  "pk": 24,
+  "fields": {
+    "name": "Can view user",
+    "content_type": 6,
+    "codename": "view_user"
+  }
+},
+{
+  "model": "auth.permission",
+  "pk": 25,
+  "fields": {
+    "name": "Can add flight",
+    "content_type": 7,
+    "codename": "add_flight"
+  }
+},
+{
+  "model": "auth.permission",
+  "pk": 26,
+  "fields": {
+    "name": "Can change flight",
+    "content_type": 7,
+    "codename": "change_flight"
+  }
+},
+{
+  "model": "auth.permission",
+  "pk": 27,
+  "fields": {
+    "name": "Can delete flight",
+    "content_type": 7,
+    "codename": "delete_flight"
+  }
+},
+{
+  "model": "auth.permission",
+  "pk": 28,
+  "fields": {
+    "name": "Can view flight",
+    "content_type": 7,
+    "codename": "view_flight"
+  }
+},
+{
+  "model": "auth.permission",
+  "pk": 29,
+  "fields": {
+    "name": "Can add booking",
+    "content_type": 8,
+    "codename": "add_booking"
+  }
+},
+{
+  "model": "auth.permission",
+  "pk": 30,
+  "fields": {
+    "name": "Can change booking",
+    "content_type": 8,
+    "codename": "change_booking"
+  }
+},
+{
+  "model": "auth.permission",
+  "pk": 31,
+  "fields": {
+    "name": "Can delete booking",
+    "content_type": 8,
+    "codename": "delete_booking"
+  }
+},
+{
+  "model": "auth.permission",
+  "pk": 32,
+  "fields": {
+    "name": "Can view booking",
+    "content_type": 8,
+    "codename": "view_booking"
+  }
+},
+{
+  "model": "contenttypes.contenttype",
+  "pk": 1,
+  "fields": {
+    "app_label": "admin",
+    "model": "logentry"
+  }
+},
+{
+  "model": "contenttypes.contenttype",
+  "pk": 2,
+  "fields": {
+    "app_label": "auth",
+    "model": "permission"
+  }
+},
+{
+  "model": "contenttypes.contenttype",
+  "pk": 3,
+  "fields": {
+    "app_label": "auth",
+    "model": "group"
+  }
+},
+{
+  "model": "contenttypes.contenttype",
+  "pk": 4,
+  "fields": {
+    "app_label": "contenttypes",
+    "model": "contenttype"
+  }
+},
+{
+  "model": "contenttypes.contenttype",
+  "pk": 5,
+  "fields": {
+    "app_label": "sessions",
+    "model": "session"
+  }
+},
+{
+  "model": "contenttypes.contenttype",
+  "pk": 6,
+  "fields": {
+    "app_label": "accounts",
+    "model": "user"
+  }
+},
+{
+  "model": "contenttypes.contenttype",
+  "pk": 7,
+  "fields": {
+    "app_label": "flights",
+    "model": "flight"
+  }
+},
+{
+  "model": "contenttypes.contenttype",
+  "pk": 8,
+  "fields": {
+    "app_label": "bookings",
+    "model": "booking"
+  }
+},
+{
+  "model": "sessions.session",
+  "pk": "d81qwzzrxia3a1jswqojbeiz72tnihy9",
+  "fields": {
+    "session_data": ".eJxVjEEOwiAQRe_C2hAQGKhL9z0DmYFBqoYmpV0Z765NutDtf-_9l4i4rTVunZc4ZXERWpx-N8L04LaDfMd2m2Wa27pMJHdFHrTLcc78vB7u30HFXr_1YA06CtZAOLMnyEkFXxzrQs4nQkXacOZMwVAAZF_QApNVZVCQLIj3B_LhOJk:1xbeHW:Zuzhvdx2IICYzKPgAFJOG5JJP-b7hsYlhT3NTRXpt5o",
+    "expire_date": "2026-12-24T13:33:58.291Z"
+  }
+},
+{
+  "model": "accounts.user",
+  "pk": 1,
+  "fields": {
+    "password": "pbkdf2_sha256$1000000$ztIqFydvVHi5hX2bSNOSYy$wW6oP6f7Z0QAjZVyfKqkiW8XnEIP9tqTlA2J68ZNO6A=",
+    "last_login": "2026-12-09T16:09:36.765Z",
+    "is_superuser": true,
+    "username": "admin",
+    "first_name": "",
+    "last_name": "",
+    "email": "",
+    "is_staff": true,
+    "is_active": true,
+    "date_joined": "2026-12-09T16:08:49.212Z",
+    "approval_status": "Approved",
+    "mobile_number": "",
+    "date_of_birth": null,
+    "address": "",
+    "email_verified": false,
+    "phone_verified": false,
+    "rejection_reason": "",
+    "groups": [],
+    "user_permissions": []
+  }
+},
+{
+  "model": "accounts.user",
+  "pk": 2,
+  "fields": {
+    "password": "pbkdf2_sha256$1000000$Rn2He33Zht0zA7tBYCd8VF$5kWN/wKMLHv/QNdMNw3wnNnRIQW96bJe5j052OvivDk=",
+    "last_login": null,
+    "is_superuser": false,
+    "username": "vignesh",
+    "first_name": "Vignesh",
+    "last_name": "TR",
+    "email": "vignesh@gmail.com",
+    "is_staff": false,
+    "is_active": true,
+    "date_joined": "2026-12-09T16:21:09Z",
+    "approval_status": "Approved",
+    "mobile_number": "",
+    "date_of_birth": null,
+    "address": "",
+    "email_verified": false,
+    "phone_verified": false,
+    "rejection_reason": "",
+    "groups": [],
+    "user_permissions": []
+  }
+},
+{
+  "model": "accounts.user",
+  "pk": 3,
+  "fields": {
+    "password": "pbkdf2_sha256$1000000$4gj8z9tsB44FSQfYu4m3WJ$BzGzPtS52C9xJfKpgTloIOU94WfDrhJ0dj7ilRP7RSc=",
+    "last_login": null,
+    "is_superuser": false,
+    "username": "rajas",
+    "first_name": "Rajas",
+    "last_name": "R",
+    "email": "raja009@gmail.com",
+    "is_staff": false,
+    "is_active": true,
+    "date_joined": "2026-12-10T08:18:05.963Z",
+    "approval_status": "Approved",
+    "mobile_number": "",
+    "date_of_birth": null,
+    "address": "",
+    "email_verified": false,
+    "phone_verified": false,
+    "rejection_reason": "",
+    "groups": [],
+    "user_permissions": []
+  }
+},
+{
+  "model": "accounts.user",
+  "pk": 4,
+  "fields": {
+    "password": "pbkdf2_sha256$1000000$al4Ra7NsJGjPV4F92cWVtq$9JMk+lgIAWg74+xNq/P5PuU65OZ7Xw2kqbT06cxICns=",
+    "last_login": null,
+    "is_superuser": false,
+    "username": "vysh",
+    "first_name": "Vyshnav",
+    "last_name": "T R",
+    "email": "vyshnav09@gmail.com",
+    "is_staff": false,
+    "is_active": true,
+    "date_joined": "2026-12-10T11:04:41.891Z",
+    "approval_status": "Rejected",
+    "mobile_number": "94951738",
+    "date_of_birth": "1998-11-03",
+    "address": "thandaka, malappuram",
+    "email_verified": false,
+    "phone_verified": false,
+    "rejection_reason": "invalid mobile number",
+    "groups": [],
+    "user_permissions": []
+  }
+},
+{
+  "model": "accounts.user",
+  "pk": 5,
+  "fields": {
+    "password": "pbkdf2_sha256$1000000$XEP7FxztVDod52pHiVdyWS$sjhMdybY2ydXd8S9mceXZFcWACjbaVuPHKdTm/cqTyk=",
+    "last_login": null,
+    "is_superuser": false,
+    "username": "vish",
+    "first_name": "Vishnu",
+    "last_name": "S",
+    "email": "vishnu07@gmail.com",
+    "is_staff": false,
+    "is_active": true,
+    "date_joined": "2026-12-10T11:23:38.410Z",
+    "approval_status": "Pending",
+    "mobile_number": "7994689936",
+    "date_of_birth": "1996-06-03",
+    "address": "tyuikjbv",
+    "email_verified": false,
+    "phone_verified": false,
+    "rejection_reason": "",
+    "groups": [],
+    "user_permissions": []
+  }
+},
+{
+  "model": "accounts.user",
+  "pk": 6,
+  "fields": {
+    "password": "pbkdf2_sha256$1000000$ofMT1d7jU5whdP6en6H33G$LUL957igu1JFMXgzr+ik46dByDX0BvyQLjo/nsTs9EU=",
+    "last_login": null,
+    "is_superuser": false,
+    "username": "pravi",
+    "first_name": "Pravitha",
+    "last_name": "M",
+    "email": "pravith04@gmail.com",
+    "is_staff": false,
+    "is_active": true,
+    "date_joined": "2026-12-10T13:14:24.711Z",
+    "approval_status": "Pending",
+    "mobile_number": "7846789056",
+    "date_of_birth": "1980-08-20",
+    "address": "sdcvbnm",
+    "email_verified": false,
+    "phone_verified": false,
+    "rejection_reason": "",
+    "groups": [],
+    "user_permissions": []
+  }
+},
+{
+  "model": "flights.flight",
+  "pk": 2,
+  "fields": {
+    "flight_number": "6E305",
+    "airline": "IndiGo",
+    "departure_airport": "COK",
+    "arrival_airport": "MAA",
+    "departure_city": "Kochi",
+    "arrival_city": "Chennai",
+    "departure_time": "2027-01-15T14:00:00Z",
+    "arrival_time": "2027-01-15T15:15:00Z",
+    "price": "3500.00",
+    "total_seats": 80,
+    "available_seats": 80,
+    "status": "On Time",
+    "created_at": "2026-12-10T07:42:28.999Z"
+  }
+},
+{
+  "model": "flights.flight",
+  "pk": 3,
+  "fields": {
+    "flight_number": "AI203",
+    "airline": "Air India",
+    "departure_airport": "COK",
+    "arrival_airport": "BLR",
+    "departure_city": "Kochi",
+    "arrival_city": "Bangalore",
+    "departure_time": "2026-12-15T04:00:00Z",
+    "arrival_time": "2026-12-15T05:30:00Z",
+    "price": "4500.00",
+    "total_seats": 120,
+    "available_seats": 120,
+    "status": "On Time",
+    "created_at": "2026-12-10T14:11:06.597Z"
+  }
+},
+{
+  "model": "flights.flight",
+  "pk": 4,
+  "fields": {
+    "flight_number": "AI2002",
+    "airline": "Air india",
+    "departure_airport": "cok",
+    "arrival_airport": "del",
+    "departure_city": "kochi",
+    "arrival_city": "delhi",
+    "departure_time": "2026-12-13T10:45:00Z",
+    "arrival_time": "2026-12-13T14:50:00Z",
+    "price": "8500.00",
+    "total_seats": 180,
+    "available_seats": 180,
+    "status": "On Time",
+    "created_at": "2026-12-10T15:14:33.071Z"
+  }
+},
+{
+  "model": "flights.flight",
+  "pk": 5,
+  "fields": {
+    "flight_number": "AI201",
+    "airline": "Air India",
+    "departure_airport": "COK",
+    "arrival_airport": "BLR",
+    "departure_city": "Kochi",
+    "arrival_city": "Bangalore",
+    "departure_time": "2026-12-15T02:30:00Z",
+    "arrival_time": "2026-12-15T03:45:00Z",
+    "price": "4500.00",
+    "total_seats": 120,
+    "available_seats": 120,
+    "status": "On Time",
+    "created_at": "2026-12-11T16:22:37.346Z"
+  }
+},
+{
+  "model": "flights.flight",
+  "pk": 6,
+  "fields": {
+    "flight_number": "6E301",
+    "airline": "IndiGo",
+    "departure_airport": "COK",
+    "arrival_airport": "BLR",
+    "departure_city": "Kochi",
+    "arrival_city": "Bangalore",
+    "departure_time": "2026-12-15T08:00:00Z",
+    "arrival_time": "2026-12-15T09:15:00Z",
+    "price": "3800.00",
+    "total_seats": 150,
+    "available_seats": 150,
+    "status": "On Time",
+    "created_at": "2026-12-11T16:22:37.346Z"
+  }
+},
+{
+  "model": "flights.flight",
+  "pk": 7,
+  "fields": {
+    "flight_number": "UK501",
+    "airline": "Vistara",
+    "departure_airport": "COK",
+    "arrival_airport": "BLR",
+    "departure_city": "Kochi",
+    "arrival_city": "Bangalore",
+    "departure_time": "2026-12-16T04:30:00Z",
+    "arrival_time": "2026-12-16T05:50:00Z",
+    "price": "5200.00",
+    "total_seats": 100,
+    "available_seats": 100,
+    "status": "On Time",
+    "created_at": "2026-12-11T16:22:37.362Z"
+  }
+},
+{
+  "model": "flights.flight",
+  "pk": 8,
+  "fields": {
+    "flight_number": "AI202",
+    "airline": "Air India",
+    "departure_airport": "COK",
+    "arrival_airport": "DEL",
+    "departure_city": "Kochi",
+    "arrival_city": "Delhi",
+    "departure_time": "2026-12-15T03:30:00Z",
+    "arrival_time": "2026-12-15T06:45:00Z",
+    "price": "6500.00",
+    "total_seats": 140,
+    "available_seats": 140,
+    "status": "On Time",
+    "created_at": "2026-12-11T16:22:37.362Z"
+  }
+},
+{
+  "model": "flights.flight",
+  "pk": 9,
+  "fields": {
+    "flight_number": "6E401",
+    "airline": "IndiGo",
+    "departure_airport": "COK",
+    "arrival_airport": "MAA",
+    "departure_city": "Kochi",
+    "arrival_city": "Chennai",
+    "departure_time": "2026-12-15T09:30:00Z",
+    "arrival_time": "2026-12-15T10:40:00Z",
+    "price": "3200.00",
+    "total_seats": 120,
+    "available_seats": 120,
+    "status": "On Time",
+    "created_at": "2026-12-11T16:22:37.362Z"
+  }
+},
+{
+  "model": "flights.flight",
+  "pk": 10,
+  "fields": {
+    "flight_number": "AI305",
+    "airline": "Air India",
+    "departure_airport": "BLR",
+    "arrival_airport": "COK",
+    "departure_city": "Bangalore",
+    "arrival_city": "Kochi",
+    "departure_time": "2026-12-16T06:30:00Z",
+    "arrival_time": "2026-12-16T07:45:00Z",
+    "price": "4600.00",
+    "total_seats": 120,
+    "available_seats": 120,
+    "status": "On Time",
+    "created_at": "2026-12-11T16:22:37.362Z"
+  }
+},
+{
+  "model": "flights.flight",
+  "pk": 11,
+  "fields": {
+    "flight_number": "6E502",
+    "airline": "IndiGo",
+    "departure_airport": "CCJ",
+    "arrival_airport": "BLR",
+    "departure_city": "Calicut",
+    "arrival_city": "Bangalore",
+    "departure_time": "2026-12-15T05:30:00Z",
+    "arrival_time": "2026-12-15T06:40:00Z",
+    "price": "3500.00",
+    "total_seats": 100,
+    "available_seats": 100,
+    "status": "On Time",
+    "created_at": "2026-12-11T16:22:37.378Z"
+  }
+},
+{
+  "model": "flights.flight",
+  "pk": 12,
+  "fields": {
+    "flight_number": "AI601",
+    "airline": "Air India",
+    "departure_airport": "TRV",
+    "arrival_airport": "BLR",
+    "departure_city": "Trivandrum",
+    "arrival_city": "Bangalore",
+    "departure_time": "2026-12-17T02:00:00Z",
+    "arrival_time": "2026-12-17T03:15:00Z",
+    "price": "4800.00",
+    "total_seats": 130,
+    "available_seats": 130,
+    "status": "On Time",
+    "created_at": "2026-12-11T16:22:37.378Z"
+  }
+},
+{
+  "model": "flights.flight",
+  "pk": 13,
+  "fields": {
+    "flight_number": "6E701",
+    "airline": "IndiGo",
+    "departure_airport": "BOM",
+    "arrival_airport": "DEL",
+    "departure_city": "Mumbai",
+    "arrival_city": "Delhi",
+    "departure_time": "2026-12-18T05:00:00Z",
+    "arrival_time": "2026-12-18T07:10:00Z",
+    "price": "4200.00",
+    "total_seats": 150,
+    "available_seats": 150,
+    "status": "On Time",
+    "created_at": "2026-12-11T16:22:37.378Z"
+  }
+},
+{
+  "model": "flights.flight",
+  "pk": 14,
+  "fields": {
+    "flight_number": "AI801",
+    "airline": "Air India",
+    "departure_airport": "HYD",
+    "arrival_airport": "COK",
+    "departure_city": "Hyderabad",
+    "arrival_city": "Kochi",
+    "departure_time": "2026-12-19T08:30:00Z",
+    "arrival_time": "2026-12-19T10:10:00Z",
+    "price": "5000.00",
+    "total_seats": 120,
+    "available_seats": 120,
+    "status": "On Time",
+    "created_at": "2026-12-11T16:22:37.378Z"
+  }
+},
+{
+  "model": "flights.flight",
+  "pk": 15,
+  "fields": {
+    "flight_number": "6E901",
+    "airline": "IndiGo",
+    "departure_airport": "BLR",
+    "arrival_airport": "MAA",
+    "departure_city": "Bangalore",
+    "arrival_city": "Chennai",
+    "departure_time": "2026-12-20T02:30:00Z",
+    "arrival_time": "2026-12-20T03:30:00Z",
+    "price": "2900.00",
+    "total_seats": 100,
+    "available_seats": 100,
+    "status": "On Time",
+    "created_at": "2026-12-11T16:22:37.378Z"
+  }
+},
+{
+  "model": "flights.flight",
+  "pk": 16,
+  "fields": {
+    "flight_number": "AI902",
+    "airline": "Air India",
+    "departure_airport": "DEL",
+    "arrival_airport": "BOM",
+    "departure_city": "Delhi",
+    "arrival_city": "Mumbai",
+    "departure_time": "2026-12-20T10:30:00Z",
+    "arrival_time": "2026-12-20T12:40:00Z",
+    "price": "4700.00",
+    "total_seats": 140,
+    "available_seats": 140,
+    "status": "On Time",
+    "created_at": "2026-12-11T16:22:37.393Z"
+  }
+},
+{
+  "model": "flights.flight",
+  "pk": 17,
+  "fields": {
+    "flight_number": "INT00001",
+    "airline": "Air India",
+    "departure_airport": "DEL",
+    "arrival_airport": "DXB",
+    "departure_city": "Delhi",
+    "arrival_city": "Dubai",
+    "departure_time": "2026-12-12T07:07:00Z",
+    "arrival_time": "2026-12-12T11:18:00Z",
+    "price": "4637.00",
+    "total_seats": 181,
+    "available_seats": 180,
+    "status": "On Time",
+    "created_at": "2026-12-11T17:58:55.943Z"
+  }
+},
+{
+  "model": "flights.flight",
+  "pk": 18,
+  "fields": {
+    "flight_number": "INT00002",
+    "airline": "IndiGo",
+    "departure_airport": "BOM",
+    "arrival_airport": "AUH",
+    "departure_city": "Mumbai",
+    "arrival_city": "Abu Dhabi",
+    "departure_time": "2026-12-13T08:14:00Z",
+    "arrival_time": "2026-12-13T13:36:00Z",
+    "price": "4774.00",
+    "total_seats": 182,
+    "available_seats": 180,
+    "status": "On Time",
+    "created_at": "2026-12-11T17:58:55.943Z"
+  }
+},
+{
+  "model": "flights.flight",
+  "pk": 19,
+  "fields": {
+    "flight_number": "INT00003",
+    "airline": "Emirates",
+    "departure_airport": "BLR",
+    "arrival_airport": "DOH",
+    "departure_city": "Bengaluru",
+    "arrival_city": "Doha",
+    "departure_time": "2026-12-14T09:21:00Z",
+    "arrival_time": "2026-12-14T15:54:00Z",
+    "price": "4911.00",
+    "total_seats": 183,
+    "available_seats": 180,
+    "status": "On Time",
+    "created_at": "2026-12-11T17:58:55.943Z"
+  }
+},
+{
+  "model": "flights.flight",
+  "pk": 20,
+  "fields": {
+    "flight_number": "INT00004",
+    "airline": "Qatar Airways",
+    "departure_airport": "MAA",
+    "arrival_airport": "MCT",
+    "departure_city": "Chennai",
+    "arrival_city": "Muscat",
+    "departure_time": "2026-12-15T10:28:00Z",
+    "arrival_time": "2026-12-15T18:12:00Z",
+    "price": "5048.00",
+    "total_seats": 184,
+    "available_seats": 180,
+    "status": "On Time",
+    "created_at": "2026-12-11T17:58:55.943Z"
+  }
+},
+{
+  "model": "flights.flight",
+  "pk": 21,
+  "fields": {
+    "flight_number": "INT00005",
+    "airline": "Etihad Airways",
+    "departure_airport": "COK",
+    "arrival_airport": "RUH",
+    "departure_city": "Kochi",
+    "arrival_city": "Riyadh",
+    "departure_time": "2026-12-16T11:35:00Z",
+    "arrival_time": "2026-12-16T20:30:00Z",
+    "price": "5185.00",
+    "total_seats": 185,
+    "available_seats": 180,
+    "status": "On Time",
+    "created_at": "2026-12-11T17:58:55.943Z"
+  }
+},
+{
+  "model": "flights.flight",
+  "pk": 22,
+  "fields": {
+    "flight_number": "INT00006",
+    "airline": "Singapore Airlines",
+    "departure_airport": "HYD",
+    "arrival_airport": "SIN",
+    "departure_city": "Hyderabad",
+    "arrival_city": "Singapore",
+    "departure_time": "2026-12-17T12:42:00Z",
+    "arrival_time": "2026-12-17T21:48:00Z",
+    "price": "5322.00",
+    "total_seats": 186,
+    "available_seats": 180,
+    "status": "On Time",
+    "created_at": "2026-12-11T17:58:55.943Z"
+  }
+},
+{
+  "model": "flights.flight",
+  "pk": 23,
+  "fields": {
+    "flight_number": "INT00007",
+    "airline": "Lufthansa",
+    "departure_airport": "CCU",
+    "arrival_airport": "BKK",
+    "departure_city": "Kolkata",
+    "arrival_city": "Bangkok",
+    "departure_time": "2026-12-18T13:49:00Z",
+    "arrival_time": "2026-12-19T00:06:00Z",
+    "price": "5459.00",
+    "total_seats": 187,
+    "available_seats": 180,
+    "status": "On Time",
+    "created_at": "2026-12-11T17:58:55.943Z"
+  }
+},
+{
+  "model": "flights.flight",
+  "pk": 24,
+  "fields": {
+    "flight_number": "INT00008",
+    "airline": "British Airways",
+    "departure_airport": "AMD",
+    "arrival_airport": "KUL",
+    "departure_city": "Ahmedabad",
+    "arrival_city": "Kuala Lumpur",
+    "departure_time": "2026-12-19T14:56:00Z",
+    "arrival_time": "2026-12-20T02:24:00Z",
+    "price": "5596.00",
+    "total_seats": 188,
+    "available_seats": 180,
+    "status": "On Time",
+    "created_at": "2026-12-11T17:58:55.943Z"
+  }
+},
+{
+  "model": "flights.flight",
+  "pk": 25,
+  "fields": {
+    "flight_number": "INT00009",
+    "airline": "Air India",
+    "departure_airport": "GOX",
+    "arrival_airport": "HKG",
+    "departure_city": "Goa",
+    "arrival_city": "Hong Kong",
+    "departure_time": "2026-12-20T15:03:00Z",
+    "arrival_time": "2026-12-21T03:42:00Z",
+    "price": "5733.00",
+    "total_seats": 189,
+    "available_seats": 180,
+    "status": "On Time",
+    "created_at": "2026-12-11T17:58:55.943Z"
+  }
+},
+{
+  "model": "flights.flight",
+  "pk": 26,
+  "fields": {
+    "flight_number": "INT00010",
+    "airline": "IndiGo",
+    "departure_airport": "PNQ",
+    "arrival_airport": "NRT",
+    "departure_city": "Pune",
+    "arrival_city": "Tokyo",
+    "departure_time": "2026-12-21T16:10:00Z",
+    "arrival_time": "2026-12-21T20:00:00Z",
+    "price": "5870.00",
+    "total_seats": 190,
+    "available_seats": 180,
+    "status": "On Time",
+    "created_at": "2026-12-11T17:58:55.943Z"
+  }
+},
+{
+  "model": "flights.flight",
+  "pk": 27,
+  "fields": {
+    "flight_number": "INT00011",
+    "airline": "Emirates",
+    "departure_airport": "DEL",
+    "arrival_airport": "ICN",
+    "departure_city": "Delhi",
+    "arrival_city": "Seoul",
+    "departure_time": "2026-12-22T17:17:00Z",
+    "arrival_time": "2026-12-22T21:18:00Z",
+    "price": "6007.00",
+    "total_seats": 191,
+    "available_seats": 180,
+    "status": "On Time",
+    "created_at": "2026-12-11T17:58:55.945Z"
+  }
+},
+{
+  "model": "flights.flight",
+  "pk": 28,
+  "fields": {
+    "flight_number": "INT00012",
+    "airline": "Qatar Airways",
+    "departure_airport": "BOM",
+    "arrival_airport": "LHR",
+    "departure_city": "Mumbai",
+    "arrival_city": "London",
+    "departure_time": "2026-12-23T06:24:00Z",
+    "arrival_time": "2026-12-23T11:36:00Z",
+    "price": "6144.00",
+    "total_seats": 192,
+    "available_seats": 180,
+    "status": "On Time",
+    "created_at": "2026-12-11T17:58:55.945Z"
+  }
+},
+{
+  "model": "flights.flight",
+  "pk": 29,
+  "fields": {
+    "flight_number": "INT00013",
+    "airline": "Etihad Airways",
+    "departure_airport": "BLR",
+    "arrival_airport": "CDG",
+    "departure_city": "Bengaluru",
+    "arrival_city": "Paris",
+    "departure_time": "2026-12-24T07:31:00Z",
+    "arrival_time": "2026-12-24T13:54:00Z",
+    "price": "6281.00",
+    "total_seats": 193,
+    "available_seats": 180,
+    "status": "On Time",
+    "created_at": "2026-12-11T17:58:55.945Z"
+  }
+},
+{
+  "model": "flights.flight",
+  "pk": 30,
+  "fields": {
+    "flight_number": "INT00014",
+    "airline": "Singapore Airlines",
+    "departure_airport": "MAA",
+    "arrival_airport": "FRA",
+    "departure_city": "Chennai",
+    "arrival_city": "Frankfurt",
+    "departure_time": "2026-12-25T08:38:00Z",
+    "arrival_time": "2026-12-25T16:12:00Z",
+    "price": "6418.00",
+    "total_seats": 194,
+    "available_seats": 180,
+    "status": "On Time",
+    "created_at": "2026-12-11T17:58:55.945Z"
+  }
+},
+{
+  "model": "flights.flight",
+  "pk": 31,
+  "fields": {
+    "flight_number": "INT00015",
+    "airline": "Lufthansa",
+    "departure_airport": "COK",
+    "arrival_airport": "AMS",
+    "departure_city": "Kochi",
+    "arrival_city": "Amsterdam",
+    "departure_time": "2026-12-26T09:45:00Z",
+    "arrival_time": "2026-12-26T18:30:00Z",
+    "price": "6555.00",
+    "total_seats": 195,
+    "available_seats": 180,
+    "status": "On Time",
+    "created_at": "2026-12-11T17:58:55.945Z"
+  }
+},
+{
+  "model": "flights.flight",
+  "pk": 32,
+  "fields": {
+    "flight_number": "INT00016",
+    "airline": "British Airways",
+    "departure_airport": "HYD",
+    "arrival_airport": "ZRH",
+    "departure_city": "Hyderabad",
+    "arrival_city": "Zurich",
+    "departure_time": "2026-12-27T10:52:00Z",
+    "arrival_time": "2026-12-27T20:48:00Z",
+    "price": "6692.00",
+    "total_seats": 196,
+    "available_seats": 180,
+    "status": "On Time",
+    "created_at": "2026-12-11T17:58:55.945Z"
+  }
+},
+{
+  "model": "flights.flight",
+  "pk": 33,
+  "fields": {
+    "flight_number": "INT00017",
+    "airline": "Air India",
+    "departure_airport": "CCU",
+    "arrival_airport": "JFK",
+    "departure_city": "Kolkata",
+    "arrival_city": "New York",
+    "departure_time": "2026-12-28T11:59:00Z",
+    "arrival_time": "2026-12-28T22:06:00Z",
+    "price": "6829.00",
+    "total_seats": 197,
+    "available_seats": 180,
+    "status": "On Time",
+    "created_at": "2026-12-11T17:58:55.945Z"
+  }
+},
+{
+  "model": "flights.flight",
+  "pk": 34,
+  "fields": {
+    "flight_number": "INT00018",
+    "airline": "IndiGo",
+    "departure_airport": "AMD",
+    "arrival_airport": "SFO",
+    "departure_city": "Ahmedabad",
+    "arrival_city": "San Francisco",
+    "departure_time": "2026-12-29T12:06:00Z",
+    "arrival_time": "2026-12-29T23:24:00Z",
+    "price": "6966.00",
+    "total_seats": 198,
+    "available_seats": 180,
+    "status": "On Time",
+    "created_at": "2026-12-11T17:58:55.945Z"
+  }
+},
+{
+  "model": "flights.flight",
+  "pk": 35,
+  "fields": {
+    "flight_number": "INT00019",
+    "airline": "Emirates",
+    "departure_airport": "GOX",
+    "arrival_airport": "YYZ",
+    "departure_city": "Goa",
+    "arrival_city": "Toronto",
+    "departure_time": "2026-12-30T13:13:00Z",
+    "arrival_time": "2026-12-31T01:42:00Z",
+    "price": "7103.00",
+    "total_seats": 199,
+    "available_seats": 180,
+    "status": "On Time",
+    "created_at": "2026-12-11T17:58:55.945Z"
+  }
+},
+{
+  "model": "flights.flight",
+  "pk": 36,
+  "fields": {
+    "flight_number": "INT00020",
+    "airline": "Qatar Airways",
+    "departure_airport": "PNQ",
+    "arrival_airport": "SYD",
+    "departure_city": "Pune",
+    "arrival_city": "Sydney",
+    "departure_time": "2026-12-31T14:20:00Z",
+    "arrival_time": "2026-12-31T18:00:00Z",
+    "price": "7240.00",
+    "total_seats": 200,
+    "available_seats": 180,
+    "status": "On Time",
+    "created_at": "2026-12-11T17:58:55.945Z"
+  }
+},
+{
+  "model": "flights.flight",
+  "pk": 37,
+  "fields": {
+    "flight_number": "INT00021",
+    "airline": "Etihad Airways",
+    "departure_airport": "DEL",
+    "arrival_airport": "MEL",
+    "departure_city": "Delhi",
+    "arrival_city": "Melbourne",
+    "departure_time": "2027-01-01T15:27:00Z",
+    "arrival_time": "2027-01-01T20:18:00Z",
+    "price": "7377.00",
+    "total_seats": 201,
+    "available_seats": 180,
+    "status": "On Time",
+    "created_at": "2026-12-11T17:58:55.945Z"
+  }
+},
+{
+  "model": "flights.flight",
+  "pk": 38,
+  "fields": {
+    "flight_number": "INT00022",
+    "airline": "Singapore Airlines",
+    "departure_airport": "BOM",
+    "arrival_airport": "CMB",
+    "departure_city": "Mumbai",
+    "arrival_city": "Colombo",
+    "departure_time": "2027-01-02T16:34:00Z",
+    "arrival_time": "2027-01-02T21:36:00Z",
+    "price": "7514.00",
+    "total_seats": 202,
+    "available_seats": 180,
+    "status": "On Time",
+    "created_at": "2026-12-11T17:58:55.945Z"
+  }
+},
+{
+  "model": "flights.flight",
+  "pk": 39,
+  "fields": {
+    "flight_number": "INT00023",
+    "airline": "Lufthansa",
+    "departure_airport": "BLR",
+    "arrival_airport": "MLE",
+    "departure_city": "Bengaluru",
+    "arrival_city": "Male",
+    "departure_time": "2027-01-03T17:41:00Z",
+    "arrival_time": "2027-01-03T23:54:00Z",
+    "price": "7651.00",
+    "total_seats": 203,
+    "available_seats": 180,
+    "status": "On Time",
+    "created_at": "2026-12-11T17:58:55.945Z"
+  }
+},
+{
+  "model": "flights.flight",
+  "pk": 40,
+  "fields": {
+    "flight_number": "INT00024",
+    "airline": "British Airways",
+    "departure_airport": "MAA",
+    "arrival_airport": "KTM",
+    "departure_city": "Chennai",
+    "arrival_city": "Kathmandu",
+    "departure_time": "2027-01-04T06:48:00Z",
+    "arrival_time": "2027-01-04T14:12:00Z",
+    "price": "7788.00",
+    "total_seats": 204,
+    "available_seats": 180,
+    "status": "On Time",
+    "created_at": "2026-12-11T17:58:55.945Z"
+  }
+},
+{
+  "model": "flights.flight",
+  "pk": 41,
+  "fields": {
+    "flight_number": "INT00025",
+    "airline": "Air India",
+    "departure_airport": "COK",
+    "arrival_airport": "DPS",
+    "departure_city": "Kochi",
+    "arrival_city": "Bali",
+    "departure_time": "2027-01-05T07:55:00Z",
+    "arrival_time": "2027-01-05T16:30:00Z",
+    "price": "7925.00",
+    "total_seats": 205,
+    "available_seats": 180,
+    "status": "On Time",
+    "created_at": "2026-12-11T17:58:55.945Z"
+  }
+},
+{
+  "model": "flights.flight",
+  "pk": 42,
+  "fields": {
+    "flight_number": "INT00026",
+    "airline": "IndiGo",
+    "departure_airport": "HYD",
+    "arrival_airport": "DXB",
+    "departure_city": "Hyderabad",
+    "arrival_city": "Dubai",
+    "departure_time": "2027-01-06T08:02:00Z",
+    "arrival_time": "2027-01-06T17:48:00Z",
+    "price": "8062.00",
+    "total_seats": 206,
+    "available_seats": 180,
+    "status": "On Time",
+    "created_at": "2026-12-11T17:58:55.945Z"
+  }
+},
+{
+  "model": "flights.flight",
+  "pk": 43,
+  "fields": {
+    "flight_number": "INT00027",
+    "airline": "Emirates",
+    "departure_airport": "CCU",
+    "arrival_airport": "AUH",
+    "departure_city": "Kolkata",
+    "arrival_city": "Abu Dhabi",
+    "departure_time": "2027-01-07T09:09:00Z",
+    "arrival_time": "2027-01-07T20:06:00Z",
+    "price": "8199.00",
+    "total_seats": 207,
+    "available_seats": 180,
+    "status": "On Time",
+    "created_at": "2026-12-11T17:58:55.945Z"
+  }
+},
+{
+  "model": "flights.flight",
+  "pk": 44,
+  "fields": {
+    "flight_number": "INT00028",
+    "airline": "Qatar Airways",
+    "departure_airport": "AMD",
+    "arrival_airport": "DOH",
+    "departure_city": "Ahmedabad",
+    "arrival_city": "Doha",
+    "departure_time": "2027-01-08T10:16:00Z",
+    "arrival_time": "2027-01-08T21:24:00Z",
+    "price": "8336.00",
+    "total_seats": 208,
+    "available_seats": 180,
+    "status": "On Time",
+    "created_at": "2026-12-11T17:58:55.945Z"
+  }
+},
+{
+  "model": "flights.flight",
+  "pk": 45,
+  "fields": {
+    "flight_number": "INT00029",
+    "airline": "Etihad Airways",
+    "departure_airport": "GOX",
+    "arrival_airport": "MCT",
+    "departure_city": "Goa",
+    "arrival_city": "Muscat",
+    "departure_time": "2027-01-09T11:23:00Z",
+    "arrival_time": "2027-01-09T23:42:00Z",
+    "price": "8473.00",
+    "total_seats": 209,
+    "available_seats": 180,
+    "status": "On Time",
+    "created_at": "2026-12-11T17:58:55.945Z"
+  }
+},
+{
+  "model": "flights.flight",
+  "pk": 46,
+  "fields": {
+    "flight_number": "INT00030",
+    "airline": "Singapore Airlines",
+    "departure_airport": "PNQ",
+    "arrival_airport": "RUH",
+    "departure_city": "Pune",
+    "arrival_city": "Riyadh",
+    "departure_time": "2027-01-10T12:30:00Z",
+    "arrival_time": "2027-01-10T16:00:00Z",
+    "price": "8610.00",
+    "total_seats": 210,
+    "available_seats": 180,
+    "status": "On Time",
+    "created_at": "2026-12-11T17:58:55.945Z"
+  }
+},
+{
+  "model": "flights.flight",
+  "pk": 47,
+  "fields": {
+    "flight_number": "INT00031",
+    "airline": "Lufthansa",
+    "departure_airport": "DEL",
+    "arrival_airport": "SIN",
+    "departure_city": "Delhi",
+    "arrival_city": "Singapore",
+    "departure_time": "2026-12-12T13:37:00Z",
+    "arrival_time": "2026-12-12T18:18:00Z",
+    "price": "8747.00",
+    "total_seats": 211,
+    "available_seats": 180,
+    "status": "On Time",
+    "created_at": "2026-12-11T17:58:55.945Z"
+  }
+},
+{
+  "model": "flights.flight",
+  "pk": 48,
+  "fields": {
+    "flight_number": "INT00032",
+    "airline": "British Airways",
+    "departure_airport": "BOM",
+    "arrival_airport": "BKK",
+    "departure_city": "Mumbai",
+    "arrival_city": "Bangkok",
+    "departure_time": "2026-12-13T14:44:00Z",
+    "arrival_time": "2026-12-13T20:36:00Z",
+    "price": "8884.00",
+    "total_seats": 212,
+    "available_seats": 180,
+    "status": "On Time",
+    "created_at": "2026-12-11T17:58:55.945Z"
+  }
+},
+{
+  "model": "flights.flight",
+  "pk": 49,
+  "fields": {
+    "flight_number": "INT00033",
+    "airline": "Air India",
+    "departure_airport": "BLR",
+    "arrival_airport": "KUL",
+    "departure_city": "Bengaluru",
+    "arrival_city": "Kuala Lumpur",
+    "departure_time": "2026-12-14T15:51:00Z",
+    "arrival_time": "2026-12-14T21:54:00Z",
+    "price": "9021.00",
+    "total_seats": 213,
+    "available_seats": 180,
+    "status": "On Time",
+    "created_at": "2026-12-11T17:58:55.945Z"
+  }
+},
+{
+  "model": "flights.flight",
+  "pk": 50,
+  "fields": {
+    "flight_number": "INT00034",
+    "airline": "IndiGo",
+    "departure_airport": "MAA",
+    "arrival_airport": "HKG",
+    "departure_city": "Chennai",
+    "arrival_city": "Hong Kong",
+    "departure_time": "2026-12-15T16:58:00Z",
+    "arrival_time": "2026-12-16T00:12:00Z",
+    "price": "9158.00",
+    "total_seats": 214,
+    "available_seats": 180,
+    "status": "On Time",
+    "created_at": "2026-12-11T17:58:55.945Z"
+  }
+},
+{
+  "model": "flights.flight",
+  "pk": 51,
+  "fields": {
+    "flight_number": "INT00035",
+    "airline": "Emirates",
+    "departure_airport": "COK",
+    "arrival_airport": "NRT",
+    "departure_city": "Kochi",
+    "arrival_city": "Tokyo",
+    "departure_time": "2026-12-16T17:05:00Z",
+    "arrival_time": "2026-12-17T01:30:00Z",
+    "price": "9295.00",
+    "total_seats": 215,
+    "available_seats": 180,
+    "status": "On Time",
+    "created_at": "2026-12-11T17:58:55.945Z"
+  }
+},
+{
+  "model": "flights.flight",
+  "pk": 52,
+  "fields": {
+    "flight_number": "INT00036",
+    "airline": "Qatar Airways",
+    "departure_airport": "HYD",
+    "arrival_airport": "ICN",
+    "departure_city": "Hyderabad",
+    "arrival_city": "Seoul",
+    "departure_time": "2026-12-17T06:12:00Z",
+    "arrival_time": "2026-12-17T15:48:00Z",
+    "price": "9432.00",
+    "total_seats": 216,
+    "available_seats": 180,
+    "status": "On Time",
+    "created_at": "2026-12-11T17:58:55.945Z"
+  }
+},
+{
+  "model": "flights.flight",
+  "pk": 53,
+  "fields": {
+    "flight_number": "INT00037",
+    "airline": "Etihad Airways",
+    "departure_airport": "CCU",
+    "arrival_airport": "LHR",
+    "departure_city": "Kolkata",
+    "arrival_city": "London",
+    "departure_time": "2026-12-18T07:19:00Z",
+    "arrival_time": "2026-12-18T18:06:00Z",
+    "price": "9569.00",
+    "total_seats": 217,
+    "available_seats": 180,
+    "status": "On Time",
+    "created_at": "2026-12-11T17:58:55.945Z"
+  }
+},
+{
+  "model": "flights.flight",
+  "pk": 54,
+  "fields": {
+    "flight_number": "INT00038",
+    "airline": "Singapore Airlines",
+    "departure_airport": "AMD",
+    "arrival_airport": "CDG",
+    "departure_city": "Ahmedabad",
+    "arrival_city": "Paris",
+    "departure_time": "2026-12-19T08:26:00Z",
+    "arrival_time": "2026-12-19T20:24:00Z",
+    "price": "9706.00",
+    "total_seats": 218,
+    "available_seats": 180,
+    "status": "On Time",
+    "created_at": "2026-12-11T17:58:55.945Z"
+  }
+},
+{
+  "model": "flights.flight",
+  "pk": 55,
+  "fields": {
+    "flight_number": "INT00039",
+    "airline": "Lufthansa",
+    "departure_airport": "GOX",
+    "arrival_airport": "FRA",
+    "departure_city": "Goa",
+    "arrival_city": "Frankfurt",
+    "departure_time": "2026-12-20T09:33:00Z",
+    "arrival_time": "2026-12-20T21:42:00Z",
+    "price": "9843.00",
+    "total_seats": 219,
+    "available_seats": 180,
+    "status": "On Time",
+    "created_at": "2026-12-11T17:58:55.945Z"
+  }
+},
+{
+  "model": "flights.flight",
+  "pk": 56,
+  "fields": {
+    "flight_number": "INT00040",
+    "airline": "British Airways",
+    "departure_airport": "PNQ",
+    "arrival_airport": "AMS",
+    "departure_city": "Pune",
+    "arrival_city": "Amsterdam",
+    "departure_time": "2026-12-21T10:40:00Z",
+    "arrival_time": "2026-12-21T14:00:00Z",
+    "price": "9980.00",
+    "total_seats": 220,
+    "available_seats": 180,
+    "status": "On Time",
+    "created_at": "2026-12-11T17:58:55.945Z"
+  }
+},
+{
+  "model": "flights.flight",
+  "pk": 57,
+  "fields": {
+    "flight_number": "INT00041",
+    "airline": "Air India",
+    "departure_airport": "DEL",
+    "arrival_airport": "ZRH",
+    "departure_city": "Delhi",
+    "arrival_city": "Zurich",
+    "departure_time": "2026-12-22T11:47:00Z",
+    "arrival_time": "2026-12-22T16:18:00Z",
+    "price": "10117.00",
+    "total_seats": 221,
+    "available_seats": 180,
+    "status": "On Time",
+    "created_at": "2026-12-11T17:58:55.945Z"
+  }
+},
+{
+  "model": "flights.flight",
+  "pk": 58,
+  "fields": {
+    "flight_number": "INT00042",
+    "airline": "IndiGo",
+    "departure_airport": "BOM",
+    "arrival_airport": "JFK",
+    "departure_city": "Mumbai",
+    "arrival_city": "New York",
+    "departure_time": "2026-12-23T12:54:00Z",
+    "arrival_time": "2026-12-23T18:36:00Z",
+    "price": "10254.00",
+    "total_seats": 222,
+    "available_seats": 180,
+    "status": "On Time",
+    "created_at": "2026-12-11T17:58:55.945Z"
+  }
+},
+{
+  "model": "flights.flight",
+  "pk": 59,
+  "fields": {
+    "flight_number": "INT00043",
+    "airline": "Emirates",
+    "departure_airport": "BLR",
+    "arrival_airport": "SFO",
+    "departure_city": "Bengaluru",
+    "arrival_city": "San Francisco",
+    "departure_time": "2026-12-24T13:01:00Z",
+    "arrival_time": "2026-12-24T19:54:00Z",
+    "price": "10391.00",
+    "total_seats": 223,
+    "available_seats": 180,
+    "status": "On Time",
+    "created_at": "2026-12-11T17:58:55.945Z"
+  }
+},
+{
+  "model": "flights.flight",
+  "pk": 60,
+  "fields": {
+    "flight_number": "INT00044",
+    "airline": "Qatar Airways",
+    "departure_airport": "MAA",
+    "arrival_airport": "YYZ",
+    "departure_city": "Chennai",
+    "arrival_city": "Toronto",
+    "departure_time": "2026-12-25T14:08:00Z",
+    "arrival_time": "2026-12-25T21:12:00Z",
+    "price": "10528.00",
+    "total_seats": 224,
+    "available_seats": 180,
+    "status": "On Time",
+    "created_at": "2026-12-11T17:58:55.945Z"
+  }
+},
+{
+  "model": "flights.flight",
+  "pk": 61,
+  "fields": {
+    "flight_number": "INT00045",
+    "airline": "Etihad Airways",
+    "departure_airport": "COK",
+    "arrival_airport": "SYD",
+    "departure_city": "Kochi",
+    "arrival_city": "Sydney",
+    "departure_time": "2026-12-26T15:15:00Z",
+    "arrival_time": "2026-12-26T23:30:00Z",
+    "price": "10665.00",
+    "total_seats": 225,
+    "available_seats": 180,
+    "status": "On Time",
+    "created_at": "2026-12-11T17:58:55.945Z"
+  }
+},
+{
+  "model": "flights.flight",
+  "pk": 62,
+  "fields": {
+    "flight_number": "INT00046",
+    "airline": "Singapore Airlines",
+    "departure_airport": "HYD",
+    "arrival_airport": "MEL",
+    "departure_city": "Hyderabad",
+    "arrival_city": "Melbourne",
+    "departure_time": "2026-12-27T16:22:00Z",
+    "arrival_time": "2026-12-28T01:48:00Z",
+    "price": "10802.00",
+    "total_seats": 226,
+    "available_seats": 180,
+    "status": "On Time",
+    "created_at": "2026-12-11T17:58:55.945Z"
+  }
+},
+{
+  "model": "flights.flight",
+  "pk": 63,
+  "fields": {
+    "flight_number": "INT00047",
+    "airline": "Lufthansa",
+    "departure_airport": "CCU",
+    "arrival_airport": "CMB",
+    "departure_city": "Kolkata",
+    "arrival_city": "Colombo",
+    "departure_time": "2026-12-28T17:29:00Z",
+    "arrival_time": "2026-12-29T04:06:00Z",
+    "price": "10939.00",
+    "total_seats": 227,
+    "available_seats": 180,
+    "status": "On Time",
+    "created_at": "2026-12-11T17:58:55.945Z"
+  }
+},
+{
+  "model": "flights.flight",
+  "pk": 64,
+  "fields": {
+    "flight_number": "INT00048",
+    "airline": "British Airways",
+    "departure_airport": "AMD",
+    "arrival_airport": "MLE",
+    "departure_city": "Ahmedabad",
+    "arrival_city": "Male",
+    "departure_time": "2026-12-29T06:36:00Z",
+    "arrival_time": "2026-12-29T18:24:00Z",
+    "price": "11076.00",
+    "total_seats": 228,
+    "available_seats": 180,
+    "status": "On Time",
+    "created_at": "2026-12-11T17:58:55.945Z"
+  }
+},
+{
+  "model": "flights.flight",
+  "pk": 65,
+  "fields": {
+    "flight_number": "INT00049",
+    "airline": "Air India",
+    "departure_airport": "GOX",
+    "arrival_airport": "KTM",
+    "departure_city": "Goa",
+    "arrival_city": "Kathmandu",
+    "departure_time": "2026-12-30T07:43:00Z",
+    "arrival_time": "2026-12-30T20:42:00Z",
+    "price": "11213.00",
+    "total_seats": 229,
+    "available_seats": 180,
+    "status": "On Time",
+    "created_at": "2026-12-11T17:58:55.945Z"
+  }
+},
+{
+  "model": "flights.flight",
+  "pk": 66,
+  "fields": {
+    "flight_number": "INT00050",
+    "airline": "IndiGo",
+    "departure_airport": "PNQ",
+    "arrival_airport": "DPS",
+    "departure_city": "Pune",
+    "arrival_city": "Bali",
+    "departure_time": "2026-12-31T08:50:00Z",
+    "arrival_time": "2026-12-31T12:00:00Z",
+    "price": "11350.00",
+    "total_seats": 230,
+    "available_seats": 180,
+    "status": "On Time",
+    "created_at": "2026-12-11T17:58:55.945Z"
+  }
+},
+{
+  "model": "flights.flight",
+  "pk": 67,
+  "fields": {
+    "flight_number": "INT00051",
+    "airline": "Emirates",
+    "departure_airport": "DEL",
+    "arrival_airport": "DXB",
+    "departure_city": "Delhi",
+    "arrival_city": "Dubai",
+    "departure_time": "2027-01-01T09:57:00Z",
+    "arrival_time": "2027-01-01T14:18:00Z",
+    "price": "11487.00",
+    "total_seats": 231,
+    "available_seats": 180,
+    "status": "On Time",
+    "created_at": "2026-12-11T17:58:55.945Z"
+  }
+},
+{
+  "model": "flights.flight",
+  "pk": 68,
+  "fields": {
+    "flight_number": "INT00052",
+    "airline": "Qatar Airways",
+    "departure_airport": "BOM",
+    "arrival_airport": "AUH",
+    "departure_city": "Mumbai",
+    "arrival_city": "Abu Dhabi",
+    "departure_time": "2027-01-02T10:04:00Z",
+    "arrival_time": "2027-01-02T15:36:00Z",
+    "price": "11624.00",
+    "total_seats": 232,
+    "available_seats": 180,
+    "status": "On Time",
+    "created_at": "2026-12-11T17:58:55.945Z"
+  }
+},
+{
+  "model": "flights.flight",
+  "pk": 69,
+  "fields": {
+    "flight_number": "INT00053",
+    "airline": "Etihad Airways",
+    "departure_airport": "BLR",
+    "arrival_airport": "DOH",
+    "departure_city": "Bengaluru",
+    "arrival_city": "Doha",
+    "departure_time": "2027-01-03T11:11:00Z",
+    "arrival_time": "2027-01-03T17:54:00Z",
+    "price": "11761.00",
+    "total_seats": 233,
+    "available_seats": 180,
+    "status": "On Time",
+    "created_at": "2026-12-11T17:58:55.945Z"
+  }
+},
+{
+  "model": "flights.flight",
+  "pk": 70,
+  "fields": {
+    "flight_number": "INT00054",
+    "airline": "Singapore Airlines",
+    "departure_airport": "MAA",
+    "arrival_airport": "MCT",
+    "departure_city": "Chennai",
+    "arrival_city": "Muscat",
+    "departure_time": "2027-01-04T12:18:00Z",
+    "arrival_time": "2027-01-04T20:12:00Z",
+    "price": "11898.00",
+    "total_seats": 234,
+    "available_seats": 180,
+    "status": "On Time",
+    "created_at": "2026-12-11T17:58:55.945Z"
+  }
+},
+{
+  "model": "flights.flight",
+  "pk": 71,
+  "fields": {
+    "flight_number": "INT00055",
+    "airline": "Lufthansa",
+    "departure_airport": "COK",
+    "arrival_airport": "RUH",
+    "departure_city": "Kochi",
+    "arrival_city": "Riyadh",
+    "departure_time": "2027-01-05T13:25:00Z",
+    "arrival_time": "2027-01-05T21:30:00Z",
+    "price": "12035.00",
+    "total_seats": 235,
+    "available_seats": 180,
+    "status": "On Time",
+    "created_at": "2026-12-11T17:58:55.945Z"
+  }
+},
+{
+  "model": "flights.flight",
+  "pk": 72,
+  "fields": {
+    "flight_number": "INT00056",
+    "airline": "British Airways",
+    "departure_airport": "HYD",
+    "arrival_airport": "SIN",
+    "departure_city": "Hyderabad",
+    "arrival_city": "Singapore",
+    "departure_time": "2027-01-06T14:32:00Z",
+    "arrival_time": "2027-01-06T23:48:00Z",
+    "price": "12172.00",
+    "total_seats": 236,
+    "available_seats": 180,
+    "status": "On Time",
+    "created_at": "2026-12-11T17:58:55.945Z"
+  }
+},
+{
+  "model": "flights.flight",
+  "pk": 73,
+  "fields": {
+    "flight_number": "INT00057",
+    "airline": "Air India",
+    "departure_airport": "CCU",
+    "arrival_airport": "BKK",
+    "departure_city": "Kolkata",
+    "arrival_city": "Bangkok",
+    "departure_time": "2027-01-07T15:39:00Z",
+    "arrival_time": "2027-01-08T02:06:00Z",
+    "price": "12309.00",
+    "total_seats": 237,
+    "available_seats": 180,
+    "status": "On Time",
+    "created_at": "2026-12-11T17:58:55.945Z"
+  }
+},
+{
+  "model": "flights.flight",
+  "pk": 74,
+  "fields": {
+    "flight_number": "INT00058",
+    "airline": "IndiGo",
+    "departure_airport": "AMD",
+    "arrival_airport": "KUL",
+    "departure_city": "Ahmedabad",
+    "arrival_city": "Kuala Lumpur",
+    "departure_time": "2027-01-08T16:46:00Z",
+    "arrival_time": "2027-01-09T04:24:00Z",
+    "price": "12446.00",
+    "total_seats": 238,
+    "available_seats": 180,
+    "status": "On Time",
+    "created_at": "2026-12-11T17:58:55.945Z"
+  }
+},
+{
+  "model": "flights.flight",
+  "pk": 75,
+  "fields": {
+    "flight_number": "INT00059",
+    "airline": "Emirates",
+    "departure_airport": "GOX",
+    "arrival_airport": "HKG",
+    "departure_city": "Goa",
+    "arrival_city": "Hong Kong",
+    "departure_time": "2027-01-09T17:53:00Z",
+    "arrival_time": "2027-01-10T06:42:00Z",
+    "price": "12583.00",
+    "total_seats": 239,
+    "available_seats": 180,
+    "status": "On Time",
+    "created_at": "2026-12-11T17:58:55.945Z"
+  }
+},
+{
+  "model": "flights.flight",
+  "pk": 76,
+  "fields": {
+    "flight_number": "INT00060",
+    "airline": "Qatar Airways",
+    "departure_airport": "PNQ",
+    "arrival_airport": "NRT",
+    "departure_city": "Pune",
+    "arrival_city": "Tokyo",
+    "departure_time": "2027-01-10T06:00:00Z",
+    "arrival_time": "2027-01-10T09:00:00Z",
+    "price": "12720.00",
+    "total_seats": 240,
+    "available_seats": 180,
+    "status": "On Time",
+    "created_at": "2026-12-11T17:58:55.945Z"
+  }
+},
+{
+  "model": "flights.flight",
+  "pk": 77,
+  "fields": {
+    "flight_number": "INT00061",
+    "airline": "Etihad Airways",
+    "departure_airport": "DEL",
+    "arrival_airport": "ICN",
+    "departure_city": "Delhi",
+    "arrival_city": "Seoul",
+    "departure_time": "2026-12-12T07:07:00Z",
+    "arrival_time": "2026-12-12T11:18:00Z",
+    "price": "12857.00",
+    "total_seats": 241,
+    "available_seats": 180,
+    "status": "On Time",
+    "created_at": "2026-12-11T17:58:55.945Z"
+  }
+},
+{
+  "model": "flights.flight",
+  "pk": 78,
+  "fields": {
+    "flight_number": "INT00062",
+    "airline": "Singapore Airlines",
+    "departure_airport": "BOM",
+    "arrival_airport": "LHR",
+    "departure_city": "Mumbai",
+    "arrival_city": "London",
+    "departure_time": "2026-12-13T08:14:00Z",
+    "arrival_time": "2026-12-13T13:36:00Z",
+    "price": "12994.00",
+    "total_seats": 242,
+    "available_seats": 180,
+    "status": "On Time",
+    "created_at": "2026-12-11T17:58:55.945Z"
+  }
+},
+{
+  "model": "flights.flight",
+  "pk": 79,
+  "fields": {
+    "flight_number": "INT00063",
+    "airline": "Lufthansa",
+    "departure_airport": "BLR",
+    "arrival_airport": "CDG",
+    "departure_city": "Bengaluru",
+    "arrival_city": "Paris",
+    "departure_time": "2026-12-14T09:21:00Z",
+    "arrival_time": "2026-12-14T15:54:00Z",
+    "price": "13131.00",
+    "total_seats": 243,
+    "available_seats": 180,
+    "status": "On Time",
+    "created_at": "2026-12-11T17:58:55.945Z"
+  }
+},
+{
+  "model": "flights.flight",
+  "pk": 80,
+  "fields": {
+    "flight_number": "INT00064",
+    "airline": "British Airways",
+    "departure_airport": "MAA",
+    "arrival_airport": "FRA",
+    "departure_city": "Chennai",
+    "arrival_city": "Frankfurt",
+    "departure_time": "2026-12-15T10:28:00Z",
+    "arrival_time": "2026-12-15T18:12:00Z",
+    "price": "13268.00",
+    "total_seats": 244,
+    "available_seats": 180,
+    "status": "On Time",
+    "created_at": "2026-12-11T17:58:55.945Z"
+  }
+},
+{
+  "model": "flights.flight",
+  "pk": 81,
+  "fields": {
+    "flight_number": "INT00065",
+    "airline": "Air India",
+    "departure_airport": "COK",
+    "arrival_airport": "AMS",
+    "departure_city": "Kochi",
+    "arrival_city": "Amsterdam",
+    "departure_time": "2026-12-16T11:35:00Z",
+    "arrival_time": "2026-12-16T20:30:00Z",
+    "price": "13405.00",
+    "total_seats": 245,
+    "available_seats": 180,
+    "status": "On Time",
+    "created_at": "2026-12-11T17:58:55.945Z"
+  }
+},
+{
+  "model": "flights.flight",
+  "pk": 82,
+  "fields": {
+    "flight_number": "INT00066",
+    "airline": "IndiGo",
+    "departure_airport": "HYD",
+    "arrival_airport": "ZRH",
+    "departure_city": "Hyderabad",
+    "arrival_city": "Zurich",
+    "departure_time": "2026-12-17T12:42:00Z",
+    "arrival_time": "2026-12-17T21:48:00Z",
+    "price": "13542.00",
+    "total_seats": 246,
+    "available_seats": 180,
+    "status": "On Time",
+    "created_at": "2026-12-11T17:58:55.945Z"
+  }
+},
+{
+  "model": "flights.flight",
+  "pk": 83,
+  "fields": {
+    "flight_number": "INT00067",
+    "airline": "Emirates",
+    "departure_airport": "CCU",
+    "arrival_airport": "JFK",
+    "departure_city": "Kolkata",
+    "arrival_city": "New York",
+    "departure_time": "2026-12-18T13:49:00Z",
+    "arrival_time": "2026-12-19T00:06:00Z",
+    "price": "13679.00",
+    "total_seats": 247,
+    "available_seats": 180,
+    "status": "On Time",
+    "created_at": "2026-12-11T17:58:55.945Z"
+  }
+},
+{
+  "model": "flights.flight",
+  "pk": 84,
+  "fields": {
+    "flight_number": "INT00068",
+    "airline": "Qatar Airways",
+    "departure_airport": "AMD",
+    "arrival_airport": "SFO",
+    "departure_city": "Ahmedabad",
+    "arrival_city": "San Francisco",
+    "departure_time": "2026-12-19T14:56:00Z",
+    "arrival_time": "2026-12-20T02:24:00Z",
+    "price": "13816.00",
+    "total_seats": 248,
+    "available_seats": 180,
+    "status": "On Time",
+    "created_at": "2026-12-11T17:58:55.945Z"
+  }
+},
+{
+  "model": "flights.flight",
+  "pk": 85,
+  "fields": {
+    "flight_number": "INT00069",
+    "airline": "Etihad Airways",
+    "departure_airport": "GOX",
+    "arrival_airport": "YYZ",
+    "departure_city": "Goa",
+    "arrival_city": "Toronto",
+    "departure_time": "2026-12-20T15:03:00Z",
+    "arrival_time": "2026-12-21T03:42:00Z",
+    "price": "13953.00",
+    "total_seats": 249,
+    "available_seats": 180,
+    "status": "On Time",
+    "created_at": "2026-12-11T17:58:55.945Z"
+  }
+},
+{
+  "model": "flights.flight",
+  "pk": 86,
+  "fields": {
+    "flight_number": "INT00070",
+    "airline": "Singapore Airlines",
+    "departure_airport": "PNQ",
+    "arrival_airport": "SYD",
+    "departure_city": "Pune",
+    "arrival_city": "Sydney",
+    "departure_time": "2026-12-21T16:10:00Z",
+    "arrival_time": "2026-12-21T20:00:00Z",
+    "price": "14090.00",
+    "total_seats": 250,
+    "available_seats": 180,
+    "status": "On Time",
+    "created_at": "2026-12-11T17:58:55.945Z"
+  }
+},
+{
+  "model": "flights.flight",
+  "pk": 87,
+  "fields": {
+    "flight_number": "INT00071",
+    "airline": "Lufthansa",
+    "departure_airport": "DEL",
+    "arrival_airport": "MEL",
+    "departure_city": "Delhi",
+    "arrival_city": "Melbourne",
+    "departure_time": "2026-12-22T17:17:00Z",
+    "arrival_time": "2026-12-22T21:18:00Z",
+    "price": "14227.00",
+    "total_seats": 251,
+    "available_seats": 180,
+    "status": "On Time",
+    "created_at": "2026-12-11T17:58:55.945Z"
+  }
+},
+{
+  "model": "flights.flight",
+  "pk": 88,
+  "fields": {
+    "flight_number": "INT00072",
+    "airline": "British Airways",
+    "departure_airport": "BOM",
+    "arrival_airport": "CMB",
+    "departure_city": "Mumbai",
+    "arrival_city": "Colombo",
+    "departure_time": "2026-12-23T06:24:00Z",
+    "arrival_time": "2026-12-23T11:36:00Z",
+    "price": "14364.00",
+    "total_seats": 252,
+    "available_seats": 180,
+    "status": "On Time",
+    "created_at": "2026-12-11T17:58:55.945Z"
+  }
+},
+{
+  "model": "flights.flight",
+  "pk": 89,
+  "fields": {
+    "flight_number": "INT00073",
+    "airline": "Air India",
+    "departure_airport": "BLR",
+    "arrival_airport": "MLE",
+    "departure_city": "Bengaluru",
+    "arrival_city": "Male",
+    "departure_time": "2026-12-24T07:31:00Z",
+    "arrival_time": "2026-12-24T13:54:00Z",
+    "price": "14501.00",
+    "total_seats": 253,
+    "available_seats": 180,
+    "status": "On Time",
+    "created_at": "2026-12-11T17:58:55.945Z"
+  }
+},
+{
+  "model": "flights.flight",
+  "pk": 90,
+  "fields": {
+    "flight_number": "INT00074",
+    "airline": "IndiGo",
+    "departure_airport": "MAA",
+    "arrival_airport": "KTM",
+    "departure_city": "Chennai",
+    "arrival_city": "Kathmandu",
+    "departure_time": "2026-12-25T08:38:00Z",
+    "arrival_time": "2026-12-25T16:12:00Z",
+    "price": "14638.00",
+    "total_seats": 254,
+    "available_seats": 180,
+    "status": "On Time",
+    "created_at": "2026-12-11T17:58:55.945Z"
+  }
+},
+{
+  "model": "flights.flight",
+  "pk": 91,
+  "fields": {
+    "flight_number": "INT00075",
+    "airline": "Emirates",
+    "departure_airport": "COK",
+    "arrival_airport": "DPS",
+    "departure_city": "Kochi",
+    "arrival_city": "Bali",
+    "departure_time": "2026-12-26T09:45:00Z",
+    "arrival_time": "2026-12-26T18:30:00Z",
+    "price": "14775.00",
+    "total_seats": 255,
+    "available_seats": 180,
+    "status": "On Time",
+    "created_at": "2026-12-11T17:58:55.945Z"
+  }
+},
+{
+  "model": "flights.flight",
+  "pk": 92,
+  "fields": {
+    "flight_number": "INT00076",
+    "airline": "Qatar Airways",
+    "departure_airport": "HYD",
+    "arrival_airport": "DXB",
+    "departure_city": "Hyderabad",
+    "arrival_city": "Dubai",
+    "departure_time": "2026-12-27T10:52:00Z",
+    "arrival_time": "2026-12-27T20:48:00Z",
+    "price": "14912.00",
+    "total_seats": 256,
+    "available_seats": 180,
+    "status": "On Time",
+    "created_at": "2026-12-11T17:58:55.945Z"
+  }
+},
+{
+  "model": "flights.flight",
+  "pk": 93,
+  "fields": {
+    "flight_number": "INT00077",
+    "airline": "Etihad Airways",
+    "departure_airport": "CCU",
+    "arrival_airport": "AUH",
+    "departure_city": "Kolkata",
+    "arrival_city": "Abu Dhabi",
+    "departure_time": "2026-12-28T11:59:00Z",
+    "arrival_time": "2026-12-28T22:06:00Z",
+    "price": "15049.00",
+    "total_seats": 257,
+    "available_seats": 180,
+    "status": "On Time",
+    "created_at": "2026-12-11T17:58:55.960Z"
+  }
+},
+{
+  "model": "flights.flight",
+  "pk": 94,
+  "fields": {
+    "flight_number": "INT00078",
+    "airline": "Singapore Airlines",
+    "departure_airport": "AMD",
+    "arrival_airport": "DOH",
+    "departure_city": "Ahmedabad",
+    "arrival_city": "Doha",
+    "departure_time": "2026-12-29T12:06:00Z",
+    "arrival_time": "2026-12-29T23:24:00Z",
+    "price": "15186.00",
+    "total_seats": 258,
+    "available_seats": 180,
+    "status": "On Time",
+    "created_at": "2026-12-11T17:58:55.960Z"
+  }
+},
+{
+  "model": "flights.flight",
+  "pk": 95,
+  "fields": {
+    "flight_number": "INT00079",
+    "airline": "Lufthansa",
+    "departure_airport": "GOX",
+    "arrival_airport": "MCT",
+    "departure_city": "Goa",
+    "arrival_city": "Muscat",
+    "departure_time": "2026-12-30T13:13:00Z",
+    "arrival_time": "2026-12-31T01:42:00Z",
+    "price": "15323.00",
+    "total_seats": 259,
+    "available_seats": 180,
+    "status": "On Time",
+    "created_at": "2026-12-11T17:58:55.960Z"
+  }
+},
+{
+  "model": "flights.flight",
+  "pk": 96,
+  "fields": {
+    "flight_number": "INT00080",
+    "airline": "British Airways",
+    "departure_airport": "PNQ",
+    "arrival_airport": "RUH",
+    "departure_city": "Pune",
+    "arrival_city": "Riyadh",
+    "departure_time": "2026-12-31T14:20:00Z",
+    "arrival_time": "2026-12-31T18:00:00Z",
+    "price": "15460.00",
+    "total_seats": 260,
+    "available_seats": 260,
+    "status": "On Time",
+    "created_at": "2026-12-11T17:58:55.960Z"
+  }
+},
+{
+  "model": "flights.flight",
+  "pk": 97,
+  "fields": {
+    "flight_number": "INT00081",
+    "airline": "Air India",
+    "departure_airport": "DEL",
+    "arrival_airport": "SIN",
+    "departure_city": "Delhi",
+    "arrival_city": "Singapore",
+    "departure_time": "2027-01-01T15:27:00Z",
+    "arrival_time": "2027-01-01T20:18:00Z",
+    "price": "15597.00",
+    "total_seats": 261,
+    "available_seats": 260,
+    "status": "On Time",
+    "created_at": "2026-12-11T17:58:55.960Z"
+  }
+},
+{
+  "model": "flights.flight",
+  "pk": 98,
+  "fields": {
+    "flight_number": "INT00082",
+    "airline": "IndiGo",
+    "departure_airport": "BOM",
+    "arrival_airport": "BKK",
+    "departure_city": "Mumbai",
+    "arrival_city": "Bangkok",
+    "departure_time": "2027-01-02T16:34:00Z",
+    "arrival_time": "2027-01-02T21:36:00Z",
+    "price": "15734.00",
+    "total_seats": 262,
+    "available_seats": 260,
+    "status": "On Time",
+    "created_at": "2026-12-11T17:58:55.960Z"
+  }
+},
+{
+  "model": "flights.flight",
+  "pk": 99,
+  "fields": {
+    "flight_number": "INT00083",
+    "airline": "Emirates",
+    "departure_airport": "BLR",
+    "arrival_airport": "KUL",
+    "departure_city": "Bengaluru",
+    "arrival_city": "Kuala Lumpur",
+    "departure_time": "2027-01-03T17:41:00Z",
+    "arrival_time": "2027-01-03T23:54:00Z",
+    "price": "15871.00",
+    "total_seats": 263,
+    "available_seats": 260,
+    "status": "On Time",
+    "created_at": "2026-12-11T17:58:55.960Z"
+  }
+},
+{
+  "model": "flights.flight",
+  "pk": 100,
+  "fields": {
+    "flight_number": "INT00084",
+    "airline": "Qatar Airways",
+    "departure_airport": "MAA",
+    "arrival_airport": "HKG",
+    "departure_city": "Chennai",
+    "arrival_city": "Hong Kong",
+    "departure_time": "2027-01-04T06:48:00Z",
+    "arrival_time": "2027-01-04T14:12:00Z",
+    "price": "16008.00",
+    "total_seats": 264,
+    "available_seats": 260,
+    "status": "On Time",
+    "created_at": "2026-12-11T17:58:55.960Z"
+  }
+},
+{
+  "model": "flights.flight",
+  "pk": 101,
+  "fields": {
+    "flight_number": "INT00085",
+    "airline": "Etihad Airways",
+    "departure_airport": "COK",
+    "arrival_airport": "NRT",
+    "departure_city": "Kochi",
+    "arrival_city": "Tokyo",
+    "departure_time": "2027-01-05T07:55:00Z",
+    "arrival_time": "2027-01-05T16:30:00Z",
+    "price": "16145.00",
+    "total_seats": 265,
+    "available_seats": 260,
+    "status": "On Time",
+    "created_at": "2026-12-11T17:58:55.960Z"
+  }
+},
+{
+  "model": "flights.flight",
+  "pk": 102,
+  "fields": {
+    "flight_number": "INT00086",
+    "airline": "Singapore Airlines",
+    "departure_airport": "HYD",
+    "arrival_airport": "ICN",
+    "departure_city": "Hyderabad",
+    "arrival_city": "Seoul",
+    "departure_time": "2027-01-06T08:02:00Z",
+    "arrival_time": "2027-01-06T17:48:00Z",
+    "price": "16282.00",
+    "total_seats": 266,
+    "available_seats": 260,
+    "status": "On Time",
+    "created_at": "2026-12-11T17:58:55.960Z"
+  }
+},
+{
+  "model": "flights.flight",
+  "pk": 103,
+  "fields": {
+    "flight_number": "INT00087",
+    "airline": "Lufthansa",
+    "departure_airport": "CCU",
+    "arrival_airport": "LHR",
+    "departure_city": "Kolkata",
+    "arrival_city": "London",
+    "departure_time": "2027-01-07T09:09:00Z",
+    "arrival_time": "2027-01-07T20:06:00Z",
+    "price": "16419.00",
+    "total_seats": 267,
+    "available_seats": 260,
+    "status": "On Time",
+    "created_at": "2026-12-11T17:58:55.962Z"
+  }
+},
+{
+  "model": "flights.flight",
+  "pk": 104,
+  "fields": {
+    "flight_number": "INT00088",
+    "airline": "British Airways",
+    "departure_airport": "AMD",
+    "arrival_airport": "CDG",
+    "departure_city": "Ahmedabad",
+    "arrival_city": "Paris",
+    "departure_time": "2027-01-08T10:16:00Z",
+    "arrival_time": "2027-01-08T21:24:00Z",
+    "price": "16556.00",
+    "total_seats": 268,
+    "available_seats": 260,
+    "status": "On Time",
+    "created_at": "2026-12-11T17:58:55.962Z"
+  }
+},
+{
+  "model": "flights.flight",
+  "pk": 105,
+  "fields": {
+    "flight_number": "INT00089",
+    "airline": "Air India",
+    "departure_airport": "GOX",
+    "arrival_airport": "FRA",
+    "departure_city": "Goa",
+    "arrival_city": "Frankfurt",
+    "departure_time": "2027-01-09T11:23:00Z",
+    "arrival_time": "2027-01-09T23:42:00Z",
+    "price": "16693.00",
+    "total_seats": 269,
+    "available_seats": 260,
+    "status": "On Time",
+    "created_at": "2026-12-11T17:58:55.962Z"
+  }
+},
+{
+  "model": "flights.flight",
+  "pk": 106,
+  "fields": {
+    "flight_number": "INT00090",
+    "airline": "IndiGo",
+    "departure_airport": "PNQ",
+    "arrival_airport": "AMS",
+    "departure_city": "Pune",
+    "arrival_city": "Amsterdam",
+    "departure_time": "2027-01-10T12:30:00Z",
+    "arrival_time": "2027-01-10T16:00:00Z",
+    "price": "16830.00",
+    "total_seats": 270,
+    "available_seats": 260,
+    "status": "On Time",
+    "created_at": "2026-12-11T17:58:55.962Z"
+  }
+},
+{
+  "model": "flights.flight",
+  "pk": 107,
+  "fields": {
+    "flight_number": "INT00091",
+    "airline": "Emirates",
+    "departure_airport": "DEL",
+    "arrival_airport": "ZRH",
+    "departure_city": "Delhi",
+    "arrival_city": "Zurich",
+    "departure_time": "2026-12-12T13:37:00Z",
+    "arrival_time": "2026-12-12T18:18:00Z",
+    "price": "16967.00",
+    "total_seats": 271,
+    "available_seats": 260,
+    "status": "On Time",
+    "created_at": "2026-12-11T17:58:55.962Z"
+  }
+},
+{
+  "model": "flights.flight",
+  "pk": 108,
+  "fields": {
+    "flight_number": "INT00092",
+    "airline": "Qatar Airways",
+    "departure_airport": "BOM",
+    "arrival_airport": "JFK",
+    "departure_city": "Mumbai",
+    "arrival_city": "New York",
+    "departure_time": "2026-12-13T14:44:00Z",
+    "arrival_time": "2026-12-13T20:36:00Z",
+    "price": "17104.00",
+    "total_seats": 272,
+    "available_seats": 260,
+    "status": "On Time",
+    "created_at": "2026-12-11T17:58:55.962Z"
+  }
+},
+{
+  "model": "flights.flight",
+  "pk": 109,
+  "fields": {
+    "flight_number": "INT00093",
+    "airline": "Etihad Airways",
+    "departure_airport": "BLR",
+    "arrival_airport": "SFO",
+    "departure_city": "Bengaluru",
+    "arrival_city": "San Francisco",
+    "departure_time": "2026-12-14T15:51:00Z",
+    "arrival_time": "2026-12-14T21:54:00Z",
+    "price": "17241.00",
+    "total_seats": 273,
+    "available_seats": 260,
+    "status": "On Time",
+    "created_at": "2026-12-11T17:58:55.962Z"
+  }
+},
+{
+  "model": "flights.flight",
+  "pk": 110,
+  "fields": {
+    "flight_number": "INT00094",
+    "airline": "Singapore Airlines",
+    "departure_airport": "MAA",
+    "arrival_airport": "YYZ",
+    "departure_city": "Chennai",
+    "arrival_city": "Toronto",
+    "departure_time": "2026-12-15T16:58:00Z",
+    "arrival_time": "2026-12-16T00:12:00Z",
+    "price": "17378.00",
+    "total_seats": 274,
+    "available_seats": 260,
+    "status": "On Time",
+    "created_at": "2026-12-11T17:58:55.962Z"
+  }
+},
+{
+  "model": "flights.flight",
+  "pk": 111,
+  "fields": {
+    "flight_number": "INT00095",
+    "airline": "Lufthansa",
+    "departure_airport": "COK",
+    "arrival_airport": "SYD",
+    "departure_city": "Kochi",
+    "arrival_city": "Sydney",
+    "departure_time": "2026-12-16T17:05:00Z",
+    "arrival_time": "2026-12-17T01:30:00Z",
+    "price": "17515.00",
+    "total_seats": 275,
+    "available_seats": 260,
+    "status": "On Time",
+    "created_at": "2026-12-11T17:58:55.962Z"
+  }
+},
+{
+  "model": "flights.flight",
+  "pk": 112,
+  "fields": {
+    "flight_number": "INT00096",
+    "airline": "British Airways",
+    "departure_airport": "HYD",
+    "arrival_airport": "MEL",
+    "departure_city": "Hyderabad",
+    "arrival_city": "Melbourne",
+    "departure_time": "2026-12-17T06:12:00Z",
+    "arrival_time": "2026-12-17T15:48:00Z",
+    "price": "17652.00",
+    "total_seats": 276,
+    "available_seats": 260,
+    "status": "On Time",
+    "created_at": "2026-12-11T17:58:55.962Z"
+  }
+},
+{
+  "model": "flights.flight",
+  "pk": 113,
+  "fields": {
+    "flight_number": "INT00097",
+    "airline": "Air India",
+    "departure_airport": "CCU",
+    "arrival_airport": "CMB",
+    "departure_city": "Kolkata",
+    "arrival_city": "Colombo",
+    "departure_time": "2026-12-18T07:19:00Z",
+    "arrival_time": "2026-12-18T18:06:00Z",
+    "price": "17789.00",
+    "total_seats": 277,
+    "available_seats": 260,
+    "status": "On Time",
+    "created_at": "2026-12-11T17:58:55.962Z"
+  }
+},
+{
+  "model": "flights.flight",
+  "pk": 114,
+  "fields": {
+    "flight_number": "INT00098",
+    "airline": "IndiGo",
+    "departure_airport": "AMD",
+    "arrival_airport": "MLE",
+    "departure_city": "Ahmedabad",
+    "arrival_city": "Male",
+    "departure_time": "2026-12-19T08:26:00Z",
+    "arrival_time": "2026-12-19T20:24:00Z",
+    "price": "17926.00",
+    "total_seats": 278,
+    "available_seats": 260,
+    "status": "On Time",
+    "created_at": "2026-12-11T17:58:55.962Z"
+  }
+},
+{
+  "model": "flights.flight",
+  "pk": 115,
+  "fields": {
+    "flight_number": "INT00099",
+    "airline": "Emirates",
+    "departure_airport": "GOX",
+    "arrival_airport": "KTM",
+    "departure_city": "Goa",
+    "arrival_city": "Kathmandu",
+    "departure_time": "2026-12-20T09:33:00Z",
+    "arrival_time": "2026-12-20T21:42:00Z",
+    "price": "18063.00",
+    "total_seats": 279,
+    "available_seats": 260,
+    "status": "On Time",
+    "created_at": "2026-12-11T17:58:55.962Z"
+  }
+},
+{
+  "model": "flights.flight",
+  "pk": 116,
+  "fields": {
+    "flight_number": "INT00100",
+    "airline": "Qatar Airways",
+    "departure_airport": "PNQ",
+    "arrival_airport": "DPS",
+    "departure_city": "Pune",
+    "arrival_city": "Bali",
+    "departure_time": "2026-12-21T10:40:00Z",
+    "arrival_time": "2026-12-21T14:00:00Z",
+    "price": "18200.00",
+    "total_seats": 280,
+    "available_seats": 260,
+    "status": "On Time",
+    "created_at": "2026-12-11T17:58:55.962Z"
+  }
+},
+{
+  "model": "flights.flight",
+  "pk": 117,
+  "fields": {
+    "flight_number": "INT00101",
+    "airline": "Etihad Airways",
+    "departure_airport": "DEL",
+    "arrival_airport": "DXB",
+    "departure_city": "Delhi",
+    "arrival_city": "Dubai",
+    "departure_time": "2026-12-22T11:47:00Z",
+    "arrival_time": "2026-12-22T16:18:00Z",
+    "price": "18337.00",
+    "total_seats": 281,
+    "available_seats": 260,
+    "status": "On Time",
+    "created_at": "2026-12-11T17:58:55.962Z"
+  }
+},
+{
+  "model": "flights.flight",
+  "pk": 118,
+  "fields": {
+    "flight_number": "INT00102",
+    "airline": "Singapore Airlines",
+    "departure_airport": "BOM",
+    "arrival_airport": "AUH",
+    "departure_city": "Mumbai",
+    "arrival_city": "Abu Dhabi",
+    "departure_time": "2026-12-23T12:54:00Z",
+    "arrival_time": "2026-12-23T18:36:00Z",
+    "price": "18474.00",
+    "total_seats": 282,
+    "available_seats": 260,
+    "status": "On Time",
+    "created_at": "2026-12-11T17:58:55.962Z"
+  }
+},
+{
+  "model": "flights.flight",
+  "pk": 119,
+  "fields": {
+    "flight_number": "INT00103",
+    "airline": "Lufthansa",
+    "departure_airport": "BLR",
+    "arrival_airport": "DOH",
+    "departure_city": "Bengaluru",
+    "arrival_city": "Doha",
+    "departure_time": "2026-12-24T13:01:00Z",
+    "arrival_time": "2026-12-24T19:54:00Z",
+    "price": "18611.00",
+    "total_seats": 283,
+    "available_seats": 260,
+    "status": "On Time",
+    "created_at": "2026-12-11T17:58:55.962Z"
+  }
+},
+{
+  "model": "flights.flight",
+  "pk": 120,
+  "fields": {
+    "flight_number": "INT00104",
+    "airline": "British Airways",
+    "departure_airport": "MAA",
+    "arrival_airport": "MCT",
+    "departure_city": "Chennai",
+    "arrival_city": "Muscat",
+    "departure_time": "2026-12-25T14:08:00Z",
+    "arrival_time": "2026-12-25T21:12:00Z",
+    "price": "18748.00",
+    "total_seats": 284,
+    "available_seats": 260,
+    "status": "On Time",
+    "created_at": "2026-12-11T17:58:55.962Z"
+  }
+},
+{
+  "model": "flights.flight",
+  "pk": 121,
+  "fields": {
+    "flight_number": "INT00105",
+    "airline": "Air India",
+    "departure_airport": "COK",
+    "arrival_airport": "RUH",
+    "departure_city": "Kochi",
+    "arrival_city": "Riyadh",
+    "departure_time": "2026-12-26T15:15:00Z",
+    "arrival_time": "2026-12-26T23:30:00Z",
+    "price": "18885.00",
+    "total_seats": 285,
+    "available_seats": 260,
+    "status": "On Time",
+    "created_at": "2026-12-11T17:58:55.962Z"
+  }
+},
+{
+  "model": "flights.flight",
+  "pk": 122,
+  "fields": {
+    "flight_number": "INT00106",
+    "airline": "IndiGo",
+    "departure_airport": "HYD",
+    "arrival_airport": "SIN",
+    "departure_city": "Hyderabad",
+    "arrival_city": "Singapore",
+    "departure_time": "2026-12-27T16:22:00Z",
+    "arrival_time": "2026-12-28T01:48:00Z",
+    "price": "19022.00",
+    "total_seats": 286,
+    "available_seats": 260,
+    "status": "On Time",
+    "created_at": "2026-12-11T17:58:55.962Z"
+  }
+},
+{
+  "model": "flights.flight",
+  "pk": 123,
+  "fields": {
+    "flight_number": "INT00107",
+    "airline": "Emirates",
+    "departure_airport": "CCU",
+    "arrival_airport": "BKK",
+    "departure_city": "Kolkata",
+    "arrival_city": "Bangkok",
+    "departure_time": "2026-12-28T17:29:00Z",
+    "arrival_time": "2026-12-29T04:06:00Z",
+    "price": "19159.00",
+    "total_seats": 287,
+    "available_seats": 260,
+    "status": "On Time",
+    "created_at": "2026-12-11T17:58:55.962Z"
+  }
+},
+{
+  "model": "flights.flight",
+  "pk": 124,
+  "fields": {
+    "flight_number": "INT00108",
+    "airline": "Qatar Airways",
+    "departure_airport": "AMD",
+    "arrival_airport": "KUL",
+    "departure_city": "Ahmedabad",
+    "arrival_city": "Kuala Lumpur",
+    "departure_time": "2026-12-29T06:36:00Z",
+    "arrival_time": "2026-12-29T18:24:00Z",
+    "price": "19296.00",
+    "total_seats": 288,
+    "available_seats": 260,
+    "status": "On Time",
+    "created_at": "2026-12-11T17:58:55.962Z"
+  }
+},
+{
+  "model": "flights.flight",
+  "pk": 125,
+  "fields": {
+    "flight_number": "INT00109",
+    "airline": "Etihad Airways",
+    "departure_airport": "GOX",
+    "arrival_airport": "HKG",
+    "departure_city": "Goa",
+    "arrival_city": "Hong Kong",
+    "departure_time": "2026-12-30T07:43:00Z",
+    "arrival_time": "2026-12-30T20:42:00Z",
+    "price": "19433.00",
+    "total_seats": 289,
+    "available_seats": 260,
+    "status": "On Time",
+    "created_at": "2026-12-11T17:58:55.962Z"
+  }
+},
+{
+  "model": "flights.flight",
+  "pk": 126,
+  "fields": {
+    "flight_number": "INT00110",
+    "airline": "Singapore Airlines",
+    "departure_airport": "PNQ",
+    "arrival_airport": "NRT",
+    "departure_city": "Pune",
+    "arrival_city": "Tokyo",
+    "departure_time": "2026-12-31T08:50:00Z",
+    "arrival_time": "2026-12-31T12:00:00Z",
+    "price": "19570.00",
+    "total_seats": 290,
+    "available_seats": 260,
+    "status": "On Time",
+    "created_at": "2026-12-11T17:58:55.962Z"
+  }
+},
+{
+  "model": "flights.flight",
+  "pk": 127,
+  "fields": {
+    "flight_number": "INT00111",
+    "airline": "Lufthansa",
+    "departure_airport": "DEL",
+    "arrival_airport": "ICN",
+    "departure_city": "Delhi",
+    "arrival_city": "Seoul",
+    "departure_time": "2027-01-01T09:57:00Z",
+    "arrival_time": "2027-01-01T14:18:00Z",
+    "price": "19707.00",
+    "total_seats": 291,
+    "available_seats": 260,
+    "status": "On Time",
+    "created_at": "2026-12-11T17:58:55.962Z"
+  }
+},
+{
+  "model": "flights.flight",
+  "pk": 128,
+  "fields": {
+    "flight_number": "INT00112",
+    "airline": "British Airways",
+    "departure_airport": "BOM",
+    "arrival_airport": "LHR",
+    "departure_city": "Mumbai",
+    "arrival_city": "London",
+    "departure_time": "2027-01-02T10:04:00Z",
+    "arrival_time": "2027-01-02T15:36:00Z",
+    "price": "19844.00",
+    "total_seats": 292,
+    "available_seats": 260,
+    "status": "On Time",
+    "created_at": "2026-12-11T17:58:55.962Z"
+  }
+},
+{
+  "model": "flights.flight",
+  "pk": 129,
+  "fields": {
+    "flight_number": "INT00113",
+    "airline": "Air India",
+    "departure_airport": "BLR",
+    "arrival_airport": "CDG",
+    "departure_city": "Bengaluru",
+    "arrival_city": "Paris",
+    "departure_time": "2027-01-03T11:11:00Z",
+    "arrival_time": "2027-01-03T17:54:00Z",
+    "price": "19981.00",
+    "total_seats": 293,
+    "available_seats": 260,
+    "status": "On Time",
+    "created_at": "2026-12-11T17:58:55.962Z"
+  }
+},
+{
+  "model": "flights.flight",
+  "pk": 130,
+  "fields": {
+    "flight_number": "INT00114",
+    "airline": "IndiGo",
+    "departure_airport": "MAA",
+    "arrival_airport": "FRA",
+    "departure_city": "Chennai",
+    "arrival_city": "Frankfurt",
+    "departure_time": "2027-01-04T12:18:00Z",
+    "arrival_time": "2027-01-04T20:12:00Z",
+    "price": "20118.00",
+    "total_seats": 294,
+    "available_seats": 260,
+    "status": "On Time",
+    "created_at": "2026-12-11T17:58:55.962Z"
+  }
+},
+{
+  "model": "flights.flight",
+  "pk": 131,
+  "fields": {
+    "flight_number": "INT00115",
+    "airline": "Emirates",
+    "departure_airport": "COK",
+    "arrival_airport": "AMS",
+    "departure_city": "Kochi",
+    "arrival_city": "Amsterdam",
+    "departure_time": "2027-01-05T13:25:00Z",
+    "arrival_time": "2027-01-05T21:30:00Z",
+    "price": "20255.00",
+    "total_seats": 295,
+    "available_seats": 260,
+    "status": "On Time",
+    "created_at": "2026-12-11T17:58:55.962Z"
+  }
+},
+{
+  "model": "flights.flight",
+  "pk": 132,
+  "fields": {
+    "flight_number": "INT00116",
+    "airline": "Qatar Airways",
+    "departure_airport": "HYD",
+    "arrival_airport": "ZRH",
+    "departure_city": "Hyderabad",
+    "arrival_city": "Zurich",
+    "departure_time": "2027-01-06T14:32:00Z",
+    "arrival_time": "2027-01-06T23:48:00Z",
+    "price": "20392.00",
+    "total_seats": 296,
+    "available_seats": 260,
+    "status": "On Time",
+    "created_at": "2026-12-11T17:58:55.962Z"
+  }
+},
+{
+  "model": "flights.flight",
+  "pk": 133,
+  "fields": {
+    "flight_number": "INT00117",
+    "airline": "Etihad Airways",
+    "departure_airport": "CCU",
+    "arrival_airport": "JFK",
+    "departure_city": "Kolkata",
+    "arrival_city": "New York",
+    "departure_time": "2027-01-07T15:39:00Z",
+    "arrival_time": "2027-01-08T02:06:00Z",
+    "price": "20529.00",
+    "total_seats": 297,
+    "available_seats": 260,
+    "status": "On Time",
+    "created_at": "2026-12-11T17:58:55.962Z"
+  }
+},
+{
+  "model": "flights.flight",
+  "pk": 134,
+  "fields": {
+    "flight_number": "INT00118",
+    "airline": "Singapore Airlines",
+    "departure_airport": "AMD",
+    "arrival_airport": "SFO",
+    "departure_city": "Ahmedabad",
+    "arrival_city": "San Francisco",
+    "departure_time": "2027-01-08T16:46:00Z",
+    "arrival_time": "2027-01-09T04:24:00Z",
+    "price": "20666.00",
+    "total_seats": 298,
+    "available_seats": 260,
+    "status": "On Time",
+    "created_at": "2026-12-11T17:58:55.962Z"
+  }
+},
+{
+  "model": "flights.flight",
+  "pk": 135,
+  "fields": {
+    "flight_number": "INT00119",
+    "airline": "Lufthansa",
+    "departure_airport": "GOX",
+    "arrival_airport": "YYZ",
+    "departure_city": "Goa",
+    "arrival_city": "Toronto",
+    "departure_time": "2027-01-09T17:53:00Z",
+    "arrival_time": "2027-01-10T06:42:00Z",
+    "price": "20803.00",
+    "total_seats": 299,
+    "available_seats": 260,
+    "status": "On Time",
+    "created_at": "2026-12-11T17:58:55.962Z"
+  }
+},
+{
+  "model": "flights.flight",
+  "pk": 136,
+  "fields": {
+    "flight_number": "INT00120",
+    "airline": "British Airways",
+    "departure_airport": "PNQ",
+    "arrival_airport": "SYD",
+    "departure_city": "Pune",
+    "arrival_city": "Sydney",
+    "departure_time": "2027-01-10T06:00:00Z",
+    "arrival_time": "2027-01-10T09:00:00Z",
+    "price": "20940.00",
+    "total_seats": 300,
+    "available_seats": 260,
+    "status": "On Time",
+    "created_at": "2026-12-11T17:58:55.964Z"
+  }
+},
+{
+  "model": "flights.flight",
+  "pk": 137,
+  "fields": {
+    "flight_number": "INT00121",
+    "airline": "Air India",
+    "departure_airport": "DEL",
+    "arrival_airport": "MEL",
+    "departure_city": "Delhi",
+    "arrival_city": "Melbourne",
+    "departure_time": "2026-12-12T07:07:00Z",
+    "arrival_time": "2026-12-12T11:18:00Z",
+    "price": "21077.00",
+    "total_seats": 180,
+    "available_seats": 139,
+    "status": "On Time",
+    "created_at": "2026-12-11T17:58:55.964Z"
+  }
+},
+{
+  "model": "flights.flight",
+  "pk": 138,
+  "fields": {
+    "flight_number": "INT00122",
+    "airline": "IndiGo",
+    "departure_airport": "BOM",
+    "arrival_airport": "CMB",
+    "departure_city": "Mumbai",
+    "arrival_city": "Colombo",
+    "departure_time": "2026-12-13T08:14:00Z",
+    "arrival_time": "2026-12-13T13:36:00Z",
+    "price": "21214.00",
+    "total_seats": 181,
+    "available_seats": 139,
+    "status": "On Time",
+    "created_at": "2026-12-11T17:58:55.964Z"
+  }
+},
+{
+  "model": "flights.flight",
+  "pk": 139,
+  "fields": {
+    "flight_number": "INT00123",
+    "airline": "Emirates",
+    "departure_airport": "BLR",
+    "arrival_airport": "MLE",
+    "departure_city": "Bengaluru",
+    "arrival_city": "Male",
+    "departure_time": "2026-12-14T09:21:00Z",
+    "arrival_time": "2026-12-14T15:54:00Z",
+    "price": "21351.00",
+    "total_seats": 182,
+    "available_seats": 139,
+    "status": "On Time",
+    "created_at": "2026-12-11T17:58:55.964Z"
+  }
+},
+{
+  "model": "flights.flight",
+  "pk": 140,
+  "fields": {
+    "flight_number": "INT00124",
+    "airline": "Qatar Airways",
+    "departure_airport": "MAA",
+    "arrival_airport": "KTM",
+    "departure_city": "Chennai",
+    "arrival_city": "Kathmandu",
+    "departure_time": "2026-12-15T10:28:00Z",
+    "arrival_time": "2026-12-15T18:12:00Z",
+    "price": "21488.00",
+    "total_seats": 183,
+    "available_seats": 139,
+    "status": "On Time",
+    "created_at": "2026-12-11T17:58:55.964Z"
+  }
+},
+{
+  "model": "flights.flight",
+  "pk": 141,
+  "fields": {
+    "flight_number": "INT00125",
+    "airline": "Etihad Airways",
+    "departure_airport": "COK",
+    "arrival_airport": "DPS",
+    "departure_city": "Kochi",
+    "arrival_city": "Bali",
+    "departure_time": "2026-12-16T11:35:00Z",
+    "arrival_time": "2026-12-16T20:30:00Z",
+    "price": "21625.00",
+    "total_seats": 184,
+    "available_seats": 139,
+    "status": "On Time",
+    "created_at": "2026-12-11T17:58:55.964Z"
+  }
+},
+{
+  "model": "flights.flight",
+  "pk": 142,
+  "fields": {
+    "flight_number": "INT00126",
+    "airline": "Singapore Airlines",
+    "departure_airport": "HYD",
+    "arrival_airport": "DXB",
+    "departure_city": "Hyderabad",
+    "arrival_city": "Dubai",
+    "departure_time": "2026-12-17T12:42:00Z",
+    "arrival_time": "2026-12-17T21:48:00Z",
+    "price": "21762.00",
+    "total_seats": 185,
+    "available_seats": 139,
+    "status": "On Time",
+    "created_at": "2026-12-11T17:58:55.964Z"
+  }
+},
+{
+  "model": "flights.flight",
+  "pk": 143,
+  "fields": {
+    "flight_number": "INT00127",
+    "airline": "Lufthansa",
+    "departure_airport": "CCU",
+    "arrival_airport": "AUH",
+    "departure_city": "Kolkata",
+    "arrival_city": "Abu Dhabi",
+    "departure_time": "2026-12-18T13:49:00Z",
+    "arrival_time": "2026-12-19T00:06:00Z",
+    "price": "21899.00",
+    "total_seats": 186,
+    "available_seats": 139,
+    "status": "On Time",
+    "created_at": "2026-12-11T17:58:55.964Z"
+  }
+},
+{
+  "model": "flights.flight",
+  "pk": 144,
+  "fields": {
+    "flight_number": "INT00128",
+    "airline": "British Airways",
+    "departure_airport": "AMD",
+    "arrival_airport": "DOH",
+    "departure_city": "Ahmedabad",
+    "arrival_city": "Doha",
+    "departure_time": "2026-12-19T14:56:00Z",
+    "arrival_time": "2026-12-20T02:24:00Z",
+    "price": "22036.00",
+    "total_seats": 187,
+    "available_seats": 139,
+    "status": "On Time",
+    "created_at": "2026-12-11T17:58:55.964Z"
+  }
+},
+{
+  "model": "flights.flight",
+  "pk": 145,
+  "fields": {
+    "flight_number": "INT00129",
+    "airline": "Air India",
+    "departure_airport": "GOX",
+    "arrival_airport": "MCT",
+    "departure_city": "Goa",
+    "arrival_city": "Muscat",
+    "departure_time": "2026-12-20T15:03:00Z",
+    "arrival_time": "2026-12-21T03:42:00Z",
+    "price": "22173.00",
+    "total_seats": 188,
+    "available_seats": 139,
+    "status": "On Time",
+    "created_at": "2026-12-11T17:58:55.964Z"
+  }
+},
+{
+  "model": "flights.flight",
+  "pk": 146,
+  "fields": {
+    "flight_number": "INT00130",
+    "airline": "IndiGo",
+    "departure_airport": "PNQ",
+    "arrival_airport": "RUH",
+    "departure_city": "Pune",
+    "arrival_city": "Riyadh",
+    "departure_time": "2026-12-21T16:10:00Z",
+    "arrival_time": "2026-12-21T20:00:00Z",
+    "price": "22310.00",
+    "total_seats": 189,
+    "available_seats": 139,
+    "status": "On Time",
+    "created_at": "2026-12-11T17:58:55.964Z"
+  }
+},
+{
+  "model": "flights.flight",
+  "pk": 147,
+  "fields": {
+    "flight_number": "INT00131",
+    "airline": "Emirates",
+    "departure_airport": "DEL",
+    "arrival_airport": "SIN",
+    "departure_city": "Delhi",
+    "arrival_city": "Singapore",
+    "departure_time": "2026-12-22T17:17:00Z",
+    "arrival_time": "2026-12-22T21:18:00Z",
+    "price": "22447.00",
+    "total_seats": 190,
+    "available_seats": 139,
+    "status": "On Time",
+    "created_at": "2026-12-11T17:58:55.964Z"
+  }
+},
+{
+  "model": "flights.flight",
+  "pk": 148,
+  "fields": {
+    "flight_number": "INT00132",
+    "airline": "Qatar Airways",
+    "departure_airport": "BOM",
+    "arrival_airport": "BKK",
+    "departure_city": "Mumbai",
+    "arrival_city": "Bangkok",
+    "departure_time": "2026-12-23T06:24:00Z",
+    "arrival_time": "2026-12-23T11:36:00Z",
+    "price": "22584.00",
+    "total_seats": 191,
+    "available_seats": 139,
+    "status": "On Time",
+    "created_at": "2026-12-11T17:58:55.964Z"
+  }
+},
+{
+  "model": "flights.flight",
+  "pk": 149,
+  "fields": {
+    "flight_number": "INT00133",
+    "airline": "Etihad Airways",
+    "departure_airport": "BLR",
+    "arrival_airport": "KUL",
+    "departure_city": "Bengaluru",
+    "arrival_city": "Kuala Lumpur",
+    "departure_time": "2026-12-24T07:31:00Z",
+    "arrival_time": "2026-12-24T13:54:00Z",
+    "price": "22721.00",
+    "total_seats": 192,
+    "available_seats": 139,
+    "status": "On Time",
+    "created_at": "2026-12-11T17:58:55.964Z"
+  }
+},
+{
+  "model": "flights.flight",
+  "pk": 150,
+  "fields": {
+    "flight_number": "INT00134",
+    "airline": "Singapore Airlines",
+    "departure_airport": "MAA",
+    "arrival_airport": "HKG",
+    "departure_city": "Chennai",
+    "arrival_city": "Hong Kong",
+    "departure_time": "2026-12-25T08:38:00Z",
+    "arrival_time": "2026-12-25T16:12:00Z",
+    "price": "22858.00",
+    "total_seats": 193,
+    "available_seats": 139,
+    "status": "On Time",
+    "created_at": "2026-12-11T17:58:55.964Z"
+  }
+},
+{
+  "model": "flights.flight",
+  "pk": 151,
+  "fields": {
+    "flight_number": "INT00135",
+    "airline": "Lufthansa",
+    "departure_airport": "COK",
+    "arrival_airport": "NRT",
+    "departure_city": "Kochi",
+    "arrival_city": "Tokyo",
+    "departure_time": "2026-12-26T09:45:00Z",
+    "arrival_time": "2026-12-26T18:30:00Z",
+    "price": "22995.00",
+    "total_seats": 194,
+    "available_seats": 139,
+    "status": "On Time",
+    "created_at": "2026-12-11T17:58:55.964Z"
+  }
+},
+{
+  "model": "flights.flight",
+  "pk": 152,
+  "fields": {
+    "flight_number": "INT00136",
+    "airline": "British Airways",
+    "departure_airport": "HYD",
+    "arrival_airport": "ICN",
+    "departure_city": "Hyderabad",
+    "arrival_city": "Seoul",
+    "departure_time": "2026-12-27T10:52:00Z",
+    "arrival_time": "2026-12-27T20:48:00Z",
+    "price": "23132.00",
+    "total_seats": 195,
+    "available_seats": 139,
+    "status": "On Time",
+    "created_at": "2026-12-11T17:58:55.964Z"
+  }
+},
+{
+  "model": "flights.flight",
+  "pk": 153,
+  "fields": {
+    "flight_number": "INT00137",
+    "airline": "Air India",
+    "departure_airport": "CCU",
+    "arrival_airport": "LHR",
+    "departure_city": "Kolkata",
+    "arrival_city": "London",
+    "departure_time": "2026-12-28T11:59:00Z",
+    "arrival_time": "2026-12-28T22:06:00Z",
+    "price": "23269.00",
+    "total_seats": 196,
+    "available_seats": 139,
+    "status": "On Time",
+    "created_at": "2026-12-11T17:58:55.964Z"
+  }
+},
+{
+  "model": "flights.flight",
+  "pk": 154,
+  "fields": {
+    "flight_number": "INT00138",
+    "airline": "IndiGo",
+    "departure_airport": "AMD",
+    "arrival_airport": "CDG",
+    "departure_city": "Ahmedabad",
+    "arrival_city": "Paris",
+    "departure_time": "2026-12-29T12:06:00Z",
+    "arrival_time": "2026-12-29T23:24:00Z",
+    "price": "23406.00",
+    "total_seats": 197,
+    "available_seats": 139,
+    "status": "On Time",
+    "created_at": "2026-12-11T17:58:55.964Z"
+  }
+},
+{
+  "model": "flights.flight",
+  "pk": 155,
+  "fields": {
+    "flight_number": "INT00139",
+    "airline": "Emirates",
+    "departure_airport": "GOX",
+    "arrival_airport": "FRA",
+    "departure_city": "Goa",
+    "arrival_city": "Frankfurt",
+    "departure_time": "2026-12-30T13:13:00Z",
+    "arrival_time": "2026-12-31T01:42:00Z",
+    "price": "23543.00",
+    "total_seats": 198,
+    "available_seats": 139,
+    "status": "On Time",
+    "created_at": "2026-12-11T17:58:55.964Z"
+  }
+},
+{
+  "model": "flights.flight",
+  "pk": 156,
+  "fields": {
+    "flight_number": "INT00140",
+    "airline": "Qatar Airways",
+    "departure_airport": "PNQ",
+    "arrival_airport": "AMS",
+    "departure_city": "Pune",
+    "arrival_city": "Amsterdam",
+    "departure_time": "2026-12-31T14:20:00Z",
+    "arrival_time": "2026-12-31T18:00:00Z",
+    "price": "23680.00",
+    "total_seats": 199,
+    "available_seats": 139,
+    "status": "On Time",
+    "created_at": "2026-12-11T17:58:55.964Z"
+  }
+},
+{
+  "model": "flights.flight",
+  "pk": 157,
+  "fields": {
+    "flight_number": "INT00141",
+    "airline": "Etihad Airways",
+    "departure_airport": "DEL",
+    "arrival_airport": "ZRH",
+    "departure_city": "Delhi",
+    "arrival_city": "Zurich",
+    "departure_time": "2027-01-01T15:27:00Z",
+    "arrival_time": "2027-01-01T20:18:00Z",
+    "price": "23817.00",
+    "total_seats": 200,
+    "available_seats": 139,
+    "status": "On Time",
+    "created_at": "2026-12-11T17:58:55.964Z"
+  }
+},
+{
+  "model": "flights.flight",
+  "pk": 158,
+  "fields": {
+    "flight_number": "INT00142",
+    "airline": "Singapore Airlines",
+    "departure_airport": "BOM",
+    "arrival_airport": "JFK",
+    "departure_city": "Mumbai",
+    "arrival_city": "New York",
+    "departure_time": "2027-01-02T16:34:00Z",
+    "arrival_time": "2027-01-02T21:36:00Z",
+    "price": "23954.00",
+    "total_seats": 201,
+    "available_seats": 139,
+    "status": "On Time",
+    "created_at": "2026-12-11T17:58:55.964Z"
+  }
+},
+{
+  "model": "flights.flight",
+  "pk": 159,
+  "fields": {
+    "flight_number": "INT00143",
+    "airline": "Lufthansa",
+    "departure_airport": "BLR",
+    "arrival_airport": "SFO",
+    "departure_city": "Bengaluru",
+    "arrival_city": "San Francisco",
+    "departure_time": "2027-01-03T17:41:00Z",
+    "arrival_time": "2027-01-03T23:54:00Z",
+    "price": "24091.00",
+    "total_seats": 202,
+    "available_seats": 139,
+    "status": "On Time",
+    "created_at": "2026-12-11T17:58:55.964Z"
+  }
+},
+{
+  "model": "flights.flight",
+  "pk": 160,
+  "fields": {
+    "flight_number": "INT00144",
+    "airline": "British Airways",
+    "departure_airport": "MAA",
+    "arrival_airport": "YYZ",
+    "departure_city": "Chennai",
+    "arrival_city": "Toronto",
+    "departure_time": "2027-01-04T06:48:00Z",
+    "arrival_time": "2027-01-04T14:12:00Z",
+    "price": "24228.00",
+    "total_seats": 203,
+    "available_seats": 139,
+    "status": "On Time",
+    "created_at": "2026-12-11T17:58:55.964Z"
+  }
+},
+{
+  "model": "flights.flight",
+  "pk": 161,
+  "fields": {
+    "flight_number": "INT00145",
+    "airline": "Air India",
+    "departure_airport": "COK",
+    "arrival_airport": "SYD",
+    "departure_city": "Kochi",
+    "arrival_city": "Sydney",
+    "departure_time": "2027-01-05T07:55:00Z",
+    "arrival_time": "2027-01-05T16:30:00Z",
+    "price": "24365.00",
+    "total_seats": 204,
+    "available_seats": 139,
+    "status": "On Time",
+    "created_at": "2026-12-11T17:58:55.964Z"
+  }
+},
+{
+  "model": "flights.flight",
+  "pk": 162,
+  "fields": {
+    "flight_number": "INT00146",
+    "airline": "IndiGo",
+    "departure_airport": "HYD",
+    "arrival_airport": "MEL",
+    "departure_city": "Hyderabad",
+    "arrival_city": "Melbourne",
+    "departure_time": "2027-01-06T08:02:00Z",
+    "arrival_time": "2027-01-06T17:48:00Z",
+    "price": "24502.00",
+    "total_seats": 205,
+    "available_seats": 139,
+    "status": "On Time",
+    "created_at": "2026-12-11T17:58:55.964Z"
+  }
+},
+{
+  "model": "flights.flight",
+  "pk": 163,
+  "fields": {
+    "flight_number": "INT00147",
+    "airline": "Emirates",
+    "departure_airport": "CCU",
+    "arrival_airport": "CMB",
+    "departure_city": "Kolkata",
+    "arrival_city": "Colombo",
+    "departure_time": "2027-01-07T09:09:00Z",
+    "arrival_time": "2027-01-07T20:06:00Z",
+    "price": "24639.00",
+    "total_seats": 206,
+    "available_seats": 139,
+    "status": "On Time",
+    "created_at": "2026-12-11T17:58:55.964Z"
+  }
+},
+{
+  "model": "flights.flight",
+  "pk": 164,
+  "fields": {
+    "flight_number": "INT00148",
+    "airline": "Qatar Airways",
+    "departure_airport": "AMD",
+    "arrival_airport": "MLE",
+    "departure_city": "Ahmedabad",
+    "arrival_city": "Male",
+    "departure_time": "2027-01-08T10:16:00Z",
+    "arrival_time": "2027-01-08T21:24:00Z",
+    "price": "24776.00",
+    "total_seats": 207,
+    "available_seats": 139,
+    "status": "On Time",
+    "created_at": "2026-12-11T17:58:55.964Z"
+  }
+},
+{
+  "model": "flights.flight",
+  "pk": 165,
+  "fields": {
+    "flight_number": "INT00149",
+    "airline": "Etihad Airways",
+    "departure_airport": "GOX",
+    "arrival_airport": "KTM",
+    "departure_city": "Goa",
+    "arrival_city": "Kathmandu",
+    "departure_time": "2027-01-09T11:23:00Z",
+    "arrival_time": "2027-01-09T23:42:00Z",
+    "price": "24913.00",
+    "total_seats": 208,
+    "available_seats": 139,
+    "status": "On Time",
+    "created_at": "2026-12-11T17:58:55.964Z"
+  }
+},
+{
+  "model": "flights.flight",
+  "pk": 166,
+  "fields": {
+    "flight_number": "INT00150",
+    "airline": "Singapore Airlines",
+    "departure_airport": "PNQ",
+    "arrival_airport": "DPS",
+    "departure_city": "Pune",
+    "arrival_city": "Bali",
+    "departure_time": "2027-01-10T12:30:00Z",
+    "arrival_time": "2027-01-10T16:00:00Z",
+    "price": "25050.00",
+    "total_seats": 209,
+    "available_seats": 139,
+    "status": "On Time",
+    "created_at": "2026-12-11T17:58:55.964Z"
+  }
+},
+{
+  "model": "flights.flight",
+  "pk": 167,
+  "fields": {
+    "flight_number": "INT00151",
+    "airline": "Lufthansa",
+    "departure_airport": "DEL",
+    "arrival_airport": "DXB",
+    "departure_city": "Delhi",
+    "arrival_city": "Dubai",
+    "departure_time": "2026-12-12T13:37:00Z",
+    "arrival_time": "2026-12-12T18:18:00Z",
+    "price": "25187.00",
+    "total_seats": 210,
+    "available_seats": 139,
+    "status": "On Time",
+    "created_at": "2026-12-11T17:58:55.964Z"
+  }
+},
+{
+  "model": "flights.flight",
+  "pk": 168,
+  "fields": {
+    "flight_number": "INT00152",
+    "airline": "British Airways",
+    "departure_airport": "BOM",
+    "arrival_airport": "AUH",
+    "departure_city": "Mumbai",
+    "arrival_city": "Abu Dhabi",
+    "departure_time": "2026-12-13T14:44:00Z",
+    "arrival_time": "2026-12-13T20:36:00Z",
+    "price": "25324.00",
+    "total_seats": 211,
+    "available_seats": 139,
+    "status": "On Time",
+    "created_at": "2026-12-11T17:58:55.964Z"
+  }
+},
+{
+  "model": "flights.flight",
+  "pk": 169,
+  "fields": {
+    "flight_number": "INT00153",
+    "airline": "Air India",
+    "departure_airport": "BLR",
+    "arrival_airport": "DOH",
+    "departure_city": "Bengaluru",
+    "arrival_city": "Doha",
+    "departure_time": "2026-12-14T15:51:00Z",
+    "arrival_time": "2026-12-14T21:54:00Z",
+    "price": "25461.00",
+    "total_seats": 212,
+    "available_seats": 139,
+    "status": "On Time",
+    "created_at": "2026-12-11T17:58:55.968Z"
+  }
+},
+{
+  "model": "flights.flight",
+  "pk": 170,
+  "fields": {
+    "flight_number": "INT00154",
+    "airline": "IndiGo",
+    "departure_airport": "MAA",
+    "arrival_airport": "MCT",
+    "departure_city": "Chennai",
+    "arrival_city": "Muscat",
+    "departure_time": "2026-12-15T16:58:00Z",
+    "arrival_time": "2026-12-16T00:12:00Z",
+    "price": "25598.00",
+    "total_seats": 213,
+    "available_seats": 139,
+    "status": "On Time",
+    "created_at": "2026-12-11T17:58:55.968Z"
+  }
+},
+{
+  "model": "flights.flight",
+  "pk": 171,
+  "fields": {
+    "flight_number": "INT00155",
+    "airline": "Emirates",
+    "departure_airport": "COK",
+    "arrival_airport": "RUH",
+    "departure_city": "Kochi",
+    "arrival_city": "Riyadh",
+    "departure_time": "2026-12-16T17:05:00Z",
+    "arrival_time": "2026-12-17T01:30:00Z",
+    "price": "25735.00",
+    "total_seats": 214,
+    "available_seats": 139,
+    "status": "On Time",
+    "created_at": "2026-12-11T17:58:55.968Z"
+  }
+},
+{
+  "model": "flights.flight",
+  "pk": 172,
+  "fields": {
+    "flight_number": "INT00156",
+    "airline": "Qatar Airways",
+    "departure_airport": "HYD",
+    "arrival_airport": "SIN",
+    "departure_city": "Hyderabad",
+    "arrival_city": "Singapore",
+    "departure_time": "2026-12-17T06:12:00Z",
+    "arrival_time": "2026-12-17T15:48:00Z",
+    "price": "25872.00",
+    "total_seats": 215,
+    "available_seats": 139,
+    "status": "On Time",
+    "created_at": "2026-12-11T17:58:55.968Z"
+  }
+},
+{
+  "model": "flights.flight",
+  "pk": 173,
+  "fields": {
+    "flight_number": "INT00157",
+    "airline": "Etihad Airways",
+    "departure_airport": "CCU",
+    "arrival_airport": "BKK",
+    "departure_city": "Kolkata",
+    "arrival_city": "Bangkok",
+    "departure_time": "2026-12-18T07:19:00Z",
+    "arrival_time": "2026-12-18T18:06:00Z",
+    "price": "26009.00",
+    "total_seats": 216,
+    "available_seats": 139,
+    "status": "On Time",
+    "created_at": "2026-12-11T17:58:55.968Z"
+  }
+},
+{
+  "model": "flights.flight",
+  "pk": 174,
+  "fields": {
+    "flight_number": "INT00158",
+    "airline": "Singapore Airlines",
+    "departure_airport": "AMD",
+    "arrival_airport": "KUL",
+    "departure_city": "Ahmedabad",
+    "arrival_city": "Kuala Lumpur",
+    "departure_time": "2026-12-19T08:26:00Z",
+    "arrival_time": "2026-12-19T20:24:00Z",
+    "price": "26146.00",
+    "total_seats": 217,
+    "available_seats": 139,
+    "status": "On Time",
+    "created_at": "2026-12-11T17:58:55.968Z"
+  }
+},
+{
+  "model": "flights.flight",
+  "pk": 175,
+  "fields": {
+    "flight_number": "INT00159",
+    "airline": "Lufthansa",
+    "departure_airport": "GOX",
+    "arrival_airport": "HKG",
+    "departure_city": "Goa",
+    "arrival_city": "Hong Kong",
+    "departure_time": "2026-12-20T09:33:00Z",
+    "arrival_time": "2026-12-20T21:42:00Z",
+    "price": "26283.00",
+    "total_seats": 218,
+    "available_seats": 139,
+    "status": "On Time",
+    "created_at": "2026-12-11T17:58:55.968Z"
+  }
+},
+{
+  "model": "flights.flight",
+  "pk": 176,
+  "fields": {
+    "flight_number": "INT00160",
+    "airline": "British Airways",
+    "departure_airport": "PNQ",
+    "arrival_airport": "NRT",
+    "departure_city": "Pune",
+    "arrival_city": "Tokyo",
+    "departure_time": "2026-12-21T10:40:00Z",
+    "arrival_time": "2026-12-21T14:00:00Z",
+    "price": "26420.00",
+    "total_seats": 219,
+    "available_seats": 219,
+    "status": "On Time",
+    "created_at": "2026-12-11T17:58:55.970Z"
+  }
+},
+{
+  "model": "flights.flight",
+  "pk": 177,
+  "fields": {
+    "flight_number": "INT00161",
+    "airline": "Air India",
+    "departure_airport": "DEL",
+    "arrival_airport": "ICN",
+    "departure_city": "Delhi",
+    "arrival_city": "Seoul",
+    "departure_time": "2026-12-22T11:47:00Z",
+    "arrival_time": "2026-12-22T16:18:00Z",
+    "price": "26557.00",
+    "total_seats": 220,
+    "available_seats": 219,
+    "status": "On Time",
+    "created_at": "2026-12-11T17:58:55.970Z"
+  }
+},
+{
+  "model": "flights.flight",
+  "pk": 178,
+  "fields": {
+    "flight_number": "INT00162",
+    "airline": "IndiGo",
+    "departure_airport": "BOM",
+    "arrival_airport": "LHR",
+    "departure_city": "Mumbai",
+    "arrival_city": "London",
+    "departure_time": "2026-12-23T12:54:00Z",
+    "arrival_time": "2026-12-23T18:36:00Z",
+    "price": "26694.00",
+    "total_seats": 221,
+    "available_seats": 219,
+    "status": "On Time",
+    "created_at": "2026-12-11T17:58:55.970Z"
+  }
+},
+{
+  "model": "flights.flight",
+  "pk": 179,
+  "fields": {
+    "flight_number": "INT00163",
+    "airline": "Emirates",
+    "departure_airport": "BLR",
+    "arrival_airport": "CDG",
+    "departure_city": "Bengaluru",
+    "arrival_city": "Paris",
+    "departure_time": "2026-12-24T13:01:00Z",
+    "arrival_time": "2026-12-24T19:54:00Z",
+    "price": "26831.00",
+    "total_seats": 222,
+    "available_seats": 219,
+    "status": "On Time",
+    "created_at": "2026-12-11T17:58:55.970Z"
+  }
+},
+{
+  "model": "flights.flight",
+  "pk": 180,
+  "fields": {
+    "flight_number": "INT00164",
+    "airline": "Qatar Airways",
+    "departure_airport": "MAA",
+    "arrival_airport": "FRA",
+    "departure_city": "Chennai",
+    "arrival_city": "Frankfurt",
+    "departure_time": "2026-12-25T14:08:00Z",
+    "arrival_time": "2026-12-25T21:12:00Z",
+    "price": "26968.00",
+    "total_seats": 223,
+    "available_seats": 219,
+    "status": "On Time",
+    "created_at": "2026-12-11T17:58:55.970Z"
+  }
+},
+{
+  "model": "flights.flight",
+  "pk": 181,
+  "fields": {
+    "flight_number": "INT00165",
+    "airline": "Etihad Airways",
+    "departure_airport": "COK",
+    "arrival_airport": "AMS",
+    "departure_city": "Kochi",
+    "arrival_city": "Amsterdam",
+    "departure_time": "2026-12-26T15:15:00Z",
+    "arrival_time": "2026-12-26T23:30:00Z",
+    "price": "27105.00",
+    "total_seats": 224,
+    "available_seats": 219,
+    "status": "On Time",
+    "created_at": "2026-12-11T17:58:55.970Z"
+  }
+},
+{
+  "model": "flights.flight",
+  "pk": 182,
+  "fields": {
+    "flight_number": "INT00166",
+    "airline": "Singapore Airlines",
+    "departure_airport": "HYD",
+    "arrival_airport": "ZRH",
+    "departure_city": "Hyderabad",
+    "arrival_city": "Zurich",
+    "departure_time": "2026-12-27T16:22:00Z",
+    "arrival_time": "2026-12-28T01:48:00Z",
+    "price": "27242.00",
+    "total_seats": 225,
+    "available_seats": 219,
+    "status": "On Time",
+    "created_at": "2026-12-11T17:58:55.970Z"
+  }
+},
+{
+  "model": "flights.flight",
+  "pk": 183,
+  "fields": {
+    "flight_number": "INT00167",
+    "airline": "Lufthansa",
+    "departure_airport": "CCU",
+    "arrival_airport": "JFK",
+    "departure_city": "Kolkata",
+    "arrival_city": "New York",
+    "departure_time": "2026-12-28T17:29:00Z",
+    "arrival_time": "2026-12-29T04:06:00Z",
+    "price": "27379.00",
+    "total_seats": 226,
+    "available_seats": 219,
+    "status": "On Time",
+    "created_at": "2026-12-11T17:58:55.970Z"
+  }
+},
+{
+  "model": "flights.flight",
+  "pk": 184,
+  "fields": {
+    "flight_number": "INT00168",
+    "airline": "British Airways",
+    "departure_airport": "AMD",
+    "arrival_airport": "SFO",
+    "departure_city": "Ahmedabad",
+    "arrival_city": "San Francisco",
+    "departure_time": "2026-12-29T06:36:00Z",
+    "arrival_time": "2026-12-29T18:24:00Z",
+    "price": "27516.00",
+    "total_seats": 227,
+    "available_seats": 219,
+    "status": "On Time",
+    "created_at": "2026-12-11T17:58:55.970Z"
+  }
+},
+{
+  "model": "flights.flight",
+  "pk": 185,
+  "fields": {
+    "flight_number": "INT00169",
+    "airline": "Air India",
+    "departure_airport": "GOX",
+    "arrival_airport": "YYZ",
+    "departure_city": "Goa",
+    "arrival_city": "Toronto",
+    "departure_time": "2026-12-30T07:43:00Z",
+    "arrival_time": "2026-12-30T20:42:00Z",
+    "price": "27653.00",
+    "total_seats": 228,
+    "available_seats": 219,
+    "status": "On Time",
+    "created_at": "2026-12-11T17:58:55.970Z"
+  }
+},
+{
+  "model": "flights.flight",
+  "pk": 186,
+  "fields": {
+    "flight_number": "INT00170",
+    "airline": "IndiGo",
+    "departure_airport": "PNQ",
+    "arrival_airport": "SYD",
+    "departure_city": "Pune",
+    "arrival_city": "Sydney",
+    "departure_time": "2026-12-31T08:50:00Z",
+    "arrival_time": "2026-12-31T12:00:00Z",
+    "price": "27790.00",
+    "total_seats": 229,
+    "available_seats": 219,
+    "status": "On Time",
+    "created_at": "2026-12-11T17:58:55.970Z"
+  }
+},
+{
+  "model": "flights.flight",
+  "pk": 187,
+  "fields": {
+    "flight_number": "INT00171",
+    "airline": "Emirates",
+    "departure_airport": "DEL",
+    "arrival_airport": "MEL",
+    "departure_city": "Delhi",
+    "arrival_city": "Melbourne",
+    "departure_time": "2027-01-01T09:57:00Z",
+    "arrival_time": "2027-01-01T14:18:00Z",
+    "price": "27927.00",
+    "total_seats": 230,
+    "available_seats": 219,
+    "status": "On Time",
+    "created_at": "2026-12-11T17:58:55.970Z"
+  }
+},
+{
+  "model": "flights.flight",
+  "pk": 188,
+  "fields": {
+    "flight_number": "INT00172",
+    "airline": "Qatar Airways",
+    "departure_airport": "BOM",
+    "arrival_airport": "CMB",
+    "departure_city": "Mumbai",
+    "arrival_city": "Colombo",
+    "departure_time": "2027-01-02T10:04:00Z",
+    "arrival_time": "2027-01-02T15:36:00Z",
+    "price": "28064.00",
+    "total_seats": 231,
+    "available_seats": 219,
+    "status": "On Time",
+    "created_at": "2026-12-11T17:58:55.970Z"
+  }
+},
+{
+  "model": "flights.flight",
+  "pk": 189,
+  "fields": {
+    "flight_number": "INT00173",
+    "airline": "Etihad Airways",
+    "departure_airport": "BLR",
+    "arrival_airport": "MLE",
+    "departure_city": "Bengaluru",
+    "arrival_city": "Male",
+    "departure_time": "2027-01-03T11:11:00Z",
+    "arrival_time": "2027-01-03T17:54:00Z",
+    "price": "28201.00",
+    "total_seats": 232,
+    "available_seats": 219,
+    "status": "On Time",
+    "created_at": "2026-12-11T17:58:55.970Z"
+  }
+},
+{
+  "model": "flights.flight",
+  "pk": 190,
+  "fields": {
+    "flight_number": "INT00174",
+    "airline": "Singapore Airlines",
+    "departure_airport": "MAA",
+    "arrival_airport": "KTM",
+    "departure_city": "Chennai",
+    "arrival_city": "Kathmandu",
+    "departure_time": "2027-01-04T12:18:00Z",
+    "arrival_time": "2027-01-04T20:12:00Z",
+    "price": "28338.00",
+    "total_seats": 233,
+    "available_seats": 219,
+    "status": "On Time",
+    "created_at": "2026-12-11T17:58:55.970Z"
+  }
+},
+{
+  "model": "flights.flight",
+  "pk": 191,
+  "fields": {
+    "flight_number": "INT00175",
+    "airline": "Lufthansa",
+    "departure_airport": "COK",
+    "arrival_airport": "DPS",
+    "departure_city": "Kochi",
+    "arrival_city": "Bali",
+    "departure_time": "2027-01-05T13:25:00Z",
+    "arrival_time": "2027-01-05T21:30:00Z",
+    "price": "28475.00",
+    "total_seats": 234,
+    "available_seats": 219,
+    "status": "On Time",
+    "created_at": "2026-12-11T17:58:55.970Z"
+  }
+},
+{
+  "model": "flights.flight",
+  "pk": 192,
+  "fields": {
+    "flight_number": "INT00176",
+    "airline": "British Airways",
+    "departure_airport": "HYD",
+    "arrival_airport": "DXB",
+    "departure_city": "Hyderabad",
+    "arrival_city": "Dubai",
+    "departure_time": "2027-01-06T14:32:00Z",
+    "arrival_time": "2027-01-06T23:48:00Z",
+    "price": "28612.00",
+    "total_seats": 235,
+    "available_seats": 219,
+    "status": "On Time",
+    "created_at": "2026-12-11T17:58:55.970Z"
+  }
+},
+{
+  "model": "flights.flight",
+  "pk": 193,
+  "fields": {
+    "flight_number": "INT00177",
+    "airline": "Air India",
+    "departure_airport": "CCU",
+    "arrival_airport": "AUH",
+    "departure_city": "Kolkata",
+    "arrival_city": "Abu Dhabi",
+    "departure_time": "2027-01-07T15:39:00Z",
+    "arrival_time": "2027-01-08T02:06:00Z",
+    "price": "28749.00",
+    "total_seats": 236,
+    "available_seats": 219,
+    "status": "On Time",
+    "created_at": "2026-12-11T17:58:55.970Z"
+  }
+},
+{
+  "model": "flights.flight",
+  "pk": 194,
+  "fields": {
+    "flight_number": "INT00178",
+    "airline": "IndiGo",
+    "departure_airport": "AMD",
+    "arrival_airport": "DOH",
+    "departure_city": "Ahmedabad",
+    "arrival_city": "Doha",
+    "departure_time": "2027-01-08T16:46:00Z",
+    "arrival_time": "2027-01-09T04:24:00Z",
+    "price": "28886.00",
+    "total_seats": 237,
+    "available_seats": 219,
+    "status": "On Time",
+    "created_at": "2026-12-11T17:58:55.970Z"
+  }
+},
+{
+  "model": "flights.flight",
+  "pk": 195,
+  "fields": {
+    "flight_number": "INT00179",
+    "airline": "Emirates",
+    "departure_airport": "GOX",
+    "arrival_airport": "MCT",
+    "departure_city": "Goa",
+    "arrival_city": "Muscat",
+    "departure_time": "2027-01-09T17:53:00Z",
+    "arrival_time": "2027-01-10T06:42:00Z",
+    "price": "29023.00",
+    "total_seats": 238,
+    "available_seats": 219,
+    "status": "On Time",
+    "created_at": "2026-12-11T17:58:55.970Z"
+  }
+},
+{
+  "model": "flights.flight",
+  "pk": 196,
+  "fields": {
+    "flight_number": "INT00180",
+    "airline": "Qatar Airways",
+    "departure_airport": "PNQ",
+    "arrival_airport": "RUH",
+    "departure_city": "Pune",
+    "arrival_city": "Riyadh",
+    "departure_time": "2027-01-10T06:00:00Z",
+    "arrival_time": "2027-01-10T09:00:00Z",
+    "price": "29160.00",
+    "total_seats": 239,
+    "available_seats": 219,
+    "status": "On Time",
+    "created_at": "2026-12-11T17:58:55.970Z"
+  }
+},
+{
+  "model": "flights.flight",
+  "pk": 197,
+  "fields": {
+    "flight_number": "INT00181",
+    "airline": "Etihad Airways",
+    "departure_airport": "DEL",
+    "arrival_airport": "SIN",
+    "departure_city": "Delhi",
+    "arrival_city": "Singapore",
+    "departure_time": "2026-12-12T07:07:00Z",
+    "arrival_time": "2026-12-12T11:18:00Z",
+    "price": "29297.00",
+    "total_seats": 240,
+    "available_seats": 219,
+    "status": "On Time",
+    "created_at": "2026-12-11T17:58:55.970Z"
+  }
+},
+{
+  "model": "flights.flight",
+  "pk": 198,
+  "fields": {
+    "flight_number": "INT00182",
+    "airline": "Singapore Airlines",
+    "departure_airport": "BOM",
+    "arrival_airport": "BKK",
+    "departure_city": "Mumbai",
+    "arrival_city": "Bangkok",
+    "departure_time": "2026-12-13T08:14:00Z",
+    "arrival_time": "2026-12-13T13:36:00Z",
+    "price": "29434.00",
+    "total_seats": 241,
+    "available_seats": 219,
+    "status": "On Time",
+    "created_at": "2026-12-11T17:58:55.970Z"
+  }
+},
+{
+  "model": "flights.flight",
+  "pk": 199,
+  "fields": {
+    "flight_number": "INT00183",
+    "airline": "Lufthansa",
+    "departure_airport": "BLR",
+    "arrival_airport": "KUL",
+    "departure_city": "Bengaluru",
+    "arrival_city": "Kuala Lumpur",
+    "departure_time": "2026-12-14T09:21:00Z",
+    "arrival_time": "2026-12-14T15:54:00Z",
+    "price": "29571.00",
+    "total_seats": 242,
+    "available_seats": 219,
+    "status": "On Time",
+    "created_at": "2026-12-11T17:58:55.970Z"
+  }
+},
+{
+  "model": "flights.flight",
+  "pk": 200,
+  "fields": {
+    "flight_number": "INT00184",
+    "airline": "British Airways",
+    "departure_airport": "MAA",
+    "arrival_airport": "HKG",
+    "departure_city": "Chennai",
+    "arrival_city": "Hong Kong",
+    "departure_time": "2026-12-15T10:28:00Z",
+    "arrival_time": "2026-12-15T18:12:00Z",
+    "price": "29708.00",
+    "total_seats": 243,
+    "available_seats": 219,
+    "status": "On Time",
+    "created_at": "2026-12-11T17:58:55.970Z"
+  }
+},
+{
+  "model": "flights.flight",
+  "pk": 201,
+  "fields": {
+    "flight_number": "INT00185",
+    "airline": "Air India",
+    "departure_airport": "COK",
+    "arrival_airport": "NRT",
+    "departure_city": "Kochi",
+    "arrival_city": "Tokyo",
+    "departure_time": "2026-12-16T11:35:00Z",
+    "arrival_time": "2026-12-16T20:30:00Z",
+    "price": "29845.00",
+    "total_seats": 244,
+    "available_seats": 219,
+    "status": "On Time",
+    "created_at": "2026-12-11T17:58:55.970Z"
+  }
+}
+]
