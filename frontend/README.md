@@ -631,13 +631,15 @@ This project was developed as part of a full-stack developer take-home assessmen
 
 
 
-17. Application Screenshots
+
+
+## 17. Application Screenshots
 
 Explore the application interface and important backend/frontend code implementation screenshots:
 
 [📸 View All Project Screenshots](../screenshots/)
 
-18. Project Demonstration Videos
+## 18. Project Demonstration Videos
 
 The following videos demonstrate the AirBooking application and its functionalities.
 
