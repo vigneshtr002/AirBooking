@@ -1,24 +1,50 @@
-
 from rest_framework.views import APIView
 from rest_framework.response import Response
 from rest_framework import status
 from rest_framework.permissions import IsAuthenticated, IsAdminUser
+
 from django.utils.dateparse import parse_date
 from django.utils import timezone
+from django.db.models import Q
+
 from datetime import timedelta
 
 from .models import Flight
-from .serializers import FlightSerializer
+from .serializers import FlightSerializer, INDIAN_AIRPORTS
 
 
-# VIEW ALL FLIGHTS AND SEARCH FLIGHTS
+# FILTER: ONLY FLIGHTS BETWEEN INDIAN AIRPORTS
+def get_domestic_flights(queryset):
+
+    departure_filter = Q()
+    arrival_filter = Q()
+
+    for airport_code in INDIAN_AIRPORTS.keys():
+
+        departure_filter |= Q(
+            departure_airport__iexact=airport_code
+        )
+
+        arrival_filter |= Q(
+            arrival_airport__iexact=airport_code
+        )
+
+    return queryset.filter(
+        departure_filter & arrival_filter
+    )
+
+
+# VIEW ALL DOMESTIC FLIGHTS AND SEARCH FLIGHTS
 class FlightListView(APIView):
 
     permission_classes = [IsAuthenticated]
 
     def get(self, request):
 
-        flights = Flight.objects.all().order_by('departure_time')
+        # Both departure and arrival airports must be Indian.
+        flights = get_domestic_flights(
+            Flight.objects.all()
+        ).order_by('departure_time')
 
         # Read search parameters from React frontend
         departure = request.query_params.get('departure_airport')
@@ -29,17 +55,18 @@ class FlightListView(APIView):
         # Filter by departure airport
         if departure:
             flights = flights.filter(
-                departure_airport__iexact=departure.strip()
+                departure_airport__iexact=departure.strip().upper()
             )
 
         # Filter by arrival airport
         if arrival:
             flights = flights.filter(
-                arrival_airport__iexact=arrival.strip()
+                arrival_airport__iexact=arrival.strip().upper()
             )
 
         # Filter by departure date
         if travel_date:
+
             parsed_date = parse_date(travel_date)
 
             if parsed_date is None:
@@ -53,7 +80,10 @@ class FlightListView(APIView):
 
             # Minimum 10-hour advance booking restriction
             current_time = timezone.now()
-            minimum_departure_time = current_time + timedelta(hours=10)
+
+            minimum_departure_time = (
+                current_time + timedelta(hours=10)
+            )
 
             flights = flights.filter(
                 departure_time__gte=minimum_departure_time
@@ -70,10 +100,13 @@ class FlightListView(APIView):
 
         serializer = FlightSerializer(flights, many=True)
 
-        return Response(serializer.data, status=status.HTTP_200_OK)
+        return Response(
+            serializer.data,
+            status=status.HTTP_200_OK
+        )
 
 
-# VIEW SINGLE FLIGHT DETAILS
+# VIEW SINGLE DOMESTIC FLIGHT DETAILS
 class FlightDetailView(APIView):
 
     permission_classes = [IsAuthenticated]
@@ -81,16 +114,23 @@ class FlightDetailView(APIView):
     def get(self, request, flight_id):
 
         try:
-            flight = Flight.objects.get(id=flight_id)
+
+            flight = get_domestic_flights(
+                Flight.objects.all()
+            ).get(id=flight_id)
 
         except Flight.DoesNotExist:
+
             return Response({
-                'error': 'Flight not found.'
+                'error': 'Domestic flight not found.'
             }, status=status.HTTP_404_NOT_FOUND)
 
         serializer = FlightSerializer(flight)
 
-        return Response(serializer.data)
+        return Response(
+            serializer.data,
+            status=status.HTTP_200_OK
+        )
 
 
 # ADMIN: CREATE FLIGHT
@@ -248,8 +288,12 @@ class AdminFlightListView(APIView):
 
     def get(self, request):
 
+        # Admin can still view all records for management.
         flights = Flight.objects.all().order_by('-departure_time')
 
         serializer = FlightSerializer(flights, many=True)
 
-        return Response(serializer.data, status=status.HTTP_200_OK)
+        return Response(
+            serializer.data,
+            status=status.HTTP_200_OK
+        )

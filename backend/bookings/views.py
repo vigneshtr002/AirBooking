@@ -15,6 +15,7 @@ from rest_framework import status
 from rest_framework.permissions import IsAuthenticated
 
 from flights.models import Flight
+from flights.serializers import INDIAN_AIRPORTS
 from .models import Booking, Passenger, Payment
 from .serializers import BookingSerializer, BookingCreateSerializer
 from decimal import Decimal, ROUND_HALF_UP
@@ -22,6 +23,18 @@ from .email_utils import (
     send_booking_confirmation_email,
     send_cancellation_email
 )
+
+
+
+def is_domestic_flight(flight):
+    departure = (flight.departure_airport or "").strip().upper()
+    arrival = (flight.arrival_airport or "").strip().upper()
+
+    return (
+        departure in INDIAN_AIRPORTS
+        and arrival in INDIAN_AIRPORTS
+    )
+
 
 
 def release_reserved_seats(booking):
@@ -86,6 +99,16 @@ class CreateBookingView(APIView):
                 flight = Flight.objects.select_for_update().get(
                     id=data['flight'].id
                 )
+
+                if not is_domestic_flight(flight):
+                    return Response(
+                        {
+                            'error': 'Only domestic flights between Indian airports can be booked.'
+                        },
+                        status=status.HTTP_400_BAD_REQUEST
+                    )
+
+
 
                 if flight.status == 'Cancelled':
                     return Response(

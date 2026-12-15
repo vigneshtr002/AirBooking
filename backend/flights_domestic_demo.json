@@ -1,0 +1,501 @@
+
+
+
+[
+  {
+    "model": "flights.flight",
+    "pk": 1001,
+    "fields": {
+      "flight_number": "DEMO1001",
+      "airline": "AirBooking Demo",
+      "departure_airport": "COK",
+      "arrival_airport": "BLR",
+      "departure_city": "Kochi",
+      "arrival_city": "Bengaluru",
+      "departure_time": "2026-12-16T06:00:00+05:30",
+      "arrival_time": "2026-12-16T07:15:00+05:30",
+      "price": "3500.00",
+      "total_seats": 180,
+      "available_seats": 180,
+      "status": "On Time",
+      "created_at": "2026-12-15T08:00:00+05:30"
+    }
+  },
+  {
+    "model": "flights.flight",
+    "pk": 1002,
+    "fields": {
+      "flight_number": "DEMO1002",
+      "airline": "AirBooking Demo",
+      "departure_airport": "BLR",
+      "arrival_airport": "COK",
+      "departure_city": "Bengaluru",
+      "arrival_city": "Kochi",
+      "departure_time": "2026-12-16T09:00:00+05:30",
+      "arrival_time": "2026-12-16T10:15:00+05:30",
+      "price": "3600.00",
+      "total_seats": 180,
+      "available_seats": 180,
+      "status": "On Time",
+      "created_at": "2026-12-15T08:00:00+05:30"
+    }
+  },
+  {
+    "model": "flights.flight",
+    "pk": 1003,
+    "fields": {
+      "flight_number": "DEMO1003",
+      "airline": "AirBooking Demo",
+      "departure_airport": "BLR",
+      "arrival_airport": "MAA",
+      "departure_city": "Bengaluru",
+      "arrival_city": "Chennai",
+      "departure_time": "2026-12-16T11:00:00+05:30",
+      "arrival_time": "2026-12-16T12:00:00+05:30",
+      "price": "2800.00",
+      "total_seats": 180,
+      "available_seats": 180,
+      "status": "On Time",
+      "created_at": "2026-12-15T08:00:00+05:30"
+    }
+  },
+  {
+    "model": "flights.flight",
+    "pk": 1004,
+    "fields": {
+      "flight_number": "DEMO1004",
+      "airline": "AirBooking Demo",
+      "departure_airport": "MAA",
+      "arrival_airport": "BLR",
+      "departure_city": "Chennai",
+      "arrival_city": "Bengaluru",
+      "departure_time": "2026-12-16T14:00:00+05:30",
+      "arrival_time": "2026-12-16T15:00:00+05:30",
+      "price": "2900.00",
+      "total_seats": 180,
+      "available_seats": 180,
+      "status": "On Time",
+      "created_at": "2026-12-15T08:00:00+05:30"
+    }
+  },
+  {
+    "model": "flights.flight",
+    "pk": 1005,
+    "fields": {
+      "flight_number": "DEMO1005",
+      "airline": "AirBooking Demo",
+      "departure_airport": "MAA",
+      "arrival_airport": "BOM",
+      "departure_city": "Chennai",
+      "arrival_city": "Mumbai",
+      "departure_time": "2026-12-17T06:30:00+05:30",
+      "arrival_time": "2026-12-17T08:30:00+05:30",
+      "price": "4200.00",
+      "total_seats": 180,
+      "available_seats": 180,
+      "status": "On Time",
+      "created_at": "2026-12-15T08:00:00+05:30"
+    }
+  },
+  {
+    "model": "flights.flight",
+    "pk": 1006,
+    "fields": {
+      "flight_number": "DEMO1006",
+      "airline": "AirBooking Demo",
+      "departure_airport": "BOM",
+      "arrival_airport": "MAA",
+      "departure_city": "Mumbai",
+      "arrival_city": "Chennai",
+      "departure_time": "2026-12-17T10:00:00+05:30",
+      "arrival_time": "2026-12-17T12:00:00+05:30",
+      "price": "4300.00",
+      "total_seats": 180,
+      "available_seats": 180,
+      "status": "On Time",
+      "created_at": "2026-12-15T08:00:00+05:30"
+    }
+  },
+  {
+    "model": "flights.flight",
+    "pk": 1007,
+    "fields": {
+      "flight_number": "DEMO1007",
+      "airline": "AirBooking Demo",
+      "departure_airport": "BOM",
+      "arrival_airport": "DEL",
+      "departure_city": "Mumbai",
+      "arrival_city": "Delhi",
+      "departure_time": "2026-12-17T13:00:00+05:30",
+      "arrival_time": "2026-12-17T15:00:00+05:30",
+      "price": "3900.00",
+      "total_seats": 180,
+      "available_seats": 180,
+      "status": "On Time",
+      "created_at": "2026-12-15T08:00:00+05:30"
+    }
+  },
+  {
+    "model": "flights.flight",
+    "pk": 1008,
+    "fields": {
+      "flight_number": "DEMO1008",
+      "airline": "AirBooking Demo",
+      "departure_airport": "DEL",
+      "arrival_airport": "BOM",
+      "departure_city": "Delhi",
+      "arrival_city": "Mumbai",
+      "departure_time": "2026-12-17T16:00:00+05:30",
+      "arrival_time": "2026-12-17T18:00:00+05:30",
+      "price": "4000.00",
+      "total_seats": 180,
+      "available_seats": 180,
+      "status": "On Time",
+      "created_at": "2026-12-15T08:00:00+05:30"
+    }
+  },
+  {
+    "model": "flights.flight",
+    "pk": 1009,
+    "fields": {
+      "flight_number": "DEMO1009",
+      "airline": "AirBooking Demo",
+      "departure_airport": "DEL",
+      "arrival_airport": "HYD",
+      "departure_city": "Delhi",
+      "arrival_city": "Hyderabad",
+      "departure_time": "2026-12-18T07:00:00+05:30",
+      "arrival_time": "2026-12-18T09:00:00+05:30",
+      "price": "4500.00",
+      "total_seats": 180,
+      "available_seats": 180,
+      "status": "On Time",
+      "created_at": "2026-12-15T08:00:00+05:30"
+    }
+  },
+
+    {
+    "model": "flights.flight",
+    "pk": 1010,
+    "fields": {
+      "flight_number": "DEMO1010",
+      "airline": "AirBooking Demo",
+      "departure_airport": "HYD",
+      "arrival_airport": "DEL",
+      "departure_city": "Hyderabad",
+      "arrival_city": "Delhi",
+      "departure_time": "2026-12-18T11:00:00+05:30",
+      "arrival_time": "2026-12-18T13:00:00+05:30",
+      "price": "4600.00",
+      "total_seats": 180,
+      "available_seats": 180,
+      "status": "On Time",
+      "created_at": "2026-12-15T08:00:00+05:30"
+    }
+  },
+  {
+    "model": "flights.flight",
+    "pk": 1011,
+    "fields": {
+      "flight_number": "DEMO1011",
+      "airline": "AirBooking Demo",
+      "departure_airport": "HYD",
+      "arrival_airport": "CCJ",
+      "departure_city": "Hyderabad",
+      "arrival_city": "Calicut",
+      "departure_time": "2026-12-18T14:00:00+05:30",
+      "arrival_time": "2026-12-18T15:45:00+05:30",
+      "price": "3800.00",
+      "total_seats": 180,
+      "available_seats": 180,
+      "status": "On Time",
+      "created_at": "2026-12-15T08:00:00+05:30"
+    }
+  },
+  {
+    "model": "flights.flight",
+    "pk": 1012,
+    "fields": {
+      "flight_number": "DEMO1012",
+      "airline": "AirBooking Demo",
+      "departure_airport": "CCJ",
+      "arrival_airport": "HYD",
+      "departure_city": "Calicut",
+      "arrival_city": "Hyderabad",
+      "departure_time": "2026-12-18T17:00:00+05:30",
+      "arrival_time": "2026-12-18T18:45:00+05:30",
+      "price": "3900.00",
+      "total_seats": 180,
+      "available_seats": 180,
+      "status": "On Time",
+      "created_at": "2026-12-15T08:00:00+05:30"
+    }
+  },
+  {
+    "model": "flights.flight",
+    "pk": 1013,
+    "fields": {
+      "flight_number": "DEMO1013",
+      "airline": "AirBooking Demo",
+      "departure_airport": "CCJ",
+      "arrival_airport": "CNN",
+      "departure_city": "Calicut",
+      "arrival_city": "Kannur",
+      "departure_time": "2026-12-19T06:00:00+05:30",
+      "arrival_time": "2026-12-19T06:45:00+05:30",
+      "price": "2200.00",
+      "total_seats": 180,
+      "available_seats": 180,
+      "status": "On Time",
+      "created_at": "2026-12-15T08:00:00+05:30"
+    }
+  },
+  {
+    "model": "flights.flight",
+    "pk": 1014,
+    "fields": {
+      "flight_number": "DEMO1014",
+      "airline": "AirBooking Demo",
+      "departure_airport": "CNN",
+      "arrival_airport": "CCJ",
+      "departure_city": "Kannur",
+      "arrival_city": "Calicut",
+      "departure_time": "2026-12-19T08:00:00+05:30",
+      "arrival_time": "2026-12-19T08:45:00+05:30",
+      "price": "2300.00",
+      "total_seats": 180,
+      "available_seats": 180,
+      "status": "On Time",
+      "created_at": "2026-12-15T08:00:00+05:30"
+    }
+  },
+  {
+    "model": "flights.flight",
+    "pk": 1015,
+    "fields": {
+      "flight_number": "DEMO1015",
+      "airline": "AirBooking Demo",
+      "departure_airport": "CNN",
+      "arrival_airport": "TRV",
+      "departure_city": "Kannur",
+      "arrival_city": "Trivandrum",
+      "departure_time": "2026-12-19T10:00:00+05:30",
+      "arrival_time": "2026-12-19T11:15:00+05:30",
+      "price": "3200.00",
+      "total_seats": 180,
+      "available_seats": 180,
+      "status": "On Time",
+      "created_at": "2026-12-15T08:00:00+05:30"
+    }
+  },
+  {
+    "model": "flights.flight",
+    "pk": 1016,
+    "fields": {
+      "flight_number": "DEMO1016",
+      "airline": "AirBooking Demo",
+      "departure_airport": "TRV",
+      "arrival_airport": "CNN",
+      "departure_city": "Trivandrum",
+      "arrival_city": "Kannur",
+      "departure_time": "2026-12-19T13:00:00+05:30",
+      "arrival_time": "2026-12-19T14:15:00+05:30",
+      "price": "3300.00",
+      "total_seats": 180,
+      "available_seats": 180,
+      "status": "On Time",
+      "created_at": "2026-12-15T08:00:00+05:30"
+    }
+  },
+  {
+    "model": "flights.flight",
+    "pk": 1017,
+    "fields": {
+      "flight_number": "DEMO1017",
+      "airline": "AirBooking Demo",
+      "departure_airport": "TRV",
+      "arrival_airport": "COK",
+      "departure_city": "Trivandrum",
+      "arrival_city": "Kochi",
+      "departure_time": "2026-12-19T16:00:00+05:30",
+      "arrival_time": "2026-12-19T17:00:00+05:30",
+      "price": "2500.00",
+      "total_seats": 180,
+      "available_seats": 180,
+      "status": "On Time",
+      "created_at": "2026-12-15T08:00:00+05:30"
+    }
+  },
+  {
+    "model": "flights.flight",
+    "pk": 1018,
+    "fields": {
+      "flight_number": "DEMO1018",
+      "airline": "AirBooking Demo",
+      "departure_airport": "COK",
+      "arrival_airport": "TRV",
+      "departure_city": "Kochi",
+      "arrival_city": "Trivandrum",
+      "departure_time": "2026-12-19T19:00:00+05:30",
+      "arrival_time": "2026-12-19T20:00:00+05:30",
+      "price": "2600.00",
+      "total_seats": 180,
+      "available_seats": 180,
+      "status": "On Time",
+      "created_at": "2026-12-15T08:00:00+05:30"
+    }
+  },
+
+    {
+    "model": "flights.flight",
+    "pk": 1019,
+    "fields": {
+      "flight_number": "DEMO1019",
+      "airline": "AirBooking Demo",
+      "departure_airport": "GOX",
+      "arrival_airport": "PNQ",
+      "departure_city": "Goa",
+      "arrival_city": "Pune",
+      "departure_time": "2026-12-20T06:00:00+05:30",
+      "arrival_time": "2026-12-20T07:15:00+05:30",
+      "price": "3000.00",
+      "total_seats": 180,
+      "available_seats": 180,
+      "status": "On Time",
+      "created_at": "2026-12-15T08:00:00+05:30"
+    }
+  },
+  {
+    "model": "flights.flight",
+    "pk": 1020,
+    "fields": {
+      "flight_number": "DEMO1020",
+      "airline": "AirBooking Demo",
+      "departure_airport": "PNQ",
+      "arrival_airport": "GOX",
+      "departure_city": "Pune",
+      "arrival_city": "Goa",
+      "departure_time": "2026-12-20T09:00:00+05:30",
+      "arrival_time": "2026-12-20T10:15:00+05:30",
+      "price": "3100.00",
+      "total_seats": 180,
+      "available_seats": 180,
+      "status": "On Time",
+      "created_at": "2026-12-15T08:00:00+05:30"
+    }
+  },
+  {
+    "model": "flights.flight",
+    "pk": 1021,
+    "fields": {
+      "flight_number": "DEMO1021",
+      "airline": "AirBooking Demo",
+      "departure_airport": "PNQ",
+      "arrival_airport": "AMD",
+      "departure_city": "Pune",
+      "arrival_city": "Ahmedabad",
+      "departure_time": "2026-12-20T12:00:00+05:30",
+      "arrival_time": "2026-12-20T13:15:00+05:30",
+      "price": "2800.00",
+      "total_seats": 180,
+      "available_seats": 180,
+      "status": "On Time",
+      "created_at": "2026-12-15T08:00:00+05:30"
+    }
+  },
+  {
+    "model": "flights.flight",
+    "pk": 1022,
+    "fields": {
+      "flight_number": "DEMO1022",
+      "airline": "AirBooking Demo",
+      "departure_airport": "AMD",
+      "arrival_airport": "PNQ",
+      "departure_city": "Ahmedabad",
+      "arrival_city": "Pune",
+      "departure_time": "2026-12-20T15:00:00+05:30",
+      "arrival_time": "2026-12-20T16:15:00+05:30",
+      "price": "2900.00",
+      "total_seats": 180,
+      "available_seats": 180,
+      "status": "On Time",
+      "created_at": "2026-12-15T08:00:00+05:30"
+    }
+  },
+  {
+    "model": "flights.flight",
+    "pk": 1023,
+    "fields": {
+      "flight_number": "DEMO1023",
+      "airline": "AirBooking Demo",
+      "departure_airport": "AMD",
+      "arrival_airport": "CCU",
+      "departure_city": "Ahmedabad",
+      "arrival_city": "Kolkata",
+      "departure_time": "2026-12-20T17:00:00+05:30",
+      "arrival_time": "2026-12-20T19:30:00+05:30",
+      "price": "4700.00",
+      "total_seats": 180,
+      "available_seats": 180,
+      "status": "On Time",
+      "created_at": "2026-12-15T08:00:00+05:30"
+    }
+  },
+  {
+    "model": "flights.flight",
+    "pk": 1024,
+    "fields": {
+      "flight_number": "DEMO1024",
+      "airline": "AirBooking Demo",
+      "departure_airport": "CCU",
+      "arrival_airport": "AMD",
+      "departure_city": "Kolkata",
+      "arrival_city": "Ahmedabad",
+      "departure_time": "2026-12-20T20:00:00+05:30",
+      "arrival_time": "2026-12-20T22:30:00+05:30",
+      "price": "4800.00",
+      "total_seats": 180,
+      "available_seats": 180,
+      "status": "On Time",
+      "created_at": "2026-12-15T08:00:00+05:30"
+    }
+  },
+  {
+    "model": "flights.flight",
+    "pk": 1025,
+    "fields": {
+      "flight_number": "DEMO1025",
+      "airline": "AirBooking Demo",
+      "departure_airport": "CCU",
+      "arrival_airport": "BLR",
+      "departure_city": "Kolkata",
+      "arrival_city": "Bengaluru",
+      "departure_time": "2026-12-21T06:00:00+05:30",
+      "arrival_time": "2026-12-21T08:30:00+05:30",
+      "price": "4400.00",
+      "total_seats": 180,
+      "available_seats": 180,
+      "status": "On Time",
+      "created_at": "2026-12-15T08:00:00+05:30"
+    }
+  },
+  {
+    "model": "flights.flight",
+    "pk": 1026,
+    "fields": {
+      "flight_number": "DEMO1026",
+      "airline": "AirBooking Demo",
+      "departure_airport": "BLR",
+      "arrival_airport": "CCU",
+      "departure_city": "Bengaluru",
+      "arrival_city": "Kolkata",
+      "departure_time": "2026-12-21T10:00:00+05:30",
+      "arrival_time": "2026-12-21T12:30:00+05:30",
+      "price": "4500.00",
+      "total_seats": 180,
+      "available_seats": 180,
+      "status": "On Time",
+      "created_at": "2026-12-15T08:00:00+05:30"
+    }
+  }
+]
